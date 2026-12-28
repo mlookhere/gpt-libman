@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Halda ChatGPT teeki kiiremini püsiva indekseerimise, otsingu, filtrite, hulgivaliku ja samaaegse kustutamisega."
+  },
+  "actionTitle": {
+    "message": "Lülita GPT Space Manager sisse või välja"
+  },
+  "libraryTitle": {
+    "message": "Teek"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Indekseeritud ChatGPT teek"
+  },
+  "searchIndexedFiles": {
+    "message": "Otsi indekseeritud faile"
+  },
+  "clearSearch": {
+    "message": "Tühjenda otsing"
+  },
+  "newButton": {
+    "message": "Uus"
+  },
+  "settingsTitle": {
+    "message": "Seaded"
+  },
+  "viewButton": {
+    "message": "Vaata"
+  },
+  "detailsButton": {
+    "message": "Üksikasjad"
+  },
+  "noIndexYet": {
+    "message": "Indeksit pole veel"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indekseeri üks kord, et sirvida kõiki faile kohapeal."
+  },
+  "clearIndexButton": {
+    "message": "Tühjenda indeks"
+  },
+  "fullSyncButton": {
+    "message": "Täielik sünkroonimine"
+  },
+  "indexLibraryButton": {
+    "message": "Indekseeri teek"
+  },
+  "fileTypeFilters": {
+    "message": "Failitüübi filtrid"
+  },
+  "selectVisibleFiles": {
+    "message": "Vali nähtavad failid"
+  },
+  "columnName": {
+    "message": "Nimi"
+  },
+  "columnType": {
+    "message": "Tüüp"
+  },
+  "columnModified": {
+    "message": "Muudetud"
+  },
+  "columnSize": {
+    "message": "Suurus"
+  },
+  "clearSelectionButton": {
+    "message": "Tühjenda"
+  },
+  "deleteButton": {
+    "message": "Kustuta"
+  },
+  "libraryAccessLoading": {
+    "message": "Juurdepääs teegile alles laaditakse. Proovi hetke pärast uuesti; kui see jääb kättesaamatuks, laadi leht uuesti."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Indeksi paketti ei saanud salvestada."
+  },
+  "addedNewFile": {
+    "message": "Lisati $P1$ uus fail.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Lisati $P1$ uut faili.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Uusi faile ei leitud."
+  },
+  "fullSyncComplete": {
+    "message": "Täielik sünkroonimine valmis · vahemälus $P1$ faili.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Sünkroonimine peatati."
+  },
+  "syncCouldNotContinue": {
+    "message": "Sünkroonimist ei saanud jätkata."
+  },
+  "localIndexCleared": {
+    "message": "Kohalik indeks tühjendati."
+  },
+  "deleteFailed": {
+    "message": "Kustutamine ebaõnnestus."
+  },
+  "fileRemoved": {
+    "message": "Eemaldati $P1$ fail.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "Eemaldati $P1$ faili.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Kas kustutada $P1$ fail?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Kas kustutada $P1$ faili?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "Valitud: $P1$. Kustutatud failid eemaldatakse sellest teegist.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ veel",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Loobu"
+  },
+  "deleteCount": {
+    "message": "Kustuta $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Valmis, $P1$ ebaõnnestus",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Kustutatakse $P1$ faili",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Kustutatakse $P1$ faili",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "kokku $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$/$P2$ valmis · $P3$ aktiivset",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "valmis"
+  },
+  "statusDeleted": {
+    "message": "kustutatud"
+  },
+  "statusAlreadyGone": {
+    "message": "juba puudu"
+  },
+  "statusFailed": {
+    "message": "ebaõnnestus"
+  },
+  "doneButton": {
+    "message": "Valmis"
+  },
+  "hideButton": {
+    "message": "Peida"
+  },
+  "closeButton": {
+    "message": "Sulge"
+  },
+  "preparingRequests": {
+    "message": "Taotluste ettevalmistamine…"
+  },
+  "attemptNumber": {
+    "message": "katse $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Paralleelsed kustutamised"
+  },
+  "parallelDeletesDescription": {
+    "message": "Mitu faili kustutamise taotlust saab korraga töötada."
+  },
+  "retries": {
+    "message": "Korduskatsed"
+  },
+  "retriesDescription": {
+    "message": "Proovi ajutiste võrgu-, kiiruspiirangu- ja serveritõrgete korral uuesti."
+  },
+  "rowsPerPage": {
+    "message": "Ridu lehel"
+  },
+  "rowsPerPageDescription": {
+    "message": "Juhib ainult kohaliku tabeli kuvamist; täielik indeks jääb vahemällu."
+  },
+  "syncAutomatically": {
+    "message": "Sünkrooni automaatselt"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Näita salvestatud indeksit kohe ja kontrolli teegi avamisel uusimaid lehti uute failide suhtes."
+  },
+  "saveButton": {
+    "message": "Salvesta"
+  },
+  "couldNotSaveSettings": {
+    "message": "Seadeid ei saanud salvestada."
+  },
+  "settingsSaved": {
+    "message": "Seaded salvestatud."
+  },
+  "checkingForNewFiles": {
+    "message": "Uute failide kontrollimine"
+  },
+  "syncingFullLibrary": {
+    "message": "Kogu teegi sünkroonimine"
+  },
+  "serverStatus": {
+    "message": "server $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "võrgukatkestus"
+  },
+  "indexRetryMeta": {
+    "message": "Leht $P1$ · $P2$ · korduskatse $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Leht $P1$ · $P2$ uut · $P3$ vahemälus",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Leht $P1$ · $P2$ vahemälus · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Peata"
+  },
+  "filesCached": {
+    "message": "$P1$ faili vahemälus",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Sünkroonimine katkes"
+  },
+  "quickSync": {
+    "message": "Kiirsünkroonimine"
+  },
+  "fullSync": {
+    "message": "Täielik sünkroonimine"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ peatati pärast automaatseid korduskatseid. Salvestatud indeks on endiselt saadaval.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Teeki ei saanud pärast automaatseid korduskatseid indekseerida. Proovi uuesti."
+  },
+  "retrySyncButton": {
+    "message": "Proovi sünkroonimist uuesti"
+  },
+  "continueFullSyncButton": {
+    "message": "Jätka täielikku sünkroonimist"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · sünkroonitud $P2$ · täielik sünkroonimine $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · sünkroonitud $P2$ · täielik sünkroonimine pole lõpetatud",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Sünkrooni nüüd"
+  },
+  "completeIndexButton": {
+    "message": "Lõpeta indeks"
+  },
+  "noIndexDescription": {
+    "message": "Indekseeri üks kord. Seejärel ilmub salvestatud loend kohe ja kiirsünkroonimine kontrollib ainult uusi faile."
+  },
+  "filterAll": {
+    "message": "Kõik"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Pildid"
+  },
+  "filterPdfs": {
+    "message": "PDF-id"
+  },
+  "filterDocuments": {
+    "message": "Dokumendid"
+  },
+  "filterSpreadsheets": {
+    "message": "Arvutustabelid"
+  },
+  "filterPresentations": {
+    "message": "Esitlused"
+  },
+  "filterArchives": {
+    "message": "Arhiivid"
+  },
+  "filterCode": {
+    "message": "Kood"
+  },
+  "filterAudio": {
+    "message": "Heli"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Muu"
+  },
+  "noMatchingFiles": {
+    "message": "Sobivaid faile pole"
+  },
+  "indexYourLibrary": {
+    "message": "Indekseeri oma teek"
+  },
+  "tryAnotherSearch": {
+    "message": "Proovi teist otsingut või failitüüpi."
+  },
+  "indexExplanation": {
+    "message": "Indeks loeb kogu teegi kursori API kaudu ja hoiab metaandmeid kohapeal kiireks filtreerimiseks."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ / $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Eelmine"
+  },
+  "pagerPage": {
+    "message": "Leht $P1$/$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Järgmine"
+  },
+  "fileSelected": {
+    "message": "$P1$ fail valitud",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ faili valitud",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Kustutamine valmis · $P1$ ebaõnnestus",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ valmis · $P2$ aktiivset",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Pilt"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Dokument"
+  },
+  "typeSheet": {
+    "message": "Tabel"
+  },
+  "typeSlides": {
+    "message": "Slaidid"
+  },
+  "typeArchive": {
+    "message": "Arhiiv"
+  },
+  "typeCode": {
+    "message": "Kood"
+  },
+  "typeAudio": {
+    "message": "Heli"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "Fail"
+  },
+  "uploadControlNotFound": {
+    "message": "Üleslaadimise juhtelementi ei leitud. Laadi teegi leht uuesti."
+  },
+  "justNow": {
+    "message": "just praegu"
+  },
+  "deleteStateStarting": {
+    "message": "Käivitamine"
+  },
+  "deleteStateDeleting": {
+    "message": "Kustutamine"
+  },
+  "deleteStateMoving": {
+    "message": "Prügikasti teisaldamine"
+  },
+  "deleteStateFinalizing": {
+    "message": "Lõpetamine"
+  },
+  "deleteStateRetrying": {
+    "message": "Uuesti proovimine"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Juurdepääs teegile pole veel valmis. Laadi teegi leht üks kord uuesti ja proovi siis uuesti."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Teegi vastuse vorming muutus ja seda ei saanud lugeda."
+  },
+  "phIndexRequestFailed": {
+    "message": "Teegi indeksi taotlus ebaõnnestus ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Vaadeldud teegi taotlus ei ole enam kehtiv."
+  },
+  "phNoFilesSelected": {
+    "message": "Ühtegi faili ei valitud."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Juurdepääs teegile pole valmis. Laadi teegi leht uuesti ja proovi uuesti."
+  },
+  "phCancelled": {
+    "message": "Tühistatud"
+  },
+  "phRetryLimitReached": {
+    "message": "Korduskatsete piir on saavutatud."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Juurdepääs teegile aegus. Laadi leht uuesti ja proovi uuesti."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Kustutamine ebaõnnestus ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Kustutamise kinnituse voog lõppes liiga vara."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” vajab värskendatud indeksit.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "Failil “$P1$” puuduvad faili metaandmed. Värskenda indeksit.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "Failil “$P1$” puuduvad kausta metaandmed. Värskenda indeksit.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Valitud failil pole failinime."
+  },
+  "previewLoading": {
+    "message": "Eelvaate laadimine…"
+  },
+  "previewUnavailable": {
+    "message": "Eelvaade pole saadaval"
+  },
+  "previewUnavailableDescription": {
+    "message": "Seda failitüüpi ei saa siin eelvaadata. Saate faili siiski alla laadida."
+  },
+  "downloadButton": {
+    "message": "Laadi alla"
+  },
+  "phFileRequestFailed": {
+    "message": "Failipäring nurjus ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Toeta"
+  },
+  "supportTitle": {
+    "message": "Toeta GPT Space Manageri arendust"
+  },
+  "supportDescription": {
+    "message": "Kui GPT Space Manager säästab sinu aega, saad soovi korral toetada edasist arendust ja tulevasi täiustusi."
+  },
+  "monthlySupport": {
+    "message": "Igakuine toetus"
+  },
+  "monthlySupportDescription": {
+    "message": "Kaardimakse toimub Stripe'i kaudu uuel vahelehel."
+  },
+  "subscribeMonthly": {
+    "message": "Telli · $P1$/kuu",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Kohandatud"
+  },
+  "chooseCustomAmount": {
+    "message": "Vali kohandatud summa"
+  },
+  "orDivider": {
+    "message": "või"
+  },
+  "cryptoSupport": {
+    "message": "Ühekordne krüptotoetus"
+  },
+  "cryptoSupportDescription": {
+    "message": "Vali võrk ja kopeeri aadress."
+  },
+  "networkLabel": {
+    "message": "Võrk"
+  },
+  "copyAddress": {
+    "message": "Kopeeri aadress"
+  },
+  "copied": {
+    "message": "Kopeeritud"
+  },
+  "couldNotCopy": {
+    "message": "Kopeerimine ebaõnnestus"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Ära näita seda enam automaatselt"
+  },
+  "supportOptionalNote": {
+    "message": "Toetus on vabatahtlik ega ava funktsioone."
+  },
+  "supportCheckoutFailed": {
+    "message": "Toetuslehte ei saanud avada."
+  },
+  "projectFilesTitle": {
+    "message": "Projekti failid"
+  },
+  "projectFilesSubtitle": {
+    "message": "Otsi, filtreeri, eelvaata, vali ja kustuta selle projekti faile."
+  },
+  "searchProjectFiles": {
+    "message": "Otsi projekti faile"
+  },
+  "projectFilesLoading": {
+    "message": "Projekti failide laadimine…"
+  },
+  "projectFilesNoCache": {
+    "message": "Vali failid eelvaatamiseks või kustutamiseks."
+  },
+  "projectFilesLoaded": {
+    "message": "Laaditud $P1$ projekti faili",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ faili ID-d laaditakse veel · värskenda enne nende failide kustutamist",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Värskenda"
+  },
+  "projectNoFiles": {
+    "message": "Projekti faile pole"
+  },
+  "projectAccessLoading": {
+    "message": "Juurdepääs projektile laaditakse veel. Proovi hetke pärast uuesti; kui see jääb kättesaamatuks, laadi projekti leht uuesti."
+  },
+  "projectFileIdsLoading": {
+    "message": "Mõne projekti faili ID-d laaditakse veel. Värskenda ja proovi uuesti."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Projekti üleslaadimise juhtelementi ei leitud. Laadi projekti leht uuesti."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "Valitud: $P1$. Kustutatud failid eemaldatakse sellest projektist.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Juurdepääs projektile pole valmis. Laadi projekti leht uuesti ja proovi uuesti."
+  },
+  "phProjectIdMissing": {
+    "message": "Seda ChatGPT projekti ei saanud tuvastada."
+  },
+  "phProjectFileMetadata": {
+    "message": "Failil „$P1$” puudub projekti faili ID. Värskenda projekti faile.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Ruumi jaotised"
+  },
+  "tabSuggested": {
+    "message": "Soovitatud"
+  },
+  "tabFavorites": {
+    "message": "Lemmikud"
+  },
+  "tabFolders": {
+    "message": "Kaustad"
+  },
+  "tabImages": {
+    "message": "Pildid"
+  },
+  "tabAll": {
+    "message": "Kõik"
+  },
+  "newFolder": {
+    "message": "Uus kaust"
+  },
+  "uploadFiles": {
+    "message": "Laadi failid üles"
+  },
+  "viewOptions": {
+    "message": "Kuvavalikud"
+  },
+  "listView": {
+    "message": "Loendivaade"
+  },
+  "gridView": {
+    "message": "Ruudustikvaade"
+  },
+  "sortBy": {
+    "message": "Sordi alusel"
+  },
+  "sortDirection": {
+    "message": "Pööra sortimisjärjekord"
+  },
+  "parentFolder": {
+    "message": "Ülemkaust"
+  },
+  "fileActions": {
+    "message": "Failitoimingud"
+  },
+  "nativeControlsUnavailable": {
+    "message": "See toiming pole praeguses vaates saadaval."
+  },
+  "folderFilterLabel": {
+    "message": "Kaust"
+  },
+  "folderAllOption": {
+    "message": "Kõik kaustad"
+  },
+  "folderRootOption": {
+    "message": "Kaustast väljas"
+  },
+  "folderUnknownOption": {
+    "message": "Tundmatu kaust"
+  },
+  "nativeOnlyDelete": {
+    "message": "Vali failid, mille kustutamiseks vajalikud andmed on täielikud."
+  },
+  "unstarButton": {
+    "message": "Eemalda lemmikutest"
+  },
+  "openButton": {
+    "message": "Ava"
+  },
+  "folderBusy": {
+    "message": "Töötlemine…"
+  },
+  "nativeMoreOptions": {
+    "message": "Rohkem ChatGPT toiminguid"
+  },
+  "folderCreated": {
+    "message": "Kaust loodud"
+  },
+  "moveOnlyFiles": {
+    "message": "Vali kehtiva teegi ID-ga failid. Selle toiminguga ei saa kaustu teisaldada."
+  },
+  "moveNoFolders": {
+    "message": "Loo esmalt kaust või värskenda teeki."
+  },
+  "folderName": {
+    "message": "Kausta nimi"
+  },
+  "moveLimit": {
+    "message": "Teisalda korraga kuni 250 faili."
+  },
+  "starButton": {
+    "message": "Lisa lemmikutesse"
+  },
+  "folderLocation": {
+    "message": "Asukoht"
+  },
+  "moveToFolder": {
+    "message": "Teisalda kausta"
+  },
+  "renameFolder": {
+    "message": "Nimeta kaust ümber"
+  },
+  "folderUpdated": {
+    "message": "Kaust uuendatud"
+  },
+  "folderInvalidName": {
+    "message": "Vali sobiv nimi ilma kaldkriipsudeta."
+  },
+  "folderInvalidDestination": {
+    "message": "Vali teine kaust väljaspool seda kausta."
+  },
+  "spaceTitle": {
+    "message": "Ruumid"
+  },
+  "spaceSubtitle": {
+    "message": "Sinu failid ja artefaktid ühes kohas"
+  },
+  "spaceSearch": {
+    "message": "Otsi faile ja artefakte"
+  },
+  "spaceSections": {
+    "message": "Ruumi jaotised"
+  },
+  "spaceCreateArtifact": {
+    "message": "Loo artefakt"
+  },
+  "spaceNativeUnavailable": {
+    "message": "See toiming pole praeguses vaates saadaval."
+  },
+  "spaceMoreActions": {
+    "message": "Rohkem ChatGPT toiminguid"
+  },
+  "spaceScopeNote": {
+    "message": "Failid salvestatakse kohalikku vahemällu. Halduseks ava artefaktid."
+  },
+  "spaceSectionAll": {
+    "message": "Kõik"
+  },
+  "spaceSectionSuggested": {
+    "message": "Soovitatud"
+  },
+  "spaceSectionPages": {
+    "message": "Lehed"
+  },
+  "spaceSectionSlides": {
+    "message": "Slaidid"
+  },
+  "spaceSectionSheets": {
+    "message": "Arvutustabelid"
+  },
+  "spaceSectionImages": {
+    "message": "Pildid"
+  },
+  "spaceSectionSites": {
+    "message": "Saidid"
+  },
+  "spaceSectionFavorites": {
+    "message": "Lemmikud"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Valgetahvlid"
+  },
+  "spaceSectionFiles": {
+    "message": "Failid"
+  },
+  "spaceSectionFolders": {
+    "message": "Kaustad"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artefaktid"
+  },
+  "spaceNoItems": {
+    "message": "Sobivaid üksusi pole"
+  },
+  "sourceLabel": {
+    "message": "Allikas"
+  },
+  "sourceUploaded": {
+    "message": "Üles laaditud"
+  },
+  "sourceGenerated": {
+    "message": "Genereeritud"
+  },
+  "hideFolders": {
+    "message": "Peida kaustad"
+  },
+  "showFolders": {
+    "message": "Kuva kaustad"
+  },
+  "folderChecking": {
+    "message": "Kaustade kontrollimine…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Maksete sagedus"
+  },
+  "oneTimeSupport": {
+    "message": "Ühekordne toetus"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Maksa Stripe'i kaudu ühekordselt kaardiga või muu saadaoleva meetodiga. Tellimust ei looda."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Stripe'i ühekordne makse pole seadistatud. Makset ei alustatud."
+  },
+  "clearIndexHint": {
+    "message": "Tühjenda ainult salvestatud loend. Sinu ChatGPT failid jäävad muutmata."
+  },
+  "expandFolder": {
+    "message": "Laienda"
+  },
+  "collapseFolder": {
+    "message": "Ahenda"
+  },
+  "expandRecursive": {
+    "message": "Laienda kõik alamkaustad"
+  },
+  "collapseRecursive": {
+    "message": "Ahenda kõik alamkaustad"
+  },
+  "deleteFolder": {
+    "message": "Kustuta kaust"
+  },
+  "deleteFolderWarning": {
+    "message": "See eemaldab kausta sinu ChatGPT teegist. Mõjutatud võivad olla ka failid ja alamkaustad. Toimingut ei saa tagasi võtta."
+  },
+  "emptyFolder": {
+    "message": "Tühi kaust"
+  },
+  "folderOperationFailed": {
+    "message": "Kaustatoiming ebaõnnestus."
+  },
+  "sourceVerifiedNote": {
+    "message": "Kuvatakse ainult ChatGPT allikafiltriga kontrollitud failid. Muud vahemällu salvestatud failid võivad olla liigitamata."
+  },
+  "reconnectExtension": {
+    "message": "Laiendust uuendati. Ühenduse taastamiseks värskenda seda ChatGPT vahekaarti."
+  },
+  "folderNotChecked": {
+    "message": "Veel kontrollimata"
+  },
+  "folderContents": {
+    "message": "Üksusi kaustas: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Teisaldatud: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Vahele jäetud: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Lemmikut ei õnnestunud värskendada."
+  },
+  "untitledArtifact": {
+    "message": "Pealkirjata"
+  },
+  "folderAllReady": {
+    "message": "Kõik kaustad on ajakohased"
+  },
+  "supportOneTimePay": {
+    "message": "Maksa ühekordselt · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnostika"
+  },
+  "diagnosticsDescription": {
+    "message": "Salvesta probleem, vaata puhastatud aruanne üle ja esita see. Enne kinnitamist ei laadita midagi üles."
+  },
+  "diagnosticsRecording": {
+    "message": "Salvestamine"
+  },
+  "diagnosticsReady": {
+    "message": "Salvestis on valmis"
+  },
+  "diagnosticsIdle": {
+    "message": "Ei salvesta"
+  },
+  "diagnosticsRecord": {
+    "message": "Salvesta"
+  },
+  "diagnosticsReport": {
+    "message": "Teata probleemist"
+  }
+}

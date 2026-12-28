@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Urus Pustaka ChatGPT dengan lebih pantas menggunakan pengindeksan kekal, carian, penapis, pemilihan pukal dan pemadaman serentak."
+  },
+  "actionTitle": {
+    "message": "Togol GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Pustaka"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Pustaka ChatGPT Diindeks"
+  },
+  "searchIndexedFiles": {
+    "message": "Cari fail yang diindeks"
+  },
+  "clearSearch": {
+    "message": "Kosongkan carian"
+  },
+  "newButton": {
+    "message": "Baharu"
+  },
+  "settingsTitle": {
+    "message": "Tetapan"
+  },
+  "viewButton": {
+    "message": "Lihat"
+  },
+  "detailsButton": {
+    "message": "Butiran"
+  },
+  "noIndexYet": {
+    "message": "Belum ada indeks"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indeks sekali untuk melayari setiap fail secara setempat."
+  },
+  "clearIndexButton": {
+    "message": "Kosongkan indeks"
+  },
+  "fullSyncButton": {
+    "message": "Segerak penuh"
+  },
+  "indexLibraryButton": {
+    "message": "Indeks Pustaka"
+  },
+  "fileTypeFilters": {
+    "message": "Penapis jenis fail"
+  },
+  "selectVisibleFiles": {
+    "message": "Pilih fail yang kelihatan"
+  },
+  "columnName": {
+    "message": "Nama"
+  },
+  "columnType": {
+    "message": "Jenis"
+  },
+  "columnModified": {
+    "message": "Diubah suai"
+  },
+  "columnSize": {
+    "message": "Saiz"
+  },
+  "clearSelectionButton": {
+    "message": "Kosongkan"
+  },
+  "deleteButton": {
+    "message": "Padam"
+  },
+  "libraryAccessLoading": {
+    "message": "Akses Pustaka masih dimuatkan. Cuba lagi sebentar lagi; muat semula halaman jika ia kekal tidak tersedia."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Tidak dapat menyimpan kelompok indeks."
+  },
+  "addedNewFile": {
+    "message": "$P1$ fail baharu ditambah.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "$P1$ fail baharu ditambah.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Tiada fail baharu ditemui."
+  },
+  "fullSyncComplete": {
+    "message": "Segerak penuh selesai · $P1$ fail dicache.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Penyegerakan dihentikan."
+  },
+  "syncCouldNotContinue": {
+    "message": "Penyegerakan tidak dapat diteruskan."
+  },
+  "localIndexCleared": {
+    "message": "Indeks setempat dikosongkan."
+  },
+  "deleteFailed": {
+    "message": "Pemadaman gagal."
+  },
+  "fileRemoved": {
+    "message": "$P1$ fail dialih keluar.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ fail dialih keluar.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Padam $P1$ fail?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Padam $P1$ fail?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ dipilih. Fail yang dipadam akan dialih keluar daripada Pustaka ini.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ lagi",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Batal"
+  },
+  "deleteCount": {
+    "message": "Padam $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Selesai · $P1$ gagal",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Memadam $P1$ fail",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Memadam $P1$ fail",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "$P1$ jumlah",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ daripada $P2$ selesai · $P3$ aktif",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "selesai"
+  },
+  "statusDeleted": {
+    "message": "dipadam"
+  },
+  "statusAlreadyGone": {
+    "message": "sudah tiada"
+  },
+  "statusFailed": {
+    "message": "gagal"
+  },
+  "doneButton": {
+    "message": "Selesai"
+  },
+  "hideButton": {
+    "message": "Sembunyikan"
+  },
+  "closeButton": {
+    "message": "Tutup"
+  },
+  "preparingRequests": {
+    "message": "Menyediakan permintaan…"
+  },
+  "attemptNumber": {
+    "message": "cubaan $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Pemadaman selari"
+  },
+  "parallelDeletesDescription": {
+    "message": "Berapa banyak permintaan pemadaman fail boleh berjalan pada masa yang sama."
+  },
+  "retries": {
+    "message": "Percubaan semula"
+  },
+  "retriesDescription": {
+    "message": "Cuba semula ralat rangkaian sementara, had kadar dan pelayan."
+  },
+  "rowsPerPage": {
+    "message": "Baris setiap halaman"
+  },
+  "rowsPerPageDescription": {
+    "message": "Mengawal pemaparan jadual setempat sahaja; indeks penuh kekal dicache."
+  },
+  "syncAutomatically": {
+    "message": "Segerak secara automatik"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Tunjukkan indeks yang disimpan serta-merta, kemudian semak halaman Pustaka terkini untuk fail baharu apabila Pustaka dibuka."
+  },
+  "saveButton": {
+    "message": "Simpan"
+  },
+  "couldNotSaveSettings": {
+    "message": "Tidak dapat menyimpan tetapan."
+  },
+  "settingsSaved": {
+    "message": "Tetapan disimpan."
+  },
+  "checkingForNewFiles": {
+    "message": "Memeriksa fail baharu"
+  },
+  "syncingFullLibrary": {
+    "message": "Menyegerakkan seluruh Pustaka"
+  },
+  "serverStatus": {
+    "message": "pelayan $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "gangguan rangkaian"
+  },
+  "indexRetryMeta": {
+    "message": "Halaman $P1$ · $P2$ · cuba semula $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Halaman $P1$ · $P2$ baharu · $P3$ dicache",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Halaman $P1$ · $P2$ dicache · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Henti"
+  },
+  "filesCached": {
+    "message": "$P1$ fail dicache",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Penyegerakan terganggu"
+  },
+  "quickSync": {
+    "message": "Segerak pantas"
+  },
+  "fullSync": {
+    "message": "Segerak penuh"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ berhenti selepas percubaan semula automatik. Indeks yang disimpan masih tersedia.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Pustaka tidak dapat diindeks selepas percubaan semula automatik. Cuba lagi."
+  },
+  "retrySyncButton": {
+    "message": "Cuba segerak lagi"
+  },
+  "continueFullSyncButton": {
+    "message": "Teruskan segerak penuh"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · disegerak $P2$ · segerak penuh $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · disegerak $P2$ · segerak penuh belum selesai",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Segerak sekarang"
+  },
+  "completeIndexButton": {
+    "message": "Lengkapkan indeks"
+  },
+  "noIndexDescription": {
+    "message": "Indeks sekali. Selepas itu, senarai yang disimpan muncul serta-merta dan segerak pantas hanya menyemak fail baharu."
+  },
+  "filterAll": {
+    "message": "Semua"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Imej"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "Dokumen"
+  },
+  "filterSpreadsheets": {
+    "message": "Hamparan"
+  },
+  "filterPresentations": {
+    "message": "Pembentangan"
+  },
+  "filterArchives": {
+    "message": "Arkib"
+  },
+  "filterCode": {
+    "message": "Kod"
+  },
+  "filterAudio": {
+    "message": "Audio"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Lain-lain"
+  },
+  "noMatchingFiles": {
+    "message": "Tiada fail yang sepadan"
+  },
+  "indexYourLibrary": {
+    "message": "Indeks Pustaka anda"
+  },
+  "tryAnotherSearch": {
+    "message": "Cuba carian atau jenis fail lain."
+  },
+  "indexExplanation": {
+    "message": "Indeks membaca seluruh Pustaka melalui API kursor dan menyimpan metadata secara setempat untuk penapisan pantas."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ daripada $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Sebelumnya"
+  },
+  "pagerPage": {
+    "message": "Halaman $P1$ daripada $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Seterusnya"
+  },
+  "fileSelected": {
+    "message": "$P1$ fail dipilih",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ fail dipilih",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Pemadaman selesai · $P1$ gagal",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ selesai · $P2$ aktif",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Imej"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Dokumen"
+  },
+  "typeSheet": {
+    "message": "Helaian"
+  },
+  "typeSlides": {
+    "message": "Slaid"
+  },
+  "typeArchive": {
+    "message": "Arkib"
+  },
+  "typeCode": {
+    "message": "Kod"
+  },
+  "typeAudio": {
+    "message": "Audio"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "Fail"
+  },
+  "uploadControlNotFound": {
+    "message": "Kawalan muat naik tidak ditemui. Muat semula halaman Pustaka."
+  },
+  "justNow": {
+    "message": "baru sahaja"
+  },
+  "deleteStateStarting": {
+    "message": "Memulakan"
+  },
+  "deleteStateDeleting": {
+    "message": "Memadam"
+  },
+  "deleteStateMoving": {
+    "message": "Mengalih ke tong sampah"
+  },
+  "deleteStateFinalizing": {
+    "message": "Menyelesaikan"
+  },
+  "deleteStateRetrying": {
+    "message": "Mencuba semula"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Akses Pustaka belum bersedia. Muat semula halaman Pustaka sekali, kemudian cuba lagi."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Format respons Pustaka berubah dan tidak dapat dibaca."
+  },
+  "phIndexRequestFailed": {
+    "message": "Permintaan indeks Pustaka gagal ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Permintaan Pustaka yang diperhatikan tidak lagi sah."
+  },
+  "phNoFilesSelected": {
+    "message": "Tiada fail dipilih."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Akses Pustaka belum bersedia. Muat semula halaman Pustaka dan cuba lagi."
+  },
+  "phCancelled": {
+    "message": "Dibatalkan"
+  },
+  "phRetryLimitReached": {
+    "message": "Had percubaan semula dicapai."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Akses Pustaka telah tamat tempoh. Muat semula halaman dan cuba lagi."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Pemadaman gagal ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Strim pengesahan pemadaman tamat terlalu awal."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” memerlukan indeks yang disegarkan.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$” tiada metadata fail. Segarkan indeks.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$” tiada metadata folder. Segarkan indeks.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Fail yang dipilih tiada nama fail."
+  },
+  "previewLoading": {
+    "message": "Memuatkan pratonton…"
+  },
+  "previewUnavailable": {
+    "message": "Pratonton tidak tersedia"
+  },
+  "previewUnavailableDescription": {
+    "message": "Jenis fail ini tidak boleh dipratonton di sini. Anda masih boleh memuat turunnya."
+  },
+  "downloadButton": {
+    "message": "Muat turun"
+  },
+  "phFileRequestFailed": {
+    "message": "Permintaan fail gagal ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Sokong"
+  },
+  "supportTitle": {
+    "message": "Sokong pembangunan GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Jika GPT Space Manager menjimatkan masa anda, anda boleh menyokong pembangunan berterusan dan penambahbaikan akan datang secara sukarela."
+  },
+  "monthlySupport": {
+    "message": "Sokongan bulanan"
+  },
+  "monthlySupportDescription": {
+    "message": "Sokongan kad diproses oleh Stripe dalam tab baharu."
+  },
+  "subscribeMonthly": {
+    "message": "Langgan · $P1$/bulan",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Tersuai"
+  },
+  "chooseCustomAmount": {
+    "message": "Pilih amaun tersuai"
+  },
+  "orDivider": {
+    "message": "atau"
+  },
+  "cryptoSupport": {
+    "message": "Sokongan kripto sekali sahaja"
+  },
+  "cryptoSupportDescription": {
+    "message": "Pilih rangkaian, kemudian salin alamat."
+  },
+  "networkLabel": {
+    "message": "Rangkaian"
+  },
+  "copyAddress": {
+    "message": "Salin alamat"
+  },
+  "copied": {
+    "message": "Disalin"
+  },
+  "couldNotCopy": {
+    "message": "Tidak dapat menyalin"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Jangan paparkan ini secara automatik lagi"
+  },
+  "supportOptionalNote": {
+    "message": "Sokongan adalah pilihan dan tidak membuka ciri."
+  },
+  "supportCheckoutFailed": {
+    "message": "Halaman sokongan tidak dapat dibuka."
+  },
+  "projectFilesTitle": {
+    "message": "Fail projek"
+  },
+  "projectFilesSubtitle": {
+    "message": "Cari, tapis, pratonton, pilih dan padam fail daripada projek ini."
+  },
+  "searchProjectFiles": {
+    "message": "Cari fail projek"
+  },
+  "projectFilesLoading": {
+    "message": "Memuatkan fail projek…"
+  },
+  "projectFilesNoCache": {
+    "message": "Pilih fail untuk dipratonton atau dipadam."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ fail projek dimuatkan",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ ID fail masih dimuatkan · segar semula sebelum memadam fail ini",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Segar semula"
+  },
+  "projectNoFiles": {
+    "message": "Tiada fail projek"
+  },
+  "projectAccessLoading": {
+    "message": "Akses projek masih dimuatkan. Cuba lagi sebentar lagi; muat semula halaman projek jika masih tidak tersedia."
+  },
+  "projectFileIdsLoading": {
+    "message": "Sesetengah ID fail projek masih dimuatkan. Segar semula dan cuba lagi."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Kawalan muat naik projek tidak ditemui. Muat semula halaman projek."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ dipilih. Fail yang dipadam akan dialih keluar daripada projek ini.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Akses projek belum sedia. Muat semula halaman projek dan cuba lagi."
+  },
+  "phProjectIdMissing": {
+    "message": "Projek ChatGPT ini tidak dapat dikenal pasti."
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” tiada ID fail projek. Segar semula fail projek.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Bahagian ruang"
+  },
+  "tabSuggested": {
+    "message": "Dicadangkan"
+  },
+  "tabFavorites": {
+    "message": "Kegemaran"
+  },
+  "tabFolders": {
+    "message": "Folder"
+  },
+  "tabImages": {
+    "message": "Imej"
+  },
+  "tabAll": {
+    "message": "Semua"
+  },
+  "newFolder": {
+    "message": "Folder baharu"
+  },
+  "uploadFiles": {
+    "message": "Muat naik fail"
+  },
+  "viewOptions": {
+    "message": "Pilihan paparan"
+  },
+  "listView": {
+    "message": "Paparan senarai"
+  },
+  "gridView": {
+    "message": "Paparan grid"
+  },
+  "sortBy": {
+    "message": "Isih mengikut"
+  },
+  "sortDirection": {
+    "message": "Songsangkan susunan"
+  },
+  "parentFolder": {
+    "message": "Folder induk"
+  },
+  "fileActions": {
+    "message": "Tindakan fail"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Tindakan ini tidak tersedia dalam paparan semasa."
+  },
+  "folderFilterLabel": {
+    "message": "Folder"
+  },
+  "folderAllOption": {
+    "message": "Semua folder"
+  },
+  "folderRootOption": {
+    "message": "Di luar folder"
+  },
+  "folderUnknownOption": {
+    "message": "Folder tidak diketahui"
+  },
+  "nativeOnlyDelete": {
+    "message": "Pilih fail yang mempunyai maklumat pemadaman lengkap."
+  },
+  "unstarButton": {
+    "message": "Alih keluar daripada kegemaran"
+  },
+  "openButton": {
+    "message": "Buka"
+  },
+  "folderBusy": {
+    "message": "Sedang diproses…"
+  },
+  "nativeMoreOptions": {
+    "message": "Lagi tindakan ChatGPT"
+  },
+  "folderCreated": {
+    "message": "Folder dicipta"
+  },
+  "moveOnlyFiles": {
+    "message": "Pilih fail dengan ID pustaka yang sah. Folder tidak boleh dialihkan dengan tindakan ini."
+  },
+  "moveNoFolders": {
+    "message": "Cipta folder dahulu atau muat semula pustaka."
+  },
+  "folderName": {
+    "message": "Nama folder"
+  },
+  "moveLimit": {
+    "message": "Alihkan sehingga 250 fail pada satu masa."
+  },
+  "starButton": {
+    "message": "Tambah pada kegemaran"
+  },
+  "folderLocation": {
+    "message": "Lokasi"
+  },
+  "moveToFolder": {
+    "message": "Alih ke folder"
+  },
+  "renameFolder": {
+    "message": "Namakan semula folder"
+  },
+  "folderUpdated": {
+    "message": "Folder dikemas kini"
+  },
+  "folderInvalidName": {
+    "message": "Pilih nama yang sah tanpa garis miring."
+  },
+  "folderInvalidDestination": {
+    "message": "Pilih folder lain di luar folder ini."
+  },
+  "spaceTitle": {
+    "message": "Ruang"
+  },
+  "spaceSubtitle": {
+    "message": "Fail dan artifak anda di satu tempat"
+  },
+  "spaceSearch": {
+    "message": "Cari fail dan artifak"
+  },
+  "spaceSections": {
+    "message": "Bahagian ruang"
+  },
+  "spaceCreateArtifact": {
+    "message": "Cipta artifak"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Tindakan ini tidak tersedia dalam paparan semasa."
+  },
+  "spaceMoreActions": {
+    "message": "Lagi tindakan ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "Fail disimpan dalam cache setempat. Buka artifak untuk menguruskannya."
+  },
+  "spaceSectionAll": {
+    "message": "Semua"
+  },
+  "spaceSectionSuggested": {
+    "message": "Dicadangkan"
+  },
+  "spaceSectionPages": {
+    "message": "Halaman"
+  },
+  "spaceSectionSlides": {
+    "message": "Slaid"
+  },
+  "spaceSectionSheets": {
+    "message": "Hamparan"
+  },
+  "spaceSectionImages": {
+    "message": "Imej"
+  },
+  "spaceSectionSites": {
+    "message": "Laman"
+  },
+  "spaceSectionFavorites": {
+    "message": "Kegemaran"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Papan putih"
+  },
+  "spaceSectionFiles": {
+    "message": "Fail"
+  },
+  "spaceSectionFolders": {
+    "message": "Folder"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artifak"
+  },
+  "spaceNoItems": {
+    "message": "Tiada item sepadan"
+  },
+  "sourceLabel": {
+    "message": "Sumber"
+  },
+  "sourceUploaded": {
+    "message": "Dimuat naik"
+  },
+  "sourceGenerated": {
+    "message": "Dijana"
+  },
+  "hideFolders": {
+    "message": "Sembunyikan folder"
+  },
+  "showFolders": {
+    "message": "Tunjukkan folder"
+  },
+  "folderChecking": {
+    "message": "Menyemak folder…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Kekerapan pembayaran"
+  },
+  "oneTimeSupport": {
+    "message": "Sokongan sekali sahaja"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Bayar sekali melalui Stripe menggunakan kad atau kaedah lain yang tersedia. Tiada langganan dibuat."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Pembayaran sekali melalui Stripe belum dikonfigurasikan. Tiada pembayaran dimulakan."
+  },
+  "clearIndexHint": {
+    "message": "Kosongkan senarai tersimpan sahaja. Fail ChatGPT anda kekal tanpa perubahan."
+  },
+  "expandFolder": {
+    "message": "Kembangkan"
+  },
+  "collapseFolder": {
+    "message": "Runtuhkan"
+  },
+  "expandRecursive": {
+    "message": "Kembangkan semua subfolder"
+  },
+  "collapseRecursive": {
+    "message": "Runtuhkan semua subfolder"
+  },
+  "deleteFolder": {
+    "message": "Padam folder"
+  },
+  "deleteFolderWarning": {
+    "message": "Ini mengalih keluar folder daripada pustaka ChatGPT anda. Fail dan subfolder juga mungkin terjejas. Tindakan ini tidak boleh dibatalkan."
+  },
+  "emptyFolder": {
+    "message": "Folder kosong"
+  },
+  "folderOperationFailed": {
+    "message": "Operasi folder gagal."
+  },
+  "sourceVerifiedNote": {
+    "message": "Hanya fail yang disahkan oleh penapis sumber ChatGPT dipaparkan. Fail cache lain mungkin belum dikelaskan."
+  },
+  "reconnectExtension": {
+    "message": "Sambungan telah dikemas kini. Muat semula tab ChatGPT ini untuk menyambung semula."
+  },
+  "folderNotChecked": {
+    "message": "Belum disemak"
+  },
+  "folderContents": {
+    "message": "Item dalam folder: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Dialihkan: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Dilangkau: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Item kegemaran tidak dapat dikemas kini."
+  },
+  "untitledArtifact": {
+    "message": "Tanpa tajuk"
+  },
+  "folderAllReady": {
+    "message": "Semua folder dikemas kini"
+  },
+  "supportOneTimePay": {
+    "message": "Bayar sekali · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnostik"
+  },
+  "diagnosticsDescription": {
+    "message": "Rakam masalah, semak dan serahkan laporan yang telah disunting. Tiada muat naik sebelum pengesahan."
+  },
+  "diagnosticsRecording": {
+    "message": "Sedang merakam"
+  },
+  "diagnosticsReady": {
+    "message": "Rakaman sedia"
+  },
+  "diagnosticsIdle": {
+    "message": "Tidak merakam"
+  },
+  "diagnosticsRecord": {
+    "message": "Rakam"
+  },
+  "diagnosticsReport": {
+    "message": "Laporkan masalah"
+  }
+}

@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Gestionează mai rapid Biblioteca ChatGPT cu indexare persistentă, căutare, filtre, selecție în masă și ștergere simultană."
+  },
+  "actionTitle": {
+    "message": "Comută GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Bibliotecă"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Bibliotecă ChatGPT indexată"
+  },
+  "searchIndexedFiles": {
+    "message": "Caută în fișierele indexate"
+  },
+  "clearSearch": {
+    "message": "Șterge căutarea"
+  },
+  "newButton": {
+    "message": "Nou"
+  },
+  "settingsTitle": {
+    "message": "Setări"
+  },
+  "viewButton": {
+    "message": "Vezi"
+  },
+  "detailsButton": {
+    "message": "Detalii"
+  },
+  "noIndexYet": {
+    "message": "Încă nu există index"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indexează o dată pentru a răsfoi local toate fișierele."
+  },
+  "clearIndexButton": {
+    "message": "Șterge indexul"
+  },
+  "fullSyncButton": {
+    "message": "Sincronizare completă"
+  },
+  "indexLibraryButton": {
+    "message": "Indexează Biblioteca"
+  },
+  "fileTypeFilters": {
+    "message": "Filtre după tip de fișier"
+  },
+  "selectVisibleFiles": {
+    "message": "Selectează fișierele vizibile"
+  },
+  "columnName": {
+    "message": "Nume"
+  },
+  "columnType": {
+    "message": "Tip"
+  },
+  "columnModified": {
+    "message": "Modificat"
+  },
+  "columnSize": {
+    "message": "Dimensiune"
+  },
+  "clearSelectionButton": {
+    "message": "Golește"
+  },
+  "deleteButton": {
+    "message": "Șterge"
+  },
+  "libraryAccessLoading": {
+    "message": "Accesul la Bibliotecă încă se încarcă. Încearcă din nou în câteva momente; reîncarcă pagina dacă rămâne indisponibil."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Lotul indexului nu a putut fi salvat."
+  },
+  "addedNewFile": {
+    "message": "A fost adăugat $P1$ fișier nou.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Au fost adăugate $P1$ fișiere noi.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Nu s-au găsit fișiere noi."
+  },
+  "fullSyncComplete": {
+    "message": "Sincronizare completă finalizată · $P1$ fișiere în cache.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Sincronizare oprită."
+  },
+  "syncCouldNotContinue": {
+    "message": "Sincronizarea nu a putut continua."
+  },
+  "localIndexCleared": {
+    "message": "Index local șters."
+  },
+  "deleteFailed": {
+    "message": "Ștergerea a eșuat."
+  },
+  "fileRemoved": {
+    "message": "$P1$ fișier eliminat.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ fișiere eliminate.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Ștergi $P1$ fișier?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Ștergi $P1$ fișiere?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ selectat. Fișierele șterse sunt eliminate din această Bibliotecă.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+ încă $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Anulează"
+  },
+  "deleteCount": {
+    "message": "Șterge $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Finalizat cu $P1$ eșec(uri)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Se șterge $P1$ fișier",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Se șterg $P1$ fișiere",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "$P1$ în total",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ din $P2$ finalizate · $P3$ active",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "finalizate"
+  },
+  "statusDeleted": {
+    "message": "șterse"
+  },
+  "statusAlreadyGone": {
+    "message": "deja absente"
+  },
+  "statusFailed": {
+    "message": "eșuate"
+  },
+  "doneButton": {
+    "message": "Gata"
+  },
+  "hideButton": {
+    "message": "Ascunde"
+  },
+  "closeButton": {
+    "message": "Închide"
+  },
+  "preparingRequests": {
+    "message": "Se pregătesc solicitările…"
+  },
+  "attemptNumber": {
+    "message": "încercarea $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Ștergeri paralele"
+  },
+  "parallelDeletesDescription": {
+    "message": "Câte solicitări de ștergere a fișierelor pot rula simultan."
+  },
+  "retries": {
+    "message": "Reîncercări"
+  },
+  "retriesDescription": {
+    "message": "Reîncearcă după erori temporare de rețea, limitare a ratei și server."
+  },
+  "rowsPerPage": {
+    "message": "Rânduri pe pagină"
+  },
+  "rowsPerPageDescription": {
+    "message": "Controlează doar randarea locală a tabelului; indexul complet rămâne în cache."
+  },
+  "syncAutomatically": {
+    "message": "Sincronizează automat"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Afișează imediat indexul salvat, apoi verifică cele mai noi pagini ale Bibliotecii pentru fișiere noi când Biblioteca este deschisă."
+  },
+  "saveButton": {
+    "message": "Salvează"
+  },
+  "couldNotSaveSettings": {
+    "message": "Setările nu au putut fi salvate."
+  },
+  "settingsSaved": {
+    "message": "Setări salvate."
+  },
+  "checkingForNewFiles": {
+    "message": "Se caută fișiere noi"
+  },
+  "syncingFullLibrary": {
+    "message": "Se sincronizează toată Biblioteca"
+  },
+  "serverStatus": {
+    "message": "server $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "întrerupere de rețea"
+  },
+  "indexRetryMeta": {
+    "message": "Pagina $P1$ · $P2$ · reîncercare $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Pagina $P1$ · $P2$ noi · $P3$ în cache",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Pagina $P1$ · $P2$ în cache · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Oprește"
+  },
+  "filesCached": {
+    "message": "$P1$ fișiere în cache",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Sincronizare întreruptă"
+  },
+  "quickSync": {
+    "message": "Sincronizare rapidă"
+  },
+  "fullSync": {
+    "message": "Sincronizare completă"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ s-a oprit după reîncercările automate. Indexul salvat este încă disponibil.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Biblioteca nu a putut fi indexată după reîncercările automate. Încearcă din nou."
+  },
+  "retrySyncButton": {
+    "message": "Reîncearcă sincronizarea"
+  },
+  "continueFullSyncButton": {
+    "message": "Continuă sincronizarea completă"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · sincronizat $P2$ · sincronizare completă $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · sincronizat $P2$ · sincronizare completă nefinalizată",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Sincronizează acum"
+  },
+  "completeIndexButton": {
+    "message": "Finalizează indexul"
+  },
+  "noIndexDescription": {
+    "message": "Indexează o dată. După aceea, lista salvată apare instantaneu, iar sincronizarea rapidă verifică doar fișierele noi."
+  },
+  "filterAll": {
+    "message": "Toate"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Imagini"
+  },
+  "filterPdfs": {
+    "message": "PDF-uri"
+  },
+  "filterDocuments": {
+    "message": "Documente"
+  },
+  "filterSpreadsheets": {
+    "message": "Foi de calcul"
+  },
+  "filterPresentations": {
+    "message": "Prezentări"
+  },
+  "filterArchives": {
+    "message": "Arhive"
+  },
+  "filterCode": {
+    "message": "Cod"
+  },
+  "filterAudio": {
+    "message": "Audio"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Altele"
+  },
+  "noMatchingFiles": {
+    "message": "Niciun fișier corespunzător"
+  },
+  "indexYourLibrary": {
+    "message": "Indexează Biblioteca"
+  },
+  "tryAnotherSearch": {
+    "message": "Încearcă altă căutare sau alt tip de fișier."
+  },
+  "indexExplanation": {
+    "message": "Indexul citește întreaga Bibliotecă prin API-ul cu cursor și păstrează local metadatele pentru filtrare rapidă."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ din $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Anterior"
+  },
+  "pagerPage": {
+    "message": "Pagina $P1$ din $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Următor"
+  },
+  "fileSelected": {
+    "message": "$P1$ fișier selectat",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ fișiere selectate",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Ștergere finalizată · $P1$ eșuate",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ finalizate · $P2$ active",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Imagine"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Document"
+  },
+  "typeSheet": {
+    "message": "Foaie"
+  },
+  "typeSlides": {
+    "message": "Diapozitive"
+  },
+  "typeArchive": {
+    "message": "Arhivă"
+  },
+  "typeCode": {
+    "message": "Cod"
+  },
+  "typeAudio": {
+    "message": "Audio"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "Fișier"
+  },
+  "uploadControlNotFound": {
+    "message": "Controlul de încărcare nu a fost găsit. Reîncarcă pagina Bibliotecii."
+  },
+  "justNow": {
+    "message": "chiar acum"
+  },
+  "deleteStateStarting": {
+    "message": "Pornire"
+  },
+  "deleteStateDeleting": {
+    "message": "Ștergere"
+  },
+  "deleteStateMoving": {
+    "message": "Mutare în coș"
+  },
+  "deleteStateFinalizing": {
+    "message": "Finalizare"
+  },
+  "deleteStateRetrying": {
+    "message": "Reîncercare"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Accesul la Bibliotecă nu este încă pregătit. Reîncarcă o dată pagina Bibliotecii și încearcă din nou."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Formatul răspunsului Bibliotecii s-a schimbat și nu a putut fi citit."
+  },
+  "phIndexRequestFailed": {
+    "message": "Solicitarea indexului Bibliotecii a eșuat ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Solicitarea observată a Bibliotecii nu mai este validă."
+  },
+  "phNoFilesSelected": {
+    "message": "Nu au fost selectate fișiere."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Accesul la Bibliotecă nu este pregătit. Reîncarcă pagina Bibliotecii și încearcă din nou."
+  },
+  "phCancelled": {
+    "message": "Anulat"
+  },
+  "phRetryLimitReached": {
+    "message": "A fost atinsă limita de reîncercări."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Accesul la Bibliotecă a expirat. Reîncarcă pagina și încearcă din nou."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Ștergerea a eșuat ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Fluxul de confirmare a ștergerii s-a încheiat prea devreme."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "„$P1$” are nevoie de un index actualizat.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "Lipsesc metadatele fișierului pentru „$P1$”. Actualizează indexul.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "Lipsesc metadatele folderului pentru „$P1$”. Actualizează indexul.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Un fișier selectat nu are nume de fișier."
+  },
+  "previewLoading": {
+    "message": "Se încarcă previzualizarea…"
+  },
+  "previewUnavailable": {
+    "message": "Previzualizarea nu este disponibilă"
+  },
+  "previewUnavailableDescription": {
+    "message": "Acest tip de fișier nu poate fi previzualizat aici. Îl puteți descărca în continuare."
+  },
+  "downloadButton": {
+    "message": "Descarcă"
+  },
+  "phFileRequestFailed": {
+    "message": "Solicitarea fișierului a eșuat ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Susține"
+  },
+  "supportTitle": {
+    "message": "Susține dezvoltarea GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Dacă GPT Space Manager îți economisește timp, poți susține opțional dezvoltarea continuă și îmbunătățirile viitoare."
+  },
+  "monthlySupport": {
+    "message": "Susținere lunară"
+  },
+  "monthlySupportDescription": {
+    "message": "Susținerea prin card este procesată de Stripe într-o filă nouă."
+  },
+  "subscribeMonthly": {
+    "message": "Abonează-te · $P1$/lună",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Personalizat"
+  },
+  "chooseCustomAmount": {
+    "message": "Alege o sumă personalizată"
+  },
+  "orDivider": {
+    "message": "sau"
+  },
+  "cryptoSupport": {
+    "message": "Susținere crypto unică"
+  },
+  "cryptoSupportDescription": {
+    "message": "Alege o rețea, apoi copiază adresa."
+  },
+  "networkLabel": {
+    "message": "Rețea"
+  },
+  "copyAddress": {
+    "message": "Copiază adresa"
+  },
+  "copied": {
+    "message": "Copiat"
+  },
+  "couldNotCopy": {
+    "message": "Nu s-a putut copia"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Nu mai afișa automat"
+  },
+  "supportOptionalNote": {
+    "message": "Susținerea este opțională și nu deblochează funcții."
+  },
+  "supportCheckoutFailed": {
+    "message": "Pagina de susținere nu a putut fi deschisă."
+  },
+  "projectFilesTitle": {
+    "message": "Fișierele proiectului"
+  },
+  "projectFilesSubtitle": {
+    "message": "Caută, filtrează, previzualizează, selectează și șterge fișiere din acest proiect."
+  },
+  "searchProjectFiles": {
+    "message": "Caută fișierele proiectului"
+  },
+  "projectFilesLoading": {
+    "message": "Se încarcă fișierele proiectului…"
+  },
+  "projectFilesNoCache": {
+    "message": "Selectează fișiere pentru previzualizare sau ștergere."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ fișiere de proiect încărcate",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ identificatori de fișiere încă se încarcă · reîmprospătează înainte de a șterge aceste fișiere",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Reîmprospătează"
+  },
+  "projectNoFiles": {
+    "message": "Niciun fișier de proiect"
+  },
+  "projectAccessLoading": {
+    "message": "Accesul la proiect încă se încarcă. Încearcă din nou peste puțin timp; reîncarcă pagina proiectului dacă rămâne indisponibilă."
+  },
+  "projectFileIdsLoading": {
+    "message": "Unii identificatori ai fișierelor proiectului încă se încarcă. Reîmprospătează și încearcă din nou."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Controlul de încărcare al proiectului nu a fost găsit. Reîncarcă pagina proiectului."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ selectate. Fișierele șterse sunt eliminate din acest proiect.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Accesul la proiect nu este pregătit. Reîncarcă pagina proiectului și încearcă din nou."
+  },
+  "phProjectIdMissing": {
+    "message": "Acest proiect ChatGPT nu a putut fi identificat."
+  },
+  "phProjectFileMetadata": {
+    "message": "Fișierului „$P1$” îi lipsește identificatorul de fișier al proiectului. Reîmprospătează fișierele proiectului.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Secțiunile spațiului"
+  },
+  "tabSuggested": {
+    "message": "Sugestii"
+  },
+  "tabFavorites": {
+    "message": "Favorite"
+  },
+  "tabFolders": {
+    "message": "Dosare"
+  },
+  "tabImages": {
+    "message": "Imagini"
+  },
+  "tabAll": {
+    "message": "Toate"
+  },
+  "newFolder": {
+    "message": "Dosar nou"
+  },
+  "uploadFiles": {
+    "message": "Încarcă fișiere"
+  },
+  "viewOptions": {
+    "message": "Opțiuni de vizualizare"
+  },
+  "listView": {
+    "message": "Vizualizare listă"
+  },
+  "gridView": {
+    "message": "Vizualizare grilă"
+  },
+  "sortBy": {
+    "message": "Sortează după"
+  },
+  "sortDirection": {
+    "message": "Inversează ordinea"
+  },
+  "parentFolder": {
+    "message": "Dosar părinte"
+  },
+  "fileActions": {
+    "message": "Acțiuni fișier"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Această acțiune nu este disponibilă în vizualizarea curentă."
+  },
+  "folderFilterLabel": {
+    "message": "Dosar"
+  },
+  "folderAllOption": {
+    "message": "Toate dosarele"
+  },
+  "folderRootOption": {
+    "message": "În afara dosarelor"
+  },
+  "folderUnknownOption": {
+    "message": "Dosar necunoscut"
+  },
+  "nativeOnlyDelete": {
+    "message": "Selectează fișiere cu toate datele necesare pentru ștergere."
+  },
+  "unstarButton": {
+    "message": "Elimină din favorite"
+  },
+  "openButton": {
+    "message": "Deschide"
+  },
+  "folderBusy": {
+    "message": "Se procesează…"
+  },
+  "nativeMoreOptions": {
+    "message": "Mai multe acțiuni ChatGPT"
+  },
+  "folderCreated": {
+    "message": "Dosar creat"
+  },
+  "moveOnlyFiles": {
+    "message": "Selectează fișiere cu identificatori valizi ai bibliotecii. Folderele nu pot fi mutate prin această acțiune."
+  },
+  "moveNoFolders": {
+    "message": "Creează întâi un folder sau actualizează biblioteca."
+  },
+  "folderName": {
+    "message": "Nume dosar"
+  },
+  "moveLimit": {
+    "message": "Mută până la 250 de fișiere odată."
+  },
+  "starButton": {
+    "message": "Adaugă la favorite"
+  },
+  "folderLocation": {
+    "message": "Locație"
+  },
+  "moveToFolder": {
+    "message": "Mută în dosar"
+  },
+  "renameFolder": {
+    "message": "Redenumește dosarul"
+  },
+  "folderUpdated": {
+    "message": "Dosar actualizat"
+  },
+  "folderInvalidName": {
+    "message": "Alege un nume valid fără bare oblice."
+  },
+  "folderInvalidDestination": {
+    "message": "Alege alt folder din afara acestui folder."
+  },
+  "spaceTitle": {
+    "message": "Spații"
+  },
+  "spaceSubtitle": {
+    "message": "Fișierele și artefactele tale într-un singur loc"
+  },
+  "spaceSearch": {
+    "message": "Caută fișiere și artefacte"
+  },
+  "spaceSections": {
+    "message": "Secțiunile spațiului"
+  },
+  "spaceCreateArtifact": {
+    "message": "Creează artefact"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Această acțiune nu este disponibilă în vizualizarea curentă."
+  },
+  "spaceMoreActions": {
+    "message": "Mai multe acțiuni ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "Fișierele sunt stocate în memoria cache locală. Deschide artefactele pentru a le gestiona."
+  },
+  "spaceSectionAll": {
+    "message": "Toate"
+  },
+  "spaceSectionSuggested": {
+    "message": "Sugestii"
+  },
+  "spaceSectionPages": {
+    "message": "Pagini"
+  },
+  "spaceSectionSlides": {
+    "message": "Diapozitive"
+  },
+  "spaceSectionSheets": {
+    "message": "Foi de calcul"
+  },
+  "spaceSectionImages": {
+    "message": "Imagini"
+  },
+  "spaceSectionSites": {
+    "message": "Site-uri"
+  },
+  "spaceSectionFavorites": {
+    "message": "Favorite"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Table albe"
+  },
+  "spaceSectionFiles": {
+    "message": "Fișiere"
+  },
+  "spaceSectionFolders": {
+    "message": "Dosare"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artefacte"
+  },
+  "spaceNoItems": {
+    "message": "Niciun element corespunzător"
+  },
+  "sourceLabel": {
+    "message": "Sursă"
+  },
+  "sourceUploaded": {
+    "message": "Încărcate"
+  },
+  "sourceGenerated": {
+    "message": "Generate"
+  },
+  "hideFolders": {
+    "message": "Ascunde dosarele"
+  },
+  "showFolders": {
+    "message": "Arată dosarele"
+  },
+  "folderChecking": {
+    "message": "Se verifică dosarele…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Frecvența plăților"
+  },
+  "oneTimeSupport": {
+    "message": "Sprijin unic"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Plătește o singură dată prin Stripe cu cardul sau altă metodă disponibilă. Nu se creează un abonament."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Plata unică prin Stripe nu este configurată. Nu a fost inițiată nicio plată."
+  },
+  "clearIndexHint": {
+    "message": "Șterge doar lista salvată. Fișierele tale ChatGPT rămân neschimbate."
+  },
+  "expandFolder": {
+    "message": "Extinde"
+  },
+  "collapseFolder": {
+    "message": "Restrânge"
+  },
+  "expandRecursive": {
+    "message": "Extinde toate subfolderele"
+  },
+  "collapseRecursive": {
+    "message": "Restrânge toate subfolderele"
+  },
+  "deleteFolder": {
+    "message": "Șterge folderul"
+  },
+  "deleteFolderWarning": {
+    "message": "Această acțiune elimină folderul din biblioteca ta ChatGPT. Fișierele și subfolderele pot fi afectate și ele. Acțiunea nu poate fi anulată."
+  },
+  "emptyFolder": {
+    "message": "Folder gol"
+  },
+  "folderOperationFailed": {
+    "message": "Operațiunea asupra folderului a eșuat."
+  },
+  "sourceVerifiedNote": {
+    "message": "Sunt afișate doar fișierele verificate de filtrul de sursă ChatGPT. Alte fișiere din cache pot rămâne neclasificate."
+  },
+  "reconnectExtension": {
+    "message": "Extensia a fost actualizată. Reîncarcă această filă ChatGPT pentru reconectare."
+  },
+  "folderNotChecked": {
+    "message": "Încă neverificat"
+  },
+  "folderContents": {
+    "message": "Elemente în folder: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Mutate: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Omise: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Preferatul nu a putut fi actualizat."
+  },
+  "untitledArtifact": {
+    "message": "Fără titlu"
+  },
+  "folderAllReady": {
+    "message": "Toate folderele sunt actualizate"
+  },
+  "supportOneTimePay": {
+    "message": "Plătește o dată · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnosticare"
+  },
+  "diagnosticsDescription": {
+    "message": "Înregistrați problema, verificați și trimiteți raportul curățat. Nimic nu este încărcat înainte de confirmare."
+  },
+  "diagnosticsRecording": {
+    "message": "Înregistrare în curs"
+  },
+  "diagnosticsReady": {
+    "message": "Înregistrare gata"
+  },
+  "diagnosticsIdle": {
+    "message": "Nu se înregistrează"
+  },
+  "diagnosticsRecord": {
+    "message": "Înregistrează"
+  },
+  "diagnosticsReport": {
+    "message": "Raportează o problemă"
+  }
+}

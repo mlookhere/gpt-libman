@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Administrer dit ChatGPT-bibliotek hurtigere med vedvarende indeksering, søgning, filtre, massevalg og samtidig sletning."
+  },
+  "actionTitle": {
+    "message": "Slå GPT Space Manager til eller fra"
+  },
+  "libraryTitle": {
+    "message": "Bibliotek"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Indekseret ChatGPT-bibliotek"
+  },
+  "searchIndexedFiles": {
+    "message": "Søg i indekserede filer"
+  },
+  "clearSearch": {
+    "message": "Ryd søgning"
+  },
+  "newButton": {
+    "message": "Ny"
+  },
+  "settingsTitle": {
+    "message": "Indstillinger"
+  },
+  "viewButton": {
+    "message": "Vis"
+  },
+  "detailsButton": {
+    "message": "Detaljer"
+  },
+  "noIndexYet": {
+    "message": "Intet indeks endnu"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indeksér én gang for at gennemse alle filer lokalt."
+  },
+  "clearIndexButton": {
+    "message": "Ryd indeks"
+  },
+  "fullSyncButton": {
+    "message": "Fuld synkronisering"
+  },
+  "indexLibraryButton": {
+    "message": "Indeksér bibliotek"
+  },
+  "fileTypeFilters": {
+    "message": "Filtypefiltre"
+  },
+  "selectVisibleFiles": {
+    "message": "Vælg synlige filer"
+  },
+  "columnName": {
+    "message": "Navn"
+  },
+  "columnType": {
+    "message": "Type"
+  },
+  "columnModified": {
+    "message": "Ændret"
+  },
+  "columnSize": {
+    "message": "Størrelse"
+  },
+  "clearSelectionButton": {
+    "message": "Ryd"
+  },
+  "deleteButton": {
+    "message": "Slet"
+  },
+  "libraryAccessLoading": {
+    "message": "Adgangen til biblioteket indlæses stadig. Prøv igen om et øjeblik; genindlæs siden, hvis den fortsat er utilgængelig."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Kunne ikke gemme indeksbatch."
+  },
+  "addedNewFile": {
+    "message": "Tilføjede $P1$ ny fil.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Tilføjede $P1$ nye filer.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Ingen nye filer fundet."
+  },
+  "fullSyncComplete": {
+    "message": "Fuld synkronisering fuldført · $P1$ filer i cache.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Synkronisering stoppet."
+  },
+  "syncCouldNotContinue": {
+    "message": "Synkroniseringen kunne ikke fortsætte."
+  },
+  "localIndexCleared": {
+    "message": "Lokalt indeks ryddet."
+  },
+  "deleteFailed": {
+    "message": "Sletning mislykkedes."
+  },
+  "fileRemoved": {
+    "message": "$P1$ fil fjernet.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ filer fjernet.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Slet $P1$ fil?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Slet $P1$ filer?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ valgt. Slettede filer fjernes fra dette bibliotek.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ mere",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Annuller"
+  },
+  "deleteCount": {
+    "message": "Slet $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Afsluttet med $P1$ mislykkede",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Sletter $P1$ fil",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Sletter $P1$ filer",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "$P1$ i alt",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ af $P2$ afsluttet · $P3$ aktive",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "afsluttet"
+  },
+  "statusDeleted": {
+    "message": "slettet"
+  },
+  "statusAlreadyGone": {
+    "message": "allerede væk"
+  },
+  "statusFailed": {
+    "message": "mislykket"
+  },
+  "doneButton": {
+    "message": "Færdig"
+  },
+  "hideButton": {
+    "message": "Skjul"
+  },
+  "closeButton": {
+    "message": "Luk"
+  },
+  "preparingRequests": {
+    "message": "Forbereder anmodninger…"
+  },
+  "attemptNumber": {
+    "message": "forsøg $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Parallelle sletninger"
+  },
+  "parallelDeletesDescription": {
+    "message": "Hvor mange filsletningsanmodninger der kan køre på samme tid."
+  },
+  "retries": {
+    "message": "Nye forsøg"
+  },
+  "retriesDescription": {
+    "message": "Prøv igen ved midlertidige netværks-, hastighedsbegrænsnings- og serverfejl."
+  },
+  "rowsPerPage": {
+    "message": "Rækker pr. side"
+  },
+  "rowsPerPageDescription": {
+    "message": "Styrer kun lokal tabelgengivelse; hele indekset forbliver i cache."
+  },
+  "syncAutomatically": {
+    "message": "Synkroniser automatisk"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Vis det gemte indeks med det samme, og kontrollér derefter de nyeste bibliotekssider for nye filer, når biblioteket åbnes."
+  },
+  "saveButton": {
+    "message": "Gem"
+  },
+  "couldNotSaveSettings": {
+    "message": "Kunne ikke gemme indstillinger."
+  },
+  "settingsSaved": {
+    "message": "Indstillinger gemt."
+  },
+  "checkingForNewFiles": {
+    "message": "Kontrollerer for nye filer"
+  },
+  "syncingFullLibrary": {
+    "message": "Synkroniserer hele biblioteket"
+  },
+  "serverStatus": {
+    "message": "server $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "netværksafbrydelse"
+  },
+  "indexRetryMeta": {
+    "message": "Side $P1$ · $P2$ · forsøg $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Side $P1$ · $P2$ nye · $P3$ i cache",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Side $P1$ · $P2$ i cache · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Stop"
+  },
+  "filesCached": {
+    "message": "$P1$ filer i cache",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Synkronisering afbrudt"
+  },
+  "quickSync": {
+    "message": "Hurtig synkronisering"
+  },
+  "fullSync": {
+    "message": "Fuld synkronisering"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ stoppede efter automatiske nye forsøg. Dit gemte indeks er stadig tilgængeligt.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Biblioteket kunne ikke indekseres efter automatiske nye forsøg. Prøv igen."
+  },
+  "retrySyncButton": {
+    "message": "Prøv synkronisering igen"
+  },
+  "continueFullSyncButton": {
+    "message": "Fortsæt fuld synkronisering"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · synkroniseret $P2$ · fuld synkronisering $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · synkroniseret $P2$ · fuld synkronisering ikke fuldført",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Synkroniser nu"
+  },
+  "completeIndexButton": {
+    "message": "Fuldfør indeks"
+  },
+  "noIndexDescription": {
+    "message": "Indeksér én gang. Derefter vises den gemte liste med det samme, og hurtig synkronisering kontrollerer kun for nye filer."
+  },
+  "filterAll": {
+    "message": "Alle"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Billeder"
+  },
+  "filterPdfs": {
+    "message": "PDF’er"
+  },
+  "filterDocuments": {
+    "message": "Dokumenter"
+  },
+  "filterSpreadsheets": {
+    "message": "Regneark"
+  },
+  "filterPresentations": {
+    "message": "Præsentationer"
+  },
+  "filterArchives": {
+    "message": "Arkiver"
+  },
+  "filterCode": {
+    "message": "Kode"
+  },
+  "filterAudio": {
+    "message": "Lyd"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Andet"
+  },
+  "noMatchingFiles": {
+    "message": "Ingen matchende filer"
+  },
+  "indexYourLibrary": {
+    "message": "Indeksér dit bibliotek"
+  },
+  "tryAnotherSearch": {
+    "message": "Prøv en anden søgning eller filtype."
+  },
+  "indexExplanation": {
+    "message": "Indekset læser hele biblioteket via dets cursor-API og gemmer metadata lokalt for hurtig filtrering."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ af $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Forrige"
+  },
+  "pagerPage": {
+    "message": "Side $P1$ af $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Næste"
+  },
+  "fileSelected": {
+    "message": "$P1$ fil valgt",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ filer valgt",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Sletning afsluttet · $P1$ mislykkede",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ afsluttet · $P2$ aktive",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Billede"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Dokument"
+  },
+  "typeSheet": {
+    "message": "Regneark"
+  },
+  "typeSlides": {
+    "message": "Dias"
+  },
+  "typeArchive": {
+    "message": "Arkiv"
+  },
+  "typeCode": {
+    "message": "Kode"
+  },
+  "typeAudio": {
+    "message": "Lyd"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "Fil"
+  },
+  "uploadControlNotFound": {
+    "message": "Uploadkontrollen blev ikke fundet. Genindlæs bibliotekssiden."
+  },
+  "justNow": {
+    "message": "lige nu"
+  },
+  "deleteStateStarting": {
+    "message": "Starter"
+  },
+  "deleteStateDeleting": {
+    "message": "Sletter"
+  },
+  "deleteStateMoving": {
+    "message": "Flytter til papirkurven"
+  },
+  "deleteStateFinalizing": {
+    "message": "Afslutter"
+  },
+  "deleteStateRetrying": {
+    "message": "Prøver igen"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Adgangen til biblioteket er ikke klar endnu. Genindlæs bibliotekssiden én gang, og prøv igen."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Bibliotekets svarformat blev ændret og kunne ikke læses."
+  },
+  "phIndexRequestFailed": {
+    "message": "Bibliotekets indeksanmodning mislykkedes ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Den observerede biblioteksanmodning er ikke længere gyldig."
+  },
+  "phNoFilesSelected": {
+    "message": "Ingen filer blev valgt."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Adgangen til biblioteket er ikke klar. Genindlæs bibliotekssiden, og prøv igen."
+  },
+  "phCancelled": {
+    "message": "Annulleret"
+  },
+  "phRetryLimitReached": {
+    "message": "Grænsen for nye forsøg er nået."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Adgangen til biblioteket er udløbet. Genindlæs siden, og prøv igen."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Sletning mislykkedes ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Bekræftelsesstrømmen for sletning sluttede for tidligt."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” kræver et opdateret indeks.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$” mangler filmetadata. Opdater indekset.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$” mangler mappemetadata. Opdater indekset.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "En valgt fil har intet filnavn."
+  },
+  "previewLoading": {
+    "message": "Indlæser forhåndsvisning…"
+  },
+  "previewUnavailable": {
+    "message": "Forhåndsvisning er ikke tilgængelig"
+  },
+  "previewUnavailableDescription": {
+    "message": "Denne filtype kan ikke forhåndsvises her. Du kan stadig downloade den."
+  },
+  "downloadButton": {
+    "message": "Download"
+  },
+  "phFileRequestFailed": {
+    "message": "Filanmodningen mislykkedes ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Støt"
+  },
+  "supportTitle": {
+    "message": "Støt udviklingen af GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Hvis GPT Space Manager sparer dig tid, kan du frivilligt støtte den fortsatte udvikling og fremtidige forbedringer."
+  },
+  "monthlySupport": {
+    "message": "Månedlig støtte"
+  },
+  "monthlySupportDescription": {
+    "message": "Kortstøtte håndteres af Stripe i en ny fane."
+  },
+  "subscribeMonthly": {
+    "message": "Abonner · $P1$/måned",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Valgfrit"
+  },
+  "chooseCustomAmount": {
+    "message": "Vælg et valgfrit beløb"
+  },
+  "orDivider": {
+    "message": "eller"
+  },
+  "cryptoSupport": {
+    "message": "Engangsstøtte med krypto"
+  },
+  "cryptoSupportDescription": {
+    "message": "Vælg et netværk, og kopiér derefter adressen."
+  },
+  "networkLabel": {
+    "message": "Netværk"
+  },
+  "copyAddress": {
+    "message": "Kopiér adresse"
+  },
+  "copied": {
+    "message": "Kopieret"
+  },
+  "couldNotCopy": {
+    "message": "Kunne ikke kopiere"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Vis ikke dette automatisk igen"
+  },
+  "supportOptionalNote": {
+    "message": "Støtte er frivillig og låser ikke funktioner op."
+  },
+  "supportCheckoutFailed": {
+    "message": "Kunne ikke åbne støttesiden."
+  },
+  "projectFilesTitle": {
+    "message": "Projektfiler"
+  },
+  "projectFilesSubtitle": {
+    "message": "Søg, filtrer, forhåndsvis, vælg og slet filer fra dette projekt."
+  },
+  "searchProjectFiles": {
+    "message": "Søg i projektfiler"
+  },
+  "projectFilesLoading": {
+    "message": "Indlæser projektfiler…"
+  },
+  "projectFilesNoCache": {
+    "message": "Vælg filer for at forhåndsvise eller slette dem."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ projektfiler indlæst",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ fil-id'er indlæses stadig · opdater før du sletter disse filer",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Opdater"
+  },
+  "projectNoFiles": {
+    "message": "Ingen projektfiler"
+  },
+  "projectAccessLoading": {
+    "message": "Projektadgang indlæses stadig. Prøv igen om et øjeblik; genindlæs projektsiden, hvis den fortsat ikke er tilgængelig."
+  },
+  "projectFileIdsLoading": {
+    "message": "Nogle projektfil-id'er indlæses stadig. Opdater og prøv igen."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Projektets uploadkontrol blev ikke fundet. Genindlæs projektsiden."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ valgt. Slettede filer fjernes fra dette projekt.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Projektadgang er ikke klar. Genindlæs projektsiden og prøv igen."
+  },
+  "phProjectIdMissing": {
+    "message": "Kunne ikke identificere dette ChatGPT-projekt."
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” mangler sit projektfil-id. Opdater projektfilerne.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Rumsektioner"
+  },
+  "tabSuggested": {
+    "message": "Foreslåede"
+  },
+  "tabFavorites": {
+    "message": "Favoritter"
+  },
+  "tabFolders": {
+    "message": "Mapper"
+  },
+  "tabImages": {
+    "message": "Billeder"
+  },
+  "tabAll": {
+    "message": "Alle"
+  },
+  "newFolder": {
+    "message": "Ny mappe"
+  },
+  "uploadFiles": {
+    "message": "Upload filer"
+  },
+  "viewOptions": {
+    "message": "Visningsindstillinger"
+  },
+  "listView": {
+    "message": "Listevisning"
+  },
+  "gridView": {
+    "message": "Gittervisning"
+  },
+  "sortBy": {
+    "message": "Sortér efter"
+  },
+  "sortDirection": {
+    "message": "Omvendt sortering"
+  },
+  "parentFolder": {
+    "message": "Overordnet mappe"
+  },
+  "fileActions": {
+    "message": "Filhandlinger"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Denne handling er ikke tilgængelig i den aktuelle visning."
+  },
+  "folderFilterLabel": {
+    "message": "Mappe"
+  },
+  "folderAllOption": {
+    "message": "Alle mapper"
+  },
+  "folderRootOption": {
+    "message": "Uden for mapper"
+  },
+  "folderUnknownOption": {
+    "message": "Ukendt mappe"
+  },
+  "nativeOnlyDelete": {
+    "message": "Vælg filer med alle nødvendige sletteoplysninger."
+  },
+  "unstarButton": {
+    "message": "Fjern fra favoritter"
+  },
+  "openButton": {
+    "message": "Åbn"
+  },
+  "folderBusy": {
+    "message": "Arbejder…"
+  },
+  "nativeMoreOptions": {
+    "message": "Flere ChatGPT-handlinger"
+  },
+  "folderCreated": {
+    "message": "Mappe oprettet"
+  },
+  "moveOnlyFiles": {
+    "message": "Vælg filer med gyldige biblioteks-id'er. Mapper kan ikke flyttes med denne handling."
+  },
+  "moveNoFolders": {
+    "message": "Opret først en mappe, eller opdater biblioteket."
+  },
+  "folderName": {
+    "message": "Mappenavn"
+  },
+  "moveLimit": {
+    "message": "Flyt op til 250 filer ad gangen."
+  },
+  "starButton": {
+    "message": "Føj til favoritter"
+  },
+  "folderLocation": {
+    "message": "Placering"
+  },
+  "moveToFolder": {
+    "message": "Flyt til mappe"
+  },
+  "renameFolder": {
+    "message": "Omdøb mappe"
+  },
+  "folderUpdated": {
+    "message": "Mappe opdateret"
+  },
+  "folderInvalidName": {
+    "message": "Vælg et gyldigt navn uden skråstreger."
+  },
+  "folderInvalidDestination": {
+    "message": "Vælg en anden mappe uden for denne mappe."
+  },
+  "spaceTitle": {
+    "message": "Rum"
+  },
+  "spaceSubtitle": {
+    "message": "Dine filer og artefakter ét sted"
+  },
+  "spaceSearch": {
+    "message": "Søg efter filer og artefakter"
+  },
+  "spaceSections": {
+    "message": "Rumsektioner"
+  },
+  "spaceCreateArtifact": {
+    "message": "Opret artefakt"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Denne handling er ikke tilgængelig i den aktuelle visning."
+  },
+  "spaceMoreActions": {
+    "message": "Flere ChatGPT-handlinger"
+  },
+  "spaceScopeNote": {
+    "message": "Filer gemmes lokalt i cachen. Åbn artefakter for at administrere dem."
+  },
+  "spaceSectionAll": {
+    "message": "Alle"
+  },
+  "spaceSectionSuggested": {
+    "message": "Foreslåede"
+  },
+  "spaceSectionPages": {
+    "message": "Sider"
+  },
+  "spaceSectionSlides": {
+    "message": "Dias"
+  },
+  "spaceSectionSheets": {
+    "message": "Regneark"
+  },
+  "spaceSectionImages": {
+    "message": "Billeder"
+  },
+  "spaceSectionSites": {
+    "message": "Websteder"
+  },
+  "spaceSectionFavorites": {
+    "message": "Favoritter"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Whiteboards"
+  },
+  "spaceSectionFiles": {
+    "message": "Filer"
+  },
+  "spaceSectionFolders": {
+    "message": "Mapper"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artefakter"
+  },
+  "spaceNoItems": {
+    "message": "Ingen matchende elementer"
+  },
+  "sourceLabel": {
+    "message": "Kilde"
+  },
+  "sourceUploaded": {
+    "message": "Uploadede"
+  },
+  "sourceGenerated": {
+    "message": "Genererede"
+  },
+  "hideFolders": {
+    "message": "Skjul mapper"
+  },
+  "showFolders": {
+    "message": "Vis mapper"
+  },
+  "folderChecking": {
+    "message": "Kontrollerer mapper…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Betalingsfrekvens"
+  },
+  "oneTimeSupport": {
+    "message": "Engangsstøtte"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Betal én gang via Stripe med kort eller en anden tilgængelig metode. Der oprettes intet abonnement."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Engangsbetaling via Stripe er ikke konfigureret. Ingen betaling er startet."
+  },
+  "clearIndexHint": {
+    "message": "Ryd kun den gemte liste. Dine ChatGPT-filer ændres ikke."
+  },
+  "expandFolder": {
+    "message": "Udvid"
+  },
+  "collapseFolder": {
+    "message": "Fold sammen"
+  },
+  "expandRecursive": {
+    "message": "Udvid alle undermapper"
+  },
+  "collapseRecursive": {
+    "message": "Fold alle undermapper sammen"
+  },
+  "deleteFolder": {
+    "message": "Slet mappe"
+  },
+  "deleteFolderWarning": {
+    "message": "Dette fjerner mappen fra dit ChatGPT-bibliotek. Filer og undermapper kan også blive påvirket. Handlingen kan ikke fortrydes."
+  },
+  "emptyFolder": {
+    "message": "Tom mappe"
+  },
+  "folderOperationFailed": {
+    "message": "Mappehandlingen mislykkedes."
+  },
+  "sourceVerifiedNote": {
+    "message": "Kun filer bekræftet af ChatGPTs kildefilter vises. Andre cachelagrede filer kan være uklassificerede."
+  },
+  "reconnectExtension": {
+    "message": "Udvidelsen er opdateret. Genindlæs denne ChatGPT-fane for at oprette forbindelse igen."
+  },
+  "folderNotChecked": {
+    "message": "Ikke kontrolleret endnu"
+  },
+  "folderContents": {
+    "message": "Elementer i mappen: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Flyttet: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Sprunget over: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Favoritten kunne ikke opdateres."
+  },
+  "untitledArtifact": {
+    "message": "Uden titel"
+  },
+  "folderAllReady": {
+    "message": "Alle mapper er opdateret"
+  },
+  "supportOneTimePay": {
+    "message": "Betal én gang · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnostik"
+  },
+  "diagnosticsDescription": {
+    "message": "Optag problemet, og gennemgå og indsend den redigerede rapport. Intet uploades før bekræftelse."
+  },
+  "diagnosticsRecording": {
+    "message": "Optager"
+  },
+  "diagnosticsReady": {
+    "message": "Optagelse klar"
+  },
+  "diagnosticsIdle": {
+    "message": "Optager ikke"
+  },
+  "diagnosticsRecord": {
+    "message": "Optag"
+  },
+  "diagnosticsReport": {
+    "message": "Rapportér et problem"
+  }
+}

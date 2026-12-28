@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Pamahalaan ang ChatGPT Library nang mas mabilis gamit ang persistent indexing, paghahanap, mga filter, maramihang pagpili, at sabayang pagbura."
+  },
+  "actionTitle": {
+    "message": "I-toggle ang GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Aklatan"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Na-index na ChatGPT Library"
+  },
+  "searchIndexedFiles": {
+    "message": "Maghanap sa mga na-index na file"
+  },
+  "clearSearch": {
+    "message": "I-clear ang paghahanap"
+  },
+  "newButton": {
+    "message": "Bago"
+  },
+  "settingsTitle": {
+    "message": "Mga Setting"
+  },
+  "viewButton": {
+    "message": "Tingnan"
+  },
+  "detailsButton": {
+    "message": "Mga Detalye"
+  },
+  "noIndexYet": {
+    "message": "Wala pang index"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Mag-index nang isang beses para ma-browse ang lahat ng file nang lokal."
+  },
+  "clearIndexButton": {
+    "message": "I-clear ang index"
+  },
+  "fullSyncButton": {
+    "message": "Buong sync"
+  },
+  "indexLibraryButton": {
+    "message": "I-index ang Library"
+  },
+  "fileTypeFilters": {
+    "message": "Mga filter ng uri ng file"
+  },
+  "selectVisibleFiles": {
+    "message": "Piliin ang mga nakikitang file"
+  },
+  "columnName": {
+    "message": "Pangalan"
+  },
+  "columnType": {
+    "message": "Uri"
+  },
+  "columnModified": {
+    "message": "Binago"
+  },
+  "columnSize": {
+    "message": "Laki"
+  },
+  "clearSelectionButton": {
+    "message": "I-clear"
+  },
+  "deleteButton": {
+    "message": "Burahin"
+  },
+  "libraryAccessLoading": {
+    "message": "Naglo-load pa ang access sa Library. Subukan ulit pagkaraan ng ilang sandali; i-reload ang page kung hindi pa rin available."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Hindi ma-save ang batch ng index."
+  },
+  "addedNewFile": {
+    "message": "Nagdagdag ng $P1$ bagong file.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Nagdagdag ng $P1$ bagong file.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Walang nakitang bagong file."
+  },
+  "fullSyncComplete": {
+    "message": "Tapos na ang buong sync · $P1$ file ang naka-cache.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Itinigil ang sync."
+  },
+  "syncCouldNotContinue": {
+    "message": "Hindi maipagpatuloy ang sync."
+  },
+  "localIndexCleared": {
+    "message": "Na-clear ang lokal na index."
+  },
+  "deleteFailed": {
+    "message": "Hindi nagtagumpay ang pagbura."
+  },
+  "fileRemoved": {
+    "message": "$P1$ file ang inalis.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ file ang inalis.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Burahin ang $P1$ file?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Burahin ang $P1$ file?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ ang napili. Aalisin sa Library na ito ang mga binurang file.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ pa",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Kanselahin"
+  },
+  "deleteCount": {
+    "message": "Burahin ang $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Tapos · $P1$ ang nabigo",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Binubura ang $P1$ file",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Binubura ang $P1$ file",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "$P1$ sa kabuuan",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ sa $P2$ ang tapos · $P3$ aktibo",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "tapos"
+  },
+  "statusDeleted": {
+    "message": "nabura"
+  },
+  "statusAlreadyGone": {
+    "message": "wala na"
+  },
+  "statusFailed": {
+    "message": "nabigo"
+  },
+  "doneButton": {
+    "message": "Tapos"
+  },
+  "hideButton": {
+    "message": "Itago"
+  },
+  "closeButton": {
+    "message": "Isara"
+  },
+  "preparingRequests": {
+    "message": "Inihahanda ang mga request…"
+  },
+  "attemptNumber": {
+    "message": "pagsubok $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Sabayang pagbura"
+  },
+  "parallelDeletesDescription": {
+    "message": "Ilang request sa pagbura ng file ang maaaring tumakbo nang sabay."
+  },
+  "retries": {
+    "message": "Mga muling pagsubok"
+  },
+  "retriesDescription": {
+    "message": "Subukang muli ang pansamantalang network, rate-limit, at server error."
+  },
+  "rowsPerPage": {
+    "message": "Mga row bawat page"
+  },
+  "rowsPerPageDescription": {
+    "message": "Lokal na pag-render lang ng table ang kinokontrol; nananatiling naka-cache ang buong index."
+  },
+  "syncAutomatically": {
+    "message": "Awtomatikong mag-sync"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Ipakita agad ang naka-save na index, pagkatapos ay tingnan ang pinakabagong mga page ng Library para sa mga bagong file kapag binuksan ang Library."
+  },
+  "saveButton": {
+    "message": "I-save"
+  },
+  "couldNotSaveSettings": {
+    "message": "Hindi ma-save ang mga setting."
+  },
+  "settingsSaved": {
+    "message": "Na-save ang mga setting."
+  },
+  "checkingForNewFiles": {
+    "message": "Naghahanap ng mga bagong file"
+  },
+  "syncingFullLibrary": {
+    "message": "Sini-sync ang buong Library"
+  },
+  "serverStatus": {
+    "message": "server $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "problema sa network"
+  },
+  "indexRetryMeta": {
+    "message": "Page $P1$ · $P2$ · muling pagsubok $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Page $P1$ · $P2$ bago · $P3$ naka-cache",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Page $P1$ · $P2$ naka-cache · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Ihinto"
+  },
+  "filesCached": {
+    "message": "$P1$ file ang naka-cache",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Naputol ang sync"
+  },
+  "quickSync": {
+    "message": "Mabilis na sync"
+  },
+  "fullSync": {
+    "message": "Buong sync"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "Huminto ang $P1$ pagkatapos ng mga awtomatikong muling pagsubok. Available pa rin ang naka-save mong index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Hindi ma-index ang Library pagkatapos ng mga awtomatikong muling pagsubok. Subukan ulit."
+  },
+  "retrySyncButton": {
+    "message": "Subukang muli ang sync"
+  },
+  "continueFullSyncButton": {
+    "message": "Ipagpatuloy ang buong sync"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · na-sync $P2$ · buong sync $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · na-sync $P2$ · hindi pa tapos ang buong sync",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "I-sync ngayon"
+  },
+  "completeIndexButton": {
+    "message": "Kumpletuhin ang index"
+  },
+  "noIndexDescription": {
+    "message": "Mag-index nang isang beses. Pagkatapos noon, lilitaw agad ang naka-save na listahan at mga bagong file lang ang titingnan ng mabilis na sync."
+  },
+  "filterAll": {
+    "message": "Lahat"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Mga Larawan"
+  },
+  "filterPdfs": {
+    "message": "Mga PDF"
+  },
+  "filterDocuments": {
+    "message": "Mga Dokumento"
+  },
+  "filterSpreadsheets": {
+    "message": "Mga Spreadsheet"
+  },
+  "filterPresentations": {
+    "message": "Mga Presentation"
+  },
+  "filterArchives": {
+    "message": "Mga Archive"
+  },
+  "filterCode": {
+    "message": "Code"
+  },
+  "filterAudio": {
+    "message": "Audio"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Iba pa"
+  },
+  "noMatchingFiles": {
+    "message": "Walang tumutugmang file"
+  },
+  "indexYourLibrary": {
+    "message": "I-index ang iyong Library"
+  },
+  "tryAnotherSearch": {
+    "message": "Sumubok ng ibang paghahanap o uri ng file."
+  },
+  "indexExplanation": {
+    "message": "Binabasa ng index ang buong Library sa pamamagitan ng cursor API nito at pinananatili nang lokal ang metadata para sa mabilis na pag-filter."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ sa $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Nakaraan"
+  },
+  "pagerPage": {
+    "message": "Page $P1$ sa $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Susunod"
+  },
+  "fileSelected": {
+    "message": "$P1$ file ang napili",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ file ang napili",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Tapos ang pagbura · $P1$ ang nabigo",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ tapos · $P2$ aktibo",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Larawan"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Dokumento"
+  },
+  "typeSheet": {
+    "message": "Spreadsheet"
+  },
+  "typeSlides": {
+    "message": "Mga Slide"
+  },
+  "typeArchive": {
+    "message": "Archive"
+  },
+  "typeCode": {
+    "message": "Code"
+  },
+  "typeAudio": {
+    "message": "Audio"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "File"
+  },
+  "uploadControlNotFound": {
+    "message": "Hindi nakita ang upload control. I-reload ang page ng Library."
+  },
+  "justNow": {
+    "message": "ngayon lang"
+  },
+  "deleteStateStarting": {
+    "message": "Nagsisimula"
+  },
+  "deleteStateDeleting": {
+    "message": "Binubura"
+  },
+  "deleteStateMoving": {
+    "message": "Inililipat sa trash"
+  },
+  "deleteStateFinalizing": {
+    "message": "Tinatapos"
+  },
+  "deleteStateRetrying": {
+    "message": "Sinusubukang muli"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Hindi pa handa ang access sa Library. I-reload nang isang beses ang page ng Library, pagkatapos ay subukan ulit."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Nagbago ang format ng tugon ng Library at hindi ito mabasa."
+  },
+  "phIndexRequestFailed": {
+    "message": "Nabigo ang request sa index ng Library ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Hindi na valid ang naobserbahang request sa Library."
+  },
+  "phNoFilesSelected": {
+    "message": "Walang napiling file."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Hindi handa ang access sa Library. I-reload ang page ng Library at subukan ulit."
+  },
+  "phCancelled": {
+    "message": "Kinansela"
+  },
+  "phRetryLimitReached": {
+    "message": "Naabot na ang limitasyon sa muling pagsubok."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Nag-expire ang access sa Library. I-reload ang page at subukan ulit."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Nabigo ang pagbura ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Maagang natapos ang stream ng kumpirmasyon sa pagbura."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "Kailangang i-refresh ang index para sa “$P1$”.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "Walang file metadata ang “$P1$”. I-refresh ang index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "Walang folder metadata ang “$P1$”. I-refresh ang index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Walang filename ang napiling file."
+  },
+  "previewLoading": {
+    "message": "Nilo-load ang preview…"
+  },
+  "previewUnavailable": {
+    "message": "Hindi available ang preview"
+  },
+  "previewUnavailableDescription": {
+    "message": "Hindi ma-preview dito ang ganitong uri ng file. Maaari mo pa rin itong i-download."
+  },
+  "downloadButton": {
+    "message": "I-download"
+  },
+  "phFileRequestFailed": {
+    "message": "Nabigo ang kahilingan sa file ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Suporta"
+  },
+  "supportTitle": {
+    "message": "Suportahan ang pag-develop ng GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Kung nakakatipid sa oras ang GPT Space Manager, maaari mong boluntaryong suportahan ang patuloy na development at mga susunod na pagpapahusay."
+  },
+  "monthlySupport": {
+    "message": "Buwanang suporta"
+  },
+  "monthlySupportDescription": {
+    "message": "Ang card support ay pinoproseso ng Stripe sa bagong tab."
+  },
+  "subscribeMonthly": {
+    "message": "Mag-subscribe · $P1$/buwan",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Sariling halaga"
+  },
+  "chooseCustomAmount": {
+    "message": "Pumili ng custom na halaga"
+  },
+  "orDivider": {
+    "message": "o"
+  },
+  "cryptoSupport": {
+    "message": "Isang beses na crypto support"
+  },
+  "cryptoSupportDescription": {
+    "message": "Pumili ng network, pagkatapos ay kopyahin ang address."
+  },
+  "networkLabel": {
+    "message": "Network"
+  },
+  "copyAddress": {
+    "message": "Kopyahin ang address"
+  },
+  "copied": {
+    "message": "Nakopya"
+  },
+  "couldNotCopy": {
+    "message": "Hindi makopya"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Huwag na itong awtomatikong ipakita muli"
+  },
+  "supportOptionalNote": {
+    "message": "Opsyonal ang suporta at hindi ito nag-a-unlock ng features."
+  },
+  "supportCheckoutFailed": {
+    "message": "Hindi mabuksan ang support page."
+  },
+  "projectFilesTitle": {
+    "message": "Mga file ng proyekto"
+  },
+  "projectFilesSubtitle": {
+    "message": "Maghanap, mag-filter, mag-preview, pumili, at mag-delete ng mga file mula sa proyektong ito."
+  },
+  "searchProjectFiles": {
+    "message": "Maghanap sa mga file ng proyekto"
+  },
+  "projectFilesLoading": {
+    "message": "Nilo-load ang mga file ng proyekto…"
+  },
+  "projectFilesNoCache": {
+    "message": "Pumili ng mga file para i-preview o i-delete."
+  },
+  "projectFilesLoaded": {
+    "message": "Na-load ang $P1$ file ng proyekto",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "Naglo-load pa ang $P1$ file ID · i-refresh bago i-delete ang mga file na ito",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "I-refresh"
+  },
+  "projectNoFiles": {
+    "message": "Walang file ng proyekto"
+  },
+  "projectAccessLoading": {
+    "message": "Naglo-load pa ang access sa proyekto. Subukan ulit maya-maya; i-reload ang page ng proyekto kung hindi pa rin available."
+  },
+  "projectFileIdsLoading": {
+    "message": "Naglo-load pa ang ilang project file ID. I-refresh at subukan ulit."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Hindi nakita ang upload control ng proyekto. I-reload ang page ng proyekto."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ ang napili. Aalisin sa proyektong ito ang mga na-delete na file.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Hindi pa handa ang access sa proyekto. I-reload ang page ng proyekto at subukan ulit."
+  },
+  "phProjectIdMissing": {
+    "message": "Hindi matukoy ang ChatGPT project na ito."
+  },
+  "phProjectFileMetadata": {
+    "message": "Walang project file ID ang “$P1$”. I-refresh ang mga file ng proyekto.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Mga seksiyon ng espasyo"
+  },
+  "tabSuggested": {
+    "message": "Mga mungkahi"
+  },
+  "tabFavorites": {
+    "message": "Mga paborito"
+  },
+  "tabFolders": {
+    "message": "Mga folder"
+  },
+  "tabImages": {
+    "message": "Mga Larawan"
+  },
+  "tabAll": {
+    "message": "Lahat"
+  },
+  "newFolder": {
+    "message": "Bagong folder"
+  },
+  "uploadFiles": {
+    "message": "Mag-upload ng mga file"
+  },
+  "viewOptions": {
+    "message": "Mga opsyon sa view"
+  },
+  "listView": {
+    "message": "Tingin bilang listahan"
+  },
+  "gridView": {
+    "message": "Tingin bilang grid"
+  },
+  "sortBy": {
+    "message": "Isaayos ayon sa"
+  },
+  "sortDirection": {
+    "message": "Baligtarin ang ayos"
+  },
+  "parentFolder": {
+    "message": "Nakapaloob na folder"
+  },
+  "fileActions": {
+    "message": "Mga aksiyon sa file"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Hindi available ang aksiyong ito sa kasalukuyang view."
+  },
+  "folderFilterLabel": {
+    "message": "Folder"
+  },
+  "folderAllOption": {
+    "message": "Lahat ng folder"
+  },
+  "folderRootOption": {
+    "message": "Wala sa folder"
+  },
+  "folderUnknownOption": {
+    "message": "Hindi kilalang folder"
+  },
+  "nativeOnlyDelete": {
+    "message": "Piliin ang mga file na may kumpletong impormasyon para sa pagbura."
+  },
+  "unstarButton": {
+    "message": "Alisin sa mga paborito"
+  },
+  "openButton": {
+    "message": "Buksan"
+  },
+  "folderBusy": {
+    "message": "Pinoproseso…"
+  },
+  "nativeMoreOptions": {
+    "message": "Higit pang aksiyon ng ChatGPT"
+  },
+  "folderCreated": {
+    "message": "Nagawa ang folder"
+  },
+  "moveOnlyFiles": {
+    "message": "Piliin ang mga file na may wastong ID sa library. Hindi maaaring ilipat ang mga folder gamit ang aksyong ito."
+  },
+  "moveNoFolders": {
+    "message": "Gumawa muna ng folder o i-refresh ang library."
+  },
+  "folderName": {
+    "message": "Pangalan ng folder"
+  },
+  "moveLimit": {
+    "message": "Maglipat ng hanggang 250 file sa bawat pagkakataon."
+  },
+  "starButton": {
+    "message": "Idagdag sa mga paborito"
+  },
+  "folderLocation": {
+    "message": "Lokasyon"
+  },
+  "moveToFolder": {
+    "message": "Ilipat sa folder"
+  },
+  "renameFolder": {
+    "message": "Palitan ang pangalan ng folder"
+  },
+  "folderUpdated": {
+    "message": "Na-update ang folder"
+  },
+  "folderInvalidName": {
+    "message": "Pumili ng wastong pangalan na walang slash."
+  },
+  "folderInvalidDestination": {
+    "message": "Pumili ng ibang folder sa labas ng folder na ito."
+  },
+  "spaceTitle": {
+    "message": "Mga espasyo"
+  },
+  "spaceSubtitle": {
+    "message": "Ang iyong mga file at artifact sa iisang lugar"
+  },
+  "spaceSearch": {
+    "message": "Maghanap ng mga file at artifact"
+  },
+  "spaceSections": {
+    "message": "Mga seksiyon ng espasyo"
+  },
+  "spaceCreateArtifact": {
+    "message": "Gumawa ng artifact"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Hindi available ang aksiyong ito sa kasalukuyang view."
+  },
+  "spaceMoreActions": {
+    "message": "Higit pang aksiyon ng ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "Lokal na naka-cache ang mga file. Buksan ang mga artifact para pamahalaan ang mga ito."
+  },
+  "spaceSectionAll": {
+    "message": "Lahat"
+  },
+  "spaceSectionSuggested": {
+    "message": "Mga mungkahi"
+  },
+  "spaceSectionPages": {
+    "message": "Mga pahina"
+  },
+  "spaceSectionSlides": {
+    "message": "Mga Slide"
+  },
+  "spaceSectionSheets": {
+    "message": "Mga Spreadsheet"
+  },
+  "spaceSectionImages": {
+    "message": "Mga Larawan"
+  },
+  "spaceSectionSites": {
+    "message": "Mga site"
+  },
+  "spaceSectionFavorites": {
+    "message": "Mga paborito"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Mga whiteboard"
+  },
+  "spaceSectionFiles": {
+    "message": "Mga file"
+  },
+  "spaceSectionFolders": {
+    "message": "Mga folder"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Mga artifact"
+  },
+  "spaceNoItems": {
+    "message": "Walang tumutugmang item"
+  },
+  "sourceLabel": {
+    "message": "Pinagmulan"
+  },
+  "sourceUploaded": {
+    "message": "Na-upload"
+  },
+  "sourceGenerated": {
+    "message": "Nabuo"
+  },
+  "hideFolders": {
+    "message": "Itago ang mga folder"
+  },
+  "showFolders": {
+    "message": "Ipakita ang mga folder"
+  },
+  "folderChecking": {
+    "message": "Sinusuri ang mga folder…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Dalas ng pagbabayad"
+  },
+  "oneTimeSupport": {
+    "message": "Isang beses na suporta"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Magbayad nang isang beses sa pamamagitan ng Stripe gamit ang card o ibang available na paraan. Walang gagawing subscription."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Hindi pa naka-configure ang isang beses na pagbabayad sa Stripe. Walang sinimulang bayad."
+  },
+  "clearIndexHint": {
+    "message": "I-clear lamang ang naka-save na listahan. Hindi magbabago ang iyong mga file sa ChatGPT."
+  },
+  "expandFolder": {
+    "message": "Palawakin"
+  },
+  "collapseFolder": {
+    "message": "Isara ang mga nilalaman"
+  },
+  "expandRecursive": {
+    "message": "Palawakin ang lahat ng subfolder"
+  },
+  "collapseRecursive": {
+    "message": "Isara ang lahat ng subfolder"
+  },
+  "deleteFolder": {
+    "message": "Burahin ang folder"
+  },
+  "deleteFolderWarning": {
+    "message": "Aalisin nito ang folder sa iyong library sa ChatGPT. Maaari ding maapektuhan ang mga file at subfolder. Hindi na mababawi ang aksyong ito."
+  },
+  "emptyFolder": {
+    "message": "Walang laman na folder"
+  },
+  "folderOperationFailed": {
+    "message": "Nabigo ang operasyon sa folder."
+  },
+  "sourceVerifiedNote": {
+    "message": "Mga file lang na na-verify ng source filter ng ChatGPT ang ipinapakita. Maaaring hindi pa naklasipika ang ibang naka-cache na file."
+  },
+  "reconnectExtension": {
+    "message": "Na-update ang extension. I-refresh ang tab na ito ng ChatGPT para muling kumonekta."
+  },
+  "folderNotChecked": {
+    "message": "Hindi pa nasusuri"
+  },
+  "folderContents": {
+    "message": "Mga item sa loob: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Inilipat: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Nilaktawan: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Hindi na-update ang paborito."
+  },
+  "untitledArtifact": {
+    "message": "Walang pamagat"
+  },
+  "folderAllReady": {
+    "message": "Napapanahon na ang lahat ng folder"
+  },
+  "supportOneTimePay": {
+    "message": "Magbayad nang isang beses · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Pagsusuri ng problema"
+  },
+  "diagnosticsDescription": {
+    "message": "I-record ang problema, suriin at isumite ang ulat na inalisan ng sensitibong datos. Walang upload bago kumpirmahin."
+  },
+  "diagnosticsRecording": {
+    "message": "Nagre-record"
+  },
+  "diagnosticsReady": {
+    "message": "Handa ang recording"
+  },
+  "diagnosticsIdle": {
+    "message": "Hindi nagre-record"
+  },
+  "diagnosticsRecord": {
+    "message": "I-record"
+  },
+  "diagnosticsReport": {
+    "message": "Iulat ang problema"
+  }
+}

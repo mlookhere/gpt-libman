@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Spravujte knihovnu ChatGPT rychleji díky trvalému indexu, vyhledávání, filtrům, hromadnému výběru a souběžnému mazání."
+  },
+  "actionTitle": {
+    "message": "Přepnout GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Knihovna"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Indexovaná knihovna ChatGPT"
+  },
+  "searchIndexedFiles": {
+    "message": "Hledat v indexovaných souborech"
+  },
+  "clearSearch": {
+    "message": "Vymazat hledání"
+  },
+  "newButton": {
+    "message": "Nový"
+  },
+  "settingsTitle": {
+    "message": "Nastavení"
+  },
+  "viewButton": {
+    "message": "Zobrazit"
+  },
+  "detailsButton": {
+    "message": "Podrobnosti"
+  },
+  "noIndexYet": {
+    "message": "Zatím bez indexu"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Jednou indexujte a pak procházejte všechny soubory lokálně."
+  },
+  "clearIndexButton": {
+    "message": "Vymazat index"
+  },
+  "fullSyncButton": {
+    "message": "Úplná synchronizace"
+  },
+  "indexLibraryButton": {
+    "message": "Indexovat knihovnu"
+  },
+  "fileTypeFilters": {
+    "message": "Filtry typů souborů"
+  },
+  "selectVisibleFiles": {
+    "message": "Vybrat viditelné soubory"
+  },
+  "columnName": {
+    "message": "Název"
+  },
+  "columnType": {
+    "message": "Typ"
+  },
+  "columnModified": {
+    "message": "Upraveno"
+  },
+  "columnSize": {
+    "message": "Velikost"
+  },
+  "clearSelectionButton": {
+    "message": "Vymazat"
+  },
+  "deleteButton": {
+    "message": "Smazat"
+  },
+  "libraryAccessLoading": {
+    "message": "Přístup ke knihovně se stále načítá. Zkuste to za chvíli znovu; pokud zůstane nedostupný, obnovte stránku."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Dávku indexu se nepodařilo uložit."
+  },
+  "addedNewFile": {
+    "message": "Přidán $P1$ nový soubor.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Přidáno $P1$ nových souborů.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Nebyly nalezeny žádné nové soubory."
+  },
+  "fullSyncComplete": {
+    "message": "Úplná synchronizace dokončena · $P1$ souborů v mezipaměti.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Synchronizace zastavena."
+  },
+  "syncCouldNotContinue": {
+    "message": "Synchronizaci nebylo možné dokončit."
+  },
+  "localIndexCleared": {
+    "message": "Místní index vymazán."
+  },
+  "deleteFailed": {
+    "message": "Mazání se nezdařilo."
+  },
+  "fileRemoved": {
+    "message": "Odstraněn $P1$ soubor.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "Odstraněno $P1$ souborů.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Smazat $P1$ soubor?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Smazat $P1$ souborů?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "Vybráno $P1$. Smazané soubory budou z této knihovny odstraněny.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ dalších",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Zrušit"
+  },
+  "deleteCount": {
+    "message": "Smazat $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Dokončeno, selhalo: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Mazání $P1$ souboru",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Mazání $P1$ souborů",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "celkem $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "Dokončeno $P1$ z $P2$ · aktivní: $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "dokončeno"
+  },
+  "statusDeleted": {
+    "message": "smazáno"
+  },
+  "statusAlreadyGone": {
+    "message": "již neexistuje"
+  },
+  "statusFailed": {
+    "message": "selhalo"
+  },
+  "doneButton": {
+    "message": "Hotovo"
+  },
+  "hideButton": {
+    "message": "Skrýt"
+  },
+  "closeButton": {
+    "message": "Zavřít"
+  },
+  "preparingRequests": {
+    "message": "Příprava požadavků…"
+  },
+  "attemptNumber": {
+    "message": "pokus $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Paralelní mazání"
+  },
+  "parallelDeletesDescription": {
+    "message": "Kolik požadavků na smazání souborů může běžet současně."
+  },
+  "retries": {
+    "message": "Opakování"
+  },
+  "retriesDescription": {
+    "message": "Opakovat dočasné chyby sítě, omezení rychlosti a serveru."
+  },
+  "rowsPerPage": {
+    "message": "Řádků na stránku"
+  },
+  "rowsPerPageDescription": {
+    "message": "Ovlivňuje pouze místní vykreslení tabulky; celý index zůstává v mezipaměti."
+  },
+  "syncAutomatically": {
+    "message": "Synchronizovat automaticky"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Okamžitě zobrazit uložený index a při otevření knihovny zkontrolovat nejnovější stránky na nové soubory."
+  },
+  "saveButton": {
+    "message": "Uložit"
+  },
+  "couldNotSaveSettings": {
+    "message": "Nastavení se nepodařilo uložit."
+  },
+  "settingsSaved": {
+    "message": "Nastavení uloženo."
+  },
+  "checkingForNewFiles": {
+    "message": "Kontrola nových souborů"
+  },
+  "syncingFullLibrary": {
+    "message": "Synchronizace celé knihovny"
+  },
+  "serverStatus": {
+    "message": "server $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "výpadek sítě"
+  },
+  "indexRetryMeta": {
+    "message": "Stránka $P1$ · $P2$ · pokus $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Stránka $P1$ · nové: $P2$ · v mezipaměti: $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Stránka $P1$ · v mezipaměti: $P2$ · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Zastavit"
+  },
+  "filesCached": {
+    "message": "$P1$ souborů v mezipaměti",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Synchronizace přerušena"
+  },
+  "quickSync": {
+    "message": "Rychlá synchronizace"
+  },
+  "fullSync": {
+    "message": "Úplná synchronizace"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ byla zastavena po automatických opakováních. Uložený index je stále dostupný.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Knihovnu se po automatických opakováních nepodařilo indexovat. Zkuste to znovu."
+  },
+  "retrySyncButton": {
+    "message": "Opakovat synchronizaci"
+  },
+  "continueFullSyncButton": {
+    "message": "Pokračovat v úplné synchronizaci"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · synchronizováno $P2$ · úplná synchronizace $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · synchronizováno $P2$ · úplná synchronizace nedokončena",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Synchronizovat nyní"
+  },
+  "completeIndexButton": {
+    "message": "Dokončit index"
+  },
+  "noIndexDescription": {
+    "message": "Indexujte jednou. Poté se uložený seznam zobrazí okamžitě a rychlá synchronizace kontroluje pouze nové soubory."
+  },
+  "filterAll": {
+    "message": "Vše"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Obrázky"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "Dokumenty"
+  },
+  "filterSpreadsheets": {
+    "message": "Tabulky"
+  },
+  "filterPresentations": {
+    "message": "Prezentace"
+  },
+  "filterArchives": {
+    "message": "Archivy"
+  },
+  "filterCode": {
+    "message": "Kód"
+  },
+  "filterAudio": {
+    "message": "Zvuk"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Ostatní"
+  },
+  "noMatchingFiles": {
+    "message": "Žádné odpovídající soubory"
+  },
+  "indexYourLibrary": {
+    "message": "Indexovat knihovnu"
+  },
+  "tryAnotherSearch": {
+    "message": "Zkuste jiné hledání nebo typ souboru."
+  },
+  "indexExplanation": {
+    "message": "Index načte celou knihovnu přes kurzorové API a metadata uchová lokálně pro rychlé filtrování."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ z $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Předchozí"
+  },
+  "pagerPage": {
+    "message": "Stránka $P1$ z $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Další"
+  },
+  "fileSelected": {
+    "message": "Vybrán $P1$ soubor",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "Vybráno $P1$ souborů",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Mazání dokončeno · selhalo: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "Dokončeno: $P1$ · aktivní: $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Obrázek"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Dokument"
+  },
+  "typeSheet": {
+    "message": "Tabulka"
+  },
+  "typeSlides": {
+    "message": "Snímky"
+  },
+  "typeArchive": {
+    "message": "Archiv"
+  },
+  "typeCode": {
+    "message": "Kód"
+  },
+  "typeAudio": {
+    "message": "Zvuk"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "Soubor"
+  },
+  "uploadControlNotFound": {
+    "message": "Ovládací prvek pro nahrávání nebyl nalezen. Obnovte stránku knihovny."
+  },
+  "justNow": {
+    "message": "právě teď"
+  },
+  "deleteStateStarting": {
+    "message": "Spouštění"
+  },
+  "deleteStateDeleting": {
+    "message": "Mazání"
+  },
+  "deleteStateMoving": {
+    "message": "Přesun do koše"
+  },
+  "deleteStateFinalizing": {
+    "message": "Dokončování"
+  },
+  "deleteStateRetrying": {
+    "message": "Opakování"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Přístup ke knihovně ještě není připraven. Jednou obnovte stránku knihovny a zkuste to znovu."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Formát odpovědi knihovny se změnil a nebylo možné jej přečíst."
+  },
+  "phIndexRequestFailed": {
+    "message": "Požadavek na index knihovny selhal ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Sledovaný požadavek knihovny již není platný."
+  },
+  "phNoFilesSelected": {
+    "message": "Nebyly vybrány žádné soubory."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Přístup ke knihovně není připraven. Obnovte stránku knihovny a zkuste to znovu."
+  },
+  "phCancelled": {
+    "message": "Zrušeno"
+  },
+  "phRetryLimitReached": {
+    "message": "Dosažen limit opakování."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Přístup ke knihovně vypršel. Obnovte stránku a zkuste to znovu."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Mazání selhalo ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Potvrzovací stream mazání skončil předčasně."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "„$P1$“ potřebuje obnovený index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "U „$P1$“ chybí metadata souboru. Obnovte index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "U „$P1$“ chybí metadata složky. Obnovte index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Vybraný soubor nemá název."
+  },
+  "previewLoading": {
+    "message": "Načítání náhledu…"
+  },
+  "previewUnavailable": {
+    "message": "Náhled není k dispozici"
+  },
+  "previewUnavailableDescription": {
+    "message": "Tento typ souboru zde nelze zobrazit v náhledu. Stále si ho můžete stáhnout."
+  },
+  "downloadButton": {
+    "message": "Stáhnout"
+  },
+  "phFileRequestFailed": {
+    "message": "Požadavek na soubor selhal ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Podpořit"
+  },
+  "supportTitle": {
+    "message": "Podpořte vývoj GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Pokud vám GPT Space Manager šetří čas, můžete dobrovolně podpořit další vývoj a budoucí vylepšení."
+  },
+  "monthlySupport": {
+    "message": "Měsíční podpora"
+  },
+  "monthlySupportDescription": {
+    "message": "Platba kartou probíhá přes Stripe na nové kartě."
+  },
+  "subscribeMonthly": {
+    "message": "Odebírat · $P1$/měsíc",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Vlastní"
+  },
+  "chooseCustomAmount": {
+    "message": "Zvolit vlastní částku"
+  },
+  "orDivider": {
+    "message": "nebo"
+  },
+  "cryptoSupport": {
+    "message": "Jednorázová podpora kryptoměnou"
+  },
+  "cryptoSupportDescription": {
+    "message": "Vyberte síť a poté zkopírujte adresu."
+  },
+  "networkLabel": {
+    "message": "Síť"
+  },
+  "copyAddress": {
+    "message": "Kopírovat adresu"
+  },
+  "copied": {
+    "message": "Zkopírováno"
+  },
+  "couldNotCopy": {
+    "message": "Nepodařilo se zkopírovat"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Příště nezobrazovat automaticky"
+  },
+  "supportOptionalNote": {
+    "message": "Podpora je dobrovolná a neodemyká žádné funkce."
+  },
+  "supportCheckoutFailed": {
+    "message": "Stránku podpory se nepodařilo otevřít."
+  },
+  "projectFilesTitle": {
+    "message": "Soubory projektu"
+  },
+  "projectFilesSubtitle": {
+    "message": "Vyhledávejte, filtrujte, zobrazujte náhledy, vybírejte a odstraňujte soubory z tohoto projektu."
+  },
+  "searchProjectFiles": {
+    "message": "Hledat v souborech projektu"
+  },
+  "projectFilesLoading": {
+    "message": "Načítání souborů projektu…"
+  },
+  "projectFilesNoCache": {
+    "message": "Vyberte soubory pro náhled nebo odstranění."
+  },
+  "projectFilesLoaded": {
+    "message": "Načteno $P1$ souborů projektu",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ identifikátorů souborů se stále načítá · před odstraněním těchto souborů obnovte stránku",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Obnovit"
+  },
+  "projectNoFiles": {
+    "message": "Žádné soubory projektu"
+  },
+  "projectAccessLoading": {
+    "message": "Přístup k projektu se stále načítá. Zkuste to za chvíli znovu; pokud zůstane nedostupný, znovu načtěte stránku projektu."
+  },
+  "projectFileIdsLoading": {
+    "message": "Některé identifikátory souborů projektu se stále načítají. Obnovte a zkuste to znovu."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Ovládací prvek pro nahrávání do projektu nebyl nalezen. Znovu načtěte stránku projektu."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "Vybráno $P1$. Odstraněné soubory budou z tohoto projektu odebrány.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Přístup k projektu není připraven. Znovu načtěte stránku projektu a zkuste to znovu."
+  },
+  "phProjectIdMissing": {
+    "message": "Tento projekt ChatGPT se nepodařilo identifikovat."
+  },
+  "phProjectFileMetadata": {
+    "message": "Souboru „$P1$“ chybí identifikátor projektového souboru. Obnovte soubory projektu.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Sekce prostoru"
+  },
+  "tabSuggested": {
+    "message": "Doporučené"
+  },
+  "tabFavorites": {
+    "message": "Oblíbené"
+  },
+  "tabFolders": {
+    "message": "Složky"
+  },
+  "tabImages": {
+    "message": "Obrázky"
+  },
+  "tabAll": {
+    "message": "Vše"
+  },
+  "newFolder": {
+    "message": "Nová složka"
+  },
+  "uploadFiles": {
+    "message": "Nahrát soubory"
+  },
+  "viewOptions": {
+    "message": "Možnosti zobrazení"
+  },
+  "listView": {
+    "message": "Zobrazení seznamu"
+  },
+  "gridView": {
+    "message": "Zobrazení mřížky"
+  },
+  "sortBy": {
+    "message": "Seřadit podle"
+  },
+  "sortDirection": {
+    "message": "Obrátit pořadí"
+  },
+  "parentFolder": {
+    "message": "Nadřazená složka"
+  },
+  "fileActions": {
+    "message": "Akce souboru"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Tato akce není v aktuálním zobrazení dostupná."
+  },
+  "folderFilterLabel": {
+    "message": "Složka"
+  },
+  "folderAllOption": {
+    "message": "Všechny složky"
+  },
+  "folderRootOption": {
+    "message": "Mimo složky"
+  },
+  "folderUnknownOption": {
+    "message": "Neznámá složka"
+  },
+  "nativeOnlyDelete": {
+    "message": "Vyberte soubory s úplnými údaji pro odstranění."
+  },
+  "unstarButton": {
+    "message": "Odebrat z oblíbených"
+  },
+  "openButton": {
+    "message": "Otevřít"
+  },
+  "folderBusy": {
+    "message": "Zpracování…"
+  },
+  "nativeMoreOptions": {
+    "message": "Další akce ChatGPT"
+  },
+  "folderCreated": {
+    "message": "Složka vytvořena"
+  },
+  "moveOnlyFiles": {
+    "message": "Vyberte soubory s platnými ID knihovny. Touto akcí nelze přesouvat složky."
+  },
+  "moveNoFolders": {
+    "message": "Nejprve vytvořte složku nebo obnovte knihovnu."
+  },
+  "folderName": {
+    "message": "Název složky"
+  },
+  "moveLimit": {
+    "message": "Přesuňte nejvýše 250 souborů najednou."
+  },
+  "starButton": {
+    "message": "Přidat do oblíbených"
+  },
+  "folderLocation": {
+    "message": "Umístění"
+  },
+  "moveToFolder": {
+    "message": "Přesunout do složky"
+  },
+  "renameFolder": {
+    "message": "Přejmenovat složku"
+  },
+  "folderUpdated": {
+    "message": "Složka aktualizována"
+  },
+  "folderInvalidName": {
+    "message": "Zvolte platný název bez lomítek."
+  },
+  "folderInvalidDestination": {
+    "message": "Vyberte jinou složku mimo tuto složku."
+  },
+  "spaceTitle": {
+    "message": "Prostory"
+  },
+  "spaceSubtitle": {
+    "message": "Vaše soubory a artefakty na jednom místě"
+  },
+  "spaceSearch": {
+    "message": "Hledat soubory a artefakty"
+  },
+  "spaceSections": {
+    "message": "Sekce prostoru"
+  },
+  "spaceCreateArtifact": {
+    "message": "Vytvořit artefakt"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Tato akce není v aktuálním zobrazení dostupná."
+  },
+  "spaceMoreActions": {
+    "message": "Další akce ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "Soubory se ukládají do místní mezipaměti. Artefakty otevřete a spravujte."
+  },
+  "spaceSectionAll": {
+    "message": "Vše"
+  },
+  "spaceSectionSuggested": {
+    "message": "Doporučené"
+  },
+  "spaceSectionPages": {
+    "message": "Stránky"
+  },
+  "spaceSectionSlides": {
+    "message": "Snímky"
+  },
+  "spaceSectionSheets": {
+    "message": "Tabulky"
+  },
+  "spaceSectionImages": {
+    "message": "Obrázky"
+  },
+  "spaceSectionSites": {
+    "message": "Weby"
+  },
+  "spaceSectionFavorites": {
+    "message": "Oblíbené"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Tabule"
+  },
+  "spaceSectionFiles": {
+    "message": "Soubory"
+  },
+  "spaceSectionFolders": {
+    "message": "Složky"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artefakty"
+  },
+  "spaceNoItems": {
+    "message": "Žádné odpovídající položky"
+  },
+  "sourceLabel": {
+    "message": "Zdroj"
+  },
+  "sourceUploaded": {
+    "message": "Nahrané"
+  },
+  "sourceGenerated": {
+    "message": "Vygenerované"
+  },
+  "hideFolders": {
+    "message": "Skrýt složky"
+  },
+  "showFolders": {
+    "message": "Zobrazit složky"
+  },
+  "folderChecking": {
+    "message": "Kontrola složek…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Frekvence plateb"
+  },
+  "oneTimeSupport": {
+    "message": "Jednorázová podpora"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Zaplaťte jednou přes Stripe kartou nebo jiným dostupným způsobem. Nevznikne žádné předplatné."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Jednorázová platba přes Stripe není nastavena. Žádná platba nebyla zahájena."
+  },
+  "clearIndexHint": {
+    "message": "Vymažte pouze uložený seznam. Vaše soubory ChatGPT zůstanou beze změny."
+  },
+  "expandFolder": {
+    "message": "Rozbalit"
+  },
+  "collapseFolder": {
+    "message": "Sbalit"
+  },
+  "expandRecursive": {
+    "message": "Rozbalit všechny podsložky"
+  },
+  "collapseRecursive": {
+    "message": "Sbalit všechny podsložky"
+  },
+  "deleteFolder": {
+    "message": "Odstranit složku"
+  },
+  "deleteFolderWarning": {
+    "message": "Tím odstraníte složku z knihovny ChatGPT. Mohou být ovlivněny také soubory a podsložky. Tuto akci nelze vrátit zpět."
+  },
+  "emptyFolder": {
+    "message": "Prázdná složka"
+  },
+  "folderOperationFailed": {
+    "message": "Operace se složkou selhala."
+  },
+  "sourceVerifiedNote": {
+    "message": "Zobrazují se pouze soubory ověřené filtrem zdroje ChatGPT. Jiné soubory v mezipaměti mohou zůstat nezařazené."
+  },
+  "reconnectExtension": {
+    "message": "Rozšíření bylo aktualizováno. Obnovte tuto kartu ChatGPT a znovu se připojte."
+  },
+  "folderNotChecked": {
+    "message": "Dosud nezkontrolováno"
+  },
+  "folderContents": {
+    "message": "Položky uvnitř: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Přesunuto: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Přeskočeno: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Oblíbenou položku se nepodařilo aktualizovat."
+  },
+  "untitledArtifact": {
+    "message": "Bez názvu"
+  },
+  "folderAllReady": {
+    "message": "Všechny složky jsou aktuální"
+  },
+  "supportOneTimePay": {
+    "message": "Zaplatit jednorázově · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnostika"
+  },
+  "diagnosticsDescription": {
+    "message": "Zaznamenejte problém, zkontrolujte upravenou zprávu a odešlete ji. Před potvrzením se nic nenahrává."
+  },
+  "diagnosticsRecording": {
+    "message": "Záznam probíhá"
+  },
+  "diagnosticsReady": {
+    "message": "Záznam je připraven"
+  },
+  "diagnosticsIdle": {
+    "message": "Bez záznamu"
+  },
+  "diagnosticsRecord": {
+    "message": "Zaznamenat"
+  },
+  "diagnosticsReport": {
+    "message": "Nahlásit problém"
+  }
+}

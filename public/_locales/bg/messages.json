@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Управлявайте библиотеката на ChatGPT по-бързо с постоянен индекс, търсене, филтри, групов избор и едновременно изтриване."
+  },
+  "actionTitle": {
+    "message": "Превключване на GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Библиотека"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Индексирана библиотека на ChatGPT"
+  },
+  "searchIndexedFiles": {
+    "message": "Търсене в индексирани файлове"
+  },
+  "clearSearch": {
+    "message": "Изчистване на търсенето"
+  },
+  "newButton": {
+    "message": "Нов"
+  },
+  "settingsTitle": {
+    "message": "Настройки"
+  },
+  "viewButton": {
+    "message": "Преглед"
+  },
+  "detailsButton": {
+    "message": "Подробности"
+  },
+  "noIndexYet": {
+    "message": "Все още няма индекс"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Индексирайте веднъж, за да преглеждате всички файлове локално."
+  },
+  "clearIndexButton": {
+    "message": "Изчистване на индекса"
+  },
+  "fullSyncButton": {
+    "message": "Пълна синхронизация"
+  },
+  "indexLibraryButton": {
+    "message": "Индексиране на библиотеката"
+  },
+  "fileTypeFilters": {
+    "message": "Филтри по тип файл"
+  },
+  "selectVisibleFiles": {
+    "message": "Избиране на видимите файлове"
+  },
+  "columnName": {
+    "message": "Име"
+  },
+  "columnType": {
+    "message": "Тип"
+  },
+  "columnModified": {
+    "message": "Променен"
+  },
+  "columnSize": {
+    "message": "Размер"
+  },
+  "clearSelectionButton": {
+    "message": "Изчистване"
+  },
+  "deleteButton": {
+    "message": "Изтриване"
+  },
+  "libraryAccessLoading": {
+    "message": "Достъпът до библиотеката още се зарежда. Опитайте отново след малко; презаредете страницата, ако остане недостъпен."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Пакетът на индекса не можа да бъде запазен."
+  },
+  "addedNewFile": {
+    "message": "Добавен е $P1$ нов файл.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Добавени са $P1$ нови файла.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Не са намерени нови файлове."
+  },
+  "fullSyncComplete": {
+    "message": "Пълната синхронизация завърши · $P1$ файла в кеша.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Синхронизацията е спряна."
+  },
+  "syncCouldNotContinue": {
+    "message": "Синхронизацията не можа да продължи."
+  },
+  "localIndexCleared": {
+    "message": "Локалният индекс е изчистен."
+  },
+  "deleteFailed": {
+    "message": "Изтриването е неуспешно."
+  },
+  "fileRemoved": {
+    "message": "Премахнат е $P1$ файл.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "Премахнати са $P1$ файла.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Да се изтрие ли $P1$ файл?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Да се изтрият ли $P1$ файла?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "Избрани: $P1$. Изтритите файлове се премахват от тази библиотека.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+ още $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Отказ"
+  },
+  "deleteCount": {
+    "message": "Изтриване на $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Завършено с $P1$ неуспешни",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Изтриване на $P1$ файл",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Изтриване на $P1$ файла",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "общо $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "Завършени $P1$ от $P2$ · активни: $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "завършени"
+  },
+  "statusDeleted": {
+    "message": "изтрити"
+  },
+  "statusAlreadyGone": {
+    "message": "вече липсват"
+  },
+  "statusFailed": {
+    "message": "неуспешни"
+  },
+  "doneButton": {
+    "message": "Готово"
+  },
+  "hideButton": {
+    "message": "Скриване"
+  },
+  "closeButton": {
+    "message": "Затваряне"
+  },
+  "preparingRequests": {
+    "message": "Подготовка на заявките…"
+  },
+  "attemptNumber": {
+    "message": "опит $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Паралелни изтривания"
+  },
+  "parallelDeletesDescription": {
+    "message": "Колко заявки за изтриване на файлове могат да се изпълняват едновременно."
+  },
+  "retries": {
+    "message": "Повторни опити"
+  },
+  "retriesDescription": {
+    "message": "Повторен опит при временни мрежови грешки, ограничение на заявките и сървърни грешки."
+  },
+  "rowsPerPage": {
+    "message": "Редове на страница"
+  },
+  "rowsPerPageDescription": {
+    "message": "Управлява само локалното изобразяване на таблицата; пълният индекс остава в кеша."
+  },
+  "syncAutomatically": {
+    "message": "Автоматична синхронизация"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Показва незабавно запазения индекс, след което при отваряне на библиотеката проверява най-новите страници за нови файлове."
+  },
+  "saveButton": {
+    "message": "Запазване"
+  },
+  "couldNotSaveSettings": {
+    "message": "Настройките не можаха да бъдат запазени."
+  },
+  "settingsSaved": {
+    "message": "Настройките са запазени."
+  },
+  "checkingForNewFiles": {
+    "message": "Проверка за нови файлове"
+  },
+  "syncingFullLibrary": {
+    "message": "Синхронизиране на цялата библиотека"
+  },
+  "serverStatus": {
+    "message": "сървър $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "мрежово прекъсване"
+  },
+  "indexRetryMeta": {
+    "message": "Страница $P1$ · $P2$ · опит $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Страница $P1$ · $P2$ нови · $P3$ в кеша",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Страница $P1$ · $P2$ в кеша · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Спиране"
+  },
+  "filesCached": {
+    "message": "$P1$ файла в кеша",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Синхронизацията е прекъсната"
+  },
+  "quickSync": {
+    "message": "Бърза синхронизация"
+  },
+  "fullSync": {
+    "message": "Пълна синхронизация"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ е спряна след автоматични повторни опити. Запазеният индекс все още е наличен.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Библиотеката не можа да бъде индексирана след автоматичните повторни опити. Опитайте отново."
+  },
+  "retrySyncButton": {
+    "message": "Повторна синхронизация"
+  },
+  "continueFullSyncButton": {
+    "message": "Продължаване на пълната синхронизация"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · синхронизирано $P2$ · пълна синхронизация $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · синхронизирано $P2$ · пълната синхронизация не е завършена",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Синхронизиране сега"
+  },
+  "completeIndexButton": {
+    "message": "Завършване на индекса"
+  },
+  "noIndexDescription": {
+    "message": "Индексирайте веднъж. След това запазеният списък се появява веднага, а бързата синхронизация проверява само за нови файлове."
+  },
+  "filterAll": {
+    "message": "Всички"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Изображения"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "Документи"
+  },
+  "filterSpreadsheets": {
+    "message": "Електронни таблици"
+  },
+  "filterPresentations": {
+    "message": "Презентации"
+  },
+  "filterArchives": {
+    "message": "Архиви"
+  },
+  "filterCode": {
+    "message": "Код"
+  },
+  "filterAudio": {
+    "message": "Аудио"
+  },
+  "filterVideo": {
+    "message": "Видео"
+  },
+  "filterOther": {
+    "message": "Други"
+  },
+  "noMatchingFiles": {
+    "message": "Няма съвпадащи файлове"
+  },
+  "indexYourLibrary": {
+    "message": "Индексиране на библиотеката"
+  },
+  "tryAnotherSearch": {
+    "message": "Опитайте друго търсене или тип файл."
+  },
+  "indexExplanation": {
+    "message": "Индексът прочита цялата библиотека чрез нейния cursor API и пази метаданните локално за бързо филтриране."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ от $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Назад"
+  },
+  "pagerPage": {
+    "message": "Страница $P1$ от $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Напред"
+  },
+  "fileSelected": {
+    "message": "Избран е $P1$ файл",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "Избрани са $P1$ файла",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Изтриването завърши · $P1$ неуспешни",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "Завършени: $P1$ · активни: $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Изображение"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Документ"
+  },
+  "typeSheet": {
+    "message": "Таблица"
+  },
+  "typeSlides": {
+    "message": "Слайдове"
+  },
+  "typeArchive": {
+    "message": "Архив"
+  },
+  "typeCode": {
+    "message": "Код"
+  },
+  "typeAudio": {
+    "message": "Аудио"
+  },
+  "typeVideo": {
+    "message": "Видео"
+  },
+  "fileGeneric": {
+    "message": "Файл"
+  },
+  "uploadControlNotFound": {
+    "message": "Контролата за качване не е намерена. Презаредете страницата на библиотеката."
+  },
+  "justNow": {
+    "message": "току-що"
+  },
+  "deleteStateStarting": {
+    "message": "Стартиране"
+  },
+  "deleteStateDeleting": {
+    "message": "Изтриване"
+  },
+  "deleteStateMoving": {
+    "message": "Преместване в кошчето"
+  },
+  "deleteStateFinalizing": {
+    "message": "Завършване"
+  },
+  "deleteStateRetrying": {
+    "message": "Повторен опит"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Достъпът до библиотеката още не е готов. Презаредете веднъж страницата на библиотеката и опитайте отново."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Форматът на отговора на библиотеката е променен и не може да бъде прочетен."
+  },
+  "phIndexRequestFailed": {
+    "message": "Заявката за индекс на библиотеката е неуспешна ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Наблюдаваната заявка към библиотеката вече не е валидна."
+  },
+  "phNoFilesSelected": {
+    "message": "Не са избрани файлове."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Достъпът до библиотеката не е готов. Презаредете страницата на библиотеката и опитайте отново."
+  },
+  "phCancelled": {
+    "message": "Отменено"
+  },
+  "phRetryLimitReached": {
+    "message": "Достигнат е лимитът за повторни опити."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Достъпът до библиотеката е изтекъл. Презаредете страницата и опитайте отново."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Изтриването е неуспешно ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Потокът за потвърждение на изтриването приключи преждевременно."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "„$P1$“ изисква обновен индекс.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "За „$P1$“ липсват метаданни на файла. Обновете индекса.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "За „$P1$“ липсват метаданни на папката. Обновете индекса.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Избран файл няма име."
+  },
+  "previewLoading": {
+    "message": "Зареждане на визуализацията…"
+  },
+  "previewUnavailable": {
+    "message": "Визуализацията не е налична"
+  },
+  "previewUnavailableDescription": {
+    "message": "Този тип файл не може да се визуализира тук. Все още можете да го изтеглите."
+  },
+  "downloadButton": {
+    "message": "Изтегляне"
+  },
+  "phFileRequestFailed": {
+    "message": "Заявката за файла е неуспешна ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Подкрепа"
+  },
+  "supportTitle": {
+    "message": "Подкрепете разработката на GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Ако GPT Space Manager ви спестява време, можете по желание да подкрепите по-нататъшната разработка и бъдещите подобрения."
+  },
+  "monthlySupport": {
+    "message": "Месечна подкрепа"
+  },
+  "monthlySupportDescription": {
+    "message": "Плащането с карта се обработва от Stripe в нов раздел."
+  },
+  "subscribeMonthly": {
+    "message": "Абониране · $P1$/месец",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Друга сума"
+  },
+  "chooseCustomAmount": {
+    "message": "Изберете друга сума"
+  },
+  "orDivider": {
+    "message": "или"
+  },
+  "cryptoSupport": {
+    "message": "Еднократна крипто подкрепа"
+  },
+  "cryptoSupportDescription": {
+    "message": "Изберете мрежа, след което копирайте адреса."
+  },
+  "networkLabel": {
+    "message": "Мрежа"
+  },
+  "copyAddress": {
+    "message": "Копиране на адрес"
+  },
+  "copied": {
+    "message": "Копирано"
+  },
+  "couldNotCopy": {
+    "message": "Неуспешно копиране"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Да не се показва автоматично отново"
+  },
+  "supportOptionalNote": {
+    "message": "Подкрепата е доброволна и не отключва функции."
+  },
+  "supportCheckoutFailed": {
+    "message": "Страницата за подкрепа не можа да се отвори."
+  },
+  "projectFilesTitle": {
+    "message": "Файлове на проекта"
+  },
+  "projectFilesSubtitle": {
+    "message": "Търсете, филтрирайте, преглеждайте, избирайте и изтривайте файлове от този проект."
+  },
+  "searchProjectFiles": {
+    "message": "Търсене във файловете на проекта"
+  },
+  "projectFilesLoading": {
+    "message": "Зареждане на файловете на проекта…"
+  },
+  "projectFilesNoCache": {
+    "message": "Изберете файлове за преглед или изтриване."
+  },
+  "projectFilesLoaded": {
+    "message": "Заредени са $P1$ файла на проекта",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ идентификатора на файлове все още се зареждат · опреснете преди да изтриете тези файлове",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Опресняване"
+  },
+  "projectNoFiles": {
+    "message": "Няма файлове на проекта"
+  },
+  "projectAccessLoading": {
+    "message": "Достъпът до проекта все още се зарежда. Опитайте отново след малко; презаредете страницата на проекта, ако остане недостъпна."
+  },
+  "projectFileIdsLoading": {
+    "message": "Някои идентификатори на файловете на проекта все още се зареждат. Опреснете и опитайте отново."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Контролата за качване в проекта не беше намерена. Презаредете страницата на проекта."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "Избрани: $P1$. Изтритите файлове се премахват от този проект.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Достъпът до проекта не е готов. Презаредете страницата на проекта и опитайте отново."
+  },
+  "phProjectIdMissing": {
+    "message": "Този проект на ChatGPT не можа да бъде идентифициран."
+  },
+  "phProjectFileMetadata": {
+    "message": "На „$P1$“ липсва идентификаторът на проектния файл. Опреснете файловете на проекта.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Раздели на пространството"
+  },
+  "tabSuggested": {
+    "message": "Предложени"
+  },
+  "tabFavorites": {
+    "message": "Любими"
+  },
+  "tabFolders": {
+    "message": "Папки"
+  },
+  "tabImages": {
+    "message": "Изображения"
+  },
+  "tabAll": {
+    "message": "Всички"
+  },
+  "newFolder": {
+    "message": "Нова папка"
+  },
+  "uploadFiles": {
+    "message": "Качване на файлове"
+  },
+  "viewOptions": {
+    "message": "Опции за изглед"
+  },
+  "listView": {
+    "message": "Списъчен изглед"
+  },
+  "gridView": {
+    "message": "Изглед на мрежа"
+  },
+  "sortBy": {
+    "message": "Сортиране по"
+  },
+  "sortDirection": {
+    "message": "Обратно сортиране"
+  },
+  "parentFolder": {
+    "message": "Родителска папка"
+  },
+  "fileActions": {
+    "message": "Действия с файл"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Това действие не е достъпно в текущия изглед."
+  },
+  "folderFilterLabel": {
+    "message": "Папка"
+  },
+  "folderAllOption": {
+    "message": "Всички папки"
+  },
+  "folderRootOption": {
+    "message": "Извън папка"
+  },
+  "folderUnknownOption": {
+    "message": "Неизвестна папка"
+  },
+  "nativeOnlyDelete": {
+    "message": "Изберете файлове с пълни данни за изтриване."
+  },
+  "unstarButton": {
+    "message": "Премахване от любими"
+  },
+  "openButton": {
+    "message": "Отвори"
+  },
+  "folderBusy": {
+    "message": "Обработка…"
+  },
+  "nativeMoreOptions": {
+    "message": "Още действия на ChatGPT"
+  },
+  "folderCreated": {
+    "message": "Папката е създадена"
+  },
+  "moveOnlyFiles": {
+    "message": "Изберете файлове с валидни идентификатори в библиотеката. Папки не могат да се местят с това действие."
+  },
+  "moveNoFolders": {
+    "message": "Първо създайте папка или опреснете библиотеката."
+  },
+  "folderName": {
+    "message": "Име на папка"
+  },
+  "moveLimit": {
+    "message": "Местете до 250 файла наведнъж."
+  },
+  "starButton": {
+    "message": "Добавяне в любими"
+  },
+  "folderLocation": {
+    "message": "Местоположение"
+  },
+  "moveToFolder": {
+    "message": "Преместване в папка"
+  },
+  "renameFolder": {
+    "message": "Преименуване на папка"
+  },
+  "folderUpdated": {
+    "message": "Папката е обновена"
+  },
+  "folderInvalidName": {
+    "message": "Изберете валидно име без наклонени черти."
+  },
+  "folderInvalidDestination": {
+    "message": "Изберете друга папка извън тази папка."
+  },
+  "spaceTitle": {
+    "message": "Пространства"
+  },
+  "spaceSubtitle": {
+    "message": "Вашите файлове и артефакти на едно място"
+  },
+  "spaceSearch": {
+    "message": "Търсене на файлове и артефакти"
+  },
+  "spaceSections": {
+    "message": "Раздели на пространството"
+  },
+  "spaceCreateArtifact": {
+    "message": "Създаване на артефакт"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Това действие не е достъпно в текущия изглед."
+  },
+  "spaceMoreActions": {
+    "message": "Още действия на ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "Файловете се кешират локално. Отворете артефактите, за да ги управлявате."
+  },
+  "spaceSectionAll": {
+    "message": "Всички"
+  },
+  "spaceSectionSuggested": {
+    "message": "Предложени"
+  },
+  "spaceSectionPages": {
+    "message": "Страници"
+  },
+  "spaceSectionSlides": {
+    "message": "Слайдове"
+  },
+  "spaceSectionSheets": {
+    "message": "Електронни таблици"
+  },
+  "spaceSectionImages": {
+    "message": "Изображения"
+  },
+  "spaceSectionSites": {
+    "message": "Сайтове"
+  },
+  "spaceSectionFavorites": {
+    "message": "Любими"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Бели дъски"
+  },
+  "spaceSectionFiles": {
+    "message": "Файлове"
+  },
+  "spaceSectionFolders": {
+    "message": "Папки"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Артефакти"
+  },
+  "spaceNoItems": {
+    "message": "Няма съвпадащи елементи"
+  },
+  "sourceLabel": {
+    "message": "Източник"
+  },
+  "sourceUploaded": {
+    "message": "Качени"
+  },
+  "sourceGenerated": {
+    "message": "Генерирани"
+  },
+  "hideFolders": {
+    "message": "Скриване на папки"
+  },
+  "showFolders": {
+    "message": "Показване на папки"
+  },
+  "folderChecking": {
+    "message": "Проверка на папките…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Честота на плащане"
+  },
+  "oneTimeSupport": {
+    "message": "Еднократна подкрепа"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Платете еднократно чрез Stripe с карта или друг наличен метод. Не се създава абонамент."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Еднократното плащане чрез Stripe не е настроено. Не е започнато плащане."
+  },
+  "clearIndexHint": {
+    "message": "Изчистете само запазения списък. Файловете ви в ChatGPT остават непроменени."
+  },
+  "expandFolder": {
+    "message": "Разгъване"
+  },
+  "collapseFolder": {
+    "message": "Свиване"
+  },
+  "expandRecursive": {
+    "message": "Разгъване на всички подпапки"
+  },
+  "collapseRecursive": {
+    "message": "Свиване на всички подпапки"
+  },
+  "deleteFolder": {
+    "message": "Изтриване на папка"
+  },
+  "deleteFolderWarning": {
+    "message": "Това премахва папката от библиотеката ви в ChatGPT. Файловете и подпапките също може да бъдат засегнати. Действието не може да се отмени."
+  },
+  "emptyFolder": {
+    "message": "Празна папка"
+  },
+  "folderOperationFailed": {
+    "message": "Операцията с папката е неуспешна."
+  },
+  "sourceVerifiedNote": {
+    "message": "Показват се само файлове, проверени от филтъра за източник на ChatGPT. Други кеширани файлове може да не са класифицирани."
+  },
+  "reconnectExtension": {
+    "message": "Разширението е обновено. Опреснете този раздел на ChatGPT, за да се свържете отново."
+  },
+  "folderNotChecked": {
+    "message": "Все още непроверена"
+  },
+  "folderContents": {
+    "message": "Елементи в папката: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Преместени: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Пропуснати: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Любимият елемент не можа да се обнови."
+  },
+  "untitledArtifact": {
+    "message": "Без заглавие"
+  },
+  "folderAllReady": {
+    "message": "Всички папки са актуални"
+  },
+  "supportOneTimePay": {
+    "message": "Платете еднократно · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Диагностика"
+  },
+  "diagnosticsDescription": {
+    "message": "Запишете проблема, прегледайте и изпратете редактирания отчет. Няма качване преди потвърждение."
+  },
+  "diagnosticsRecording": {
+    "message": "Записване"
+  },
+  "diagnosticsReady": {
+    "message": "Записът е готов"
+  },
+  "diagnosticsIdle": {
+    "message": "Няма запис"
+  },
+  "diagnosticsRecord": {
+    "message": "Запис"
+  },
+  "diagnosticsReport": {
+    "message": "Докладване на проблем"
+  }
+}

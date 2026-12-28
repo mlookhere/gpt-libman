@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "స్థిరమైన ఇండెక్సింగ్, శోధన, ఫిల్టర్లు, బల్క్ ఎంపిక మరియు సమాంతర తొలగింపుతో ChatGPT లైబ్రరీని వేగంగా నిర్వహించండి."
+  },
+  "actionTitle": {
+    "message": "GPT Space Manager ను టాగుల్ చేయండి"
+  },
+  "libraryTitle": {
+    "message": "లైబ్రరీ"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "ఇండెక్స్ చేసిన ChatGPT లైబ్రరీ"
+  },
+  "searchIndexedFiles": {
+    "message": "ఇండెక్స్ చేసిన ఫైళ్లను శోధించండి"
+  },
+  "clearSearch": {
+    "message": "శోధనను క్లియర్ చేయండి"
+  },
+  "newButton": {
+    "message": "కొత్తది"
+  },
+  "settingsTitle": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "viewButton": {
+    "message": "చూడండి"
+  },
+  "detailsButton": {
+    "message": "వివరాలు"
+  },
+  "noIndexYet": {
+    "message": "ఇంకా ఇండెక్స్ లేదు"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "అన్ని ఫైళ్లను స్థానికంగా బ్రౌజ్ చేయడానికి ఒకసారి ఇండెక్స్ చేయండి."
+  },
+  "clearIndexButton": {
+    "message": "ఇండెక్స్ క్లియర్ చేయండి"
+  },
+  "fullSyncButton": {
+    "message": "పూర్తి సింక్"
+  },
+  "indexLibraryButton": {
+    "message": "లైబ్రరీని ఇండెక్స్ చేయండి"
+  },
+  "fileTypeFilters": {
+    "message": "ఫైల్ రకం ఫిల్టర్లు"
+  },
+  "selectVisibleFiles": {
+    "message": "కనిపించే ఫైళ్లను ఎంచుకోండి"
+  },
+  "columnName": {
+    "message": "పేరు"
+  },
+  "columnType": {
+    "message": "రకం"
+  },
+  "columnModified": {
+    "message": "మార్చబడింది"
+  },
+  "columnSize": {
+    "message": "పరిమాణం"
+  },
+  "clearSelectionButton": {
+    "message": "క్లియర్"
+  },
+  "deleteButton": {
+    "message": "తొలగించండి"
+  },
+  "libraryAccessLoading": {
+    "message": "లైబ్రరీ యాక్సెస్ ఇంకా లోడ్ అవుతోంది. కొద్దిసేపటి తర్వాత మళ్లీ ప్రయత్నించండి; అందుబాటులో లేకపోతే పేజీని రీలోడ్ చేయండి."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "ఇండెక్స్ బ్యాచ్‌ను సేవ్ చేయలేకపోయాం."
+  },
+  "addedNewFile": {
+    "message": "$P1$ కొత్త ఫైల్ జోడించబడింది.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "$P1$ కొత్త ఫైళ్లు జోడించబడ్డాయి.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "కొత్త ఫైళ్లు కనబడలేదు."
+  },
+  "fullSyncComplete": {
+    "message": "పూర్తి సింక్ పూర్తయింది · $P1$ ఫైళ్లు క్యాష్ అయ్యాయి.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "సింక్ ఆపబడింది."
+  },
+  "syncCouldNotContinue": {
+    "message": "సింక్ కొనసాగించలేకపోయాం."
+  },
+  "localIndexCleared": {
+    "message": "స్థానిక ఇండెక్స్ క్లియర్ చేయబడింది."
+  },
+  "deleteFailed": {
+    "message": "తొలగింపు విఫలమైంది."
+  },
+  "fileRemoved": {
+    "message": "$P1$ ఫైల్ తొలగించబడింది.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ ఫైళ్లు తొలగించబడ్డాయి.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "$P1$ ఫైల్‌ను తొలగించాలా?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "$P1$ ఫైళ్లను తొలగించాలా?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ ఎంపికయ్యాయి. తొలగించిన ఫైళ్లు ఈ లైబ్రరీ నుండి తీసివేయబడతాయి.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ మరిన్ని",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "రద్దు"
+  },
+  "deleteCount": {
+    "message": "$P1$ తొలగించండి",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "పూర్తి · $P1$ విఫలం",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "$P1$ ఫైల్ తొలగిస్తోంది",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "$P1$ ఫైళ్లు తొలగిస్తున్నాయి",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "మొత్తం $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P2$లో $P1$ పూర్తయ్యాయి · $P3$ సక్రియం",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "పూర్తయింది"
+  },
+  "statusDeleted": {
+    "message": "తొలగించబడింది"
+  },
+  "statusAlreadyGone": {
+    "message": "ఇప్పటికే లేదు"
+  },
+  "statusFailed": {
+    "message": "విఫలం"
+  },
+  "doneButton": {
+    "message": "పూర్తి"
+  },
+  "hideButton": {
+    "message": "దాచు"
+  },
+  "closeButton": {
+    "message": "మూసివేయి"
+  },
+  "preparingRequests": {
+    "message": "అభ్యర్థనలు సిద్ధం చేస్తున్నాం…"
+  },
+  "attemptNumber": {
+    "message": "ప్రయత్నం $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "సమాంతర తొలగింపులు"
+  },
+  "parallelDeletesDescription": {
+    "message": "ఒకేసారి ఎన్ని ఫైల్ తొలగింపు అభ్యర్థనలు నడవగలవు."
+  },
+  "retries": {
+    "message": "మళ్లీ ప్రయత్నాలు"
+  },
+  "retriesDescription": {
+    "message": "తాత్కాలిక నెట్‌వర్క్, రేట్-లిమిట్ మరియు సర్వర్ లోపాలకు మళ్లీ ప్రయత్నించండి."
+  },
+  "rowsPerPage": {
+    "message": "ప్రతి పేజీకి వరుసలు"
+  },
+  "rowsPerPageDescription": {
+    "message": "స్థానిక టేబుల్ రెండరింగ్‌ను మాత్రమే నియంత్రిస్తుంది; పూర్తి ఇండెక్స్ క్యాష్‌లో ఉంటుంది."
+  },
+  "syncAutomatically": {
+    "message": "స్వయంచాలక సింక్"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "సేవ్ చేసిన ఇండెక్స్‌ను వెంటనే చూపించి, లైబ్రరీ తెరిచినప్పుడు కొత్త ఫైళ్ల కోసం తాజా పేజీలను తనిఖీ చేయండి."
+  },
+  "saveButton": {
+    "message": "సేవ్"
+  },
+  "couldNotSaveSettings": {
+    "message": "సెట్టింగ్‌లను సేవ్ చేయలేకపోయాం."
+  },
+  "settingsSaved": {
+    "message": "సెట్టింగ్‌లు సేవ్ అయ్యాయి."
+  },
+  "checkingForNewFiles": {
+    "message": "కొత్త ఫైళ్లను తనిఖీ చేస్తున్నాం"
+  },
+  "syncingFullLibrary": {
+    "message": "పూర్తి లైబ్రరీ సింక్ అవుతోంది"
+  },
+  "serverStatus": {
+    "message": "సర్వర్ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "నెట్‌వర్క్ అంతరాయం"
+  },
+  "indexRetryMeta": {
+    "message": "పేజీ $P1$ · $P2$ · మళ్లీ ప్రయత్నం $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "పేజీ $P1$ · $P2$ కొత్తవి · $P3$ క్యాష్",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "పేజీ $P1$ · $P2$ క్యాష్ · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "ఆపు"
+  },
+  "filesCached": {
+    "message": "$P1$ ఫైళ్లు క్యాష్ అయ్యాయి",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "సింక్ అంతరాయం"
+  },
+  "quickSync": {
+    "message": "త్వరిత సింక్"
+  },
+  "fullSync": {
+    "message": "పూర్తి సింక్"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "స్వయంచాలక మళ్లీ ప్రయత్నాల తర్వాత $P1$ ఆగింది. మీ సేవ్ చేసిన ఇండెక్స్ ఇంకా అందుబాటులో ఉంది.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "స్వయంచాలక మళ్లీ ప్రయత్నాల తర్వాత లైబ్రరీని ఇండెక్స్ చేయలేకపోయాం. మళ్లీ ప్రయత్నించండి."
+  },
+  "retrySyncButton": {
+    "message": "సింక్‌ను మళ్లీ ప్రయత్నించండి"
+  },
+  "continueFullSyncButton": {
+    "message": "పూర్తి సింక్ కొనసాగించండి"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · సింక్ $P2$ · పూర్తి సింక్ $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · సింక్ $P2$ · పూర్తి సింక్ పూర్తికాలేదు",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "ఇప్పుడు సింక్ చేయండి"
+  },
+  "completeIndexButton": {
+    "message": "ఇండెక్స్ పూర్తి చేయండి"
+  },
+  "noIndexDescription": {
+    "message": "ఒకసారి ఇండెక్స్ చేయండి. తర్వాత సేవ్ చేసిన జాబితా వెంటనే కనిపిస్తుంది; త్వరిత సింక్ కొత్త ఫైళ్లను మాత్రమే తనిఖీ చేస్తుంది."
+  },
+  "filterAll": {
+    "message": "అన్నీ"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "చిత్రాలు"
+  },
+  "filterPdfs": {
+    "message": "PDFలు"
+  },
+  "filterDocuments": {
+    "message": "పత్రాలు"
+  },
+  "filterSpreadsheets": {
+    "message": "స్ప్రెడ్‌షీట్‌లు"
+  },
+  "filterPresentations": {
+    "message": "ప్రదర్శనలు"
+  },
+  "filterArchives": {
+    "message": "ఆర్కైవ్‌లు"
+  },
+  "filterCode": {
+    "message": "కోడ్"
+  },
+  "filterAudio": {
+    "message": "ఆడియో"
+  },
+  "filterVideo": {
+    "message": "వీడియో"
+  },
+  "filterOther": {
+    "message": "ఇతర"
+  },
+  "noMatchingFiles": {
+    "message": "సరిపోలే ఫైళ్లు లేవు"
+  },
+  "indexYourLibrary": {
+    "message": "మీ లైబ్రరీని ఇండెక్స్ చేయండి"
+  },
+  "tryAnotherSearch": {
+    "message": "వేరే శోధన లేదా ఫైల్ రకాన్ని ప్రయత్నించండి."
+  },
+  "indexExplanation": {
+    "message": "ఇండెక్స్ కర్సర్ API ద్వారా మొత్తం లైబ్రరీని చదివి వేగవంతమైన ఫిల్టరింగ్ కోసం మెటాడేటాను స్థానికంగా ఉంచుతుంది."
+  },
+  "pagerRange": {
+    "message": "$P3$లో $P1$–$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "మునుపటి"
+  },
+  "pagerPage": {
+    "message": "$P2$లో పేజీ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "తదుపరి"
+  },
+  "fileSelected": {
+    "message": "$P1$ ఫైల్ ఎంపికైంది",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ ఫైళ్లు ఎంపికయ్యాయి",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "తొలగింపు పూర్తయింది · $P1$ విఫలం",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ పూర్తి · $P2$ సక్రియం",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "చిత్రం"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "పత్రం"
+  },
+  "typeSheet": {
+    "message": "షీట్"
+  },
+  "typeSlides": {
+    "message": "స్లైడ్‌లు"
+  },
+  "typeArchive": {
+    "message": "ఆర్కైవ్"
+  },
+  "typeCode": {
+    "message": "కోడ్"
+  },
+  "typeAudio": {
+    "message": "ఆడియో"
+  },
+  "typeVideo": {
+    "message": "వీడియో"
+  },
+  "fileGeneric": {
+    "message": "ఫైల్"
+  },
+  "uploadControlNotFound": {
+    "message": "అప్‌లోడ్ కంట్రోల్ కనబడలేదు. లైబ్రరీ పేజీని రీలోడ్ చేయండి."
+  },
+  "justNow": {
+    "message": "ఇప్పుడే"
+  },
+  "deleteStateStarting": {
+    "message": "ప్రారంభిస్తోంది"
+  },
+  "deleteStateDeleting": {
+    "message": "తొలగిస్తోంది"
+  },
+  "deleteStateMoving": {
+    "message": "ట్రాష్‌కు తరలిస్తోంది"
+  },
+  "deleteStateFinalizing": {
+    "message": "ముగిస్తోంది"
+  },
+  "deleteStateRetrying": {
+    "message": "మళ్లీ ప్రయత్నిస్తోంది"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "లైబ్రరీ యాక్సెస్ ఇంకా సిద్ధంగా లేదు. లైబ్రరీ పేజీని ఒకసారి రీలోడ్ చేసి, తర్వాత మళ్లీ ప్రయత్నించండి."
+  },
+  "phLibraryResponseChanged": {
+    "message": "లైబ్రరీ ప్రతిస్పందన ఫార్మాట్ మారింది మరియు చదవలేకపోయాం."
+  },
+  "phIndexRequestFailed": {
+    "message": "లైబ్రరీ ఇండెక్స్ అభ్యర్థన విఫలమైంది ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "గమనించిన లైబ్రరీ అభ్యర్థన ఇక చెల్లదు."
+  },
+  "phNoFilesSelected": {
+    "message": "ఏ ఫైళ్లు ఎంపిక కాలేదు."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "లైబ్రరీ యాక్సెస్ సిద్ధంగా లేదు. లైబ్రరీ పేజీని రీలోడ్ చేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "phCancelled": {
+    "message": "రద్దు చేయబడింది"
+  },
+  "phRetryLimitReached": {
+    "message": "మళ్లీ ప్రయత్న పరిమితి చేరుకుంది."
+  },
+  "phLibraryAccessExpired": {
+    "message": "లైబ్రరీ యాక్సెస్ గడువు ముగిసింది. పేజీని రీలోడ్ చేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "phDeleteFailedStatus": {
+    "message": "తొలగింపు విఫలమైంది ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "తొలగింపు నిర్ధారణ స్ట్రీమ్ ముందుగానే ముగిసింది."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$”కు రిఫ్రెష్ చేసిన ఇండెక్స్ అవసరం.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$”లో ఫైల్ మెటాడేటా లేదు. ఇండెక్స్‌ను రిఫ్రెష్ చేయండి.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$”లో ఫోల్డర్ మెటాడేటా లేదు. ఇండెక్స్‌ను రిఫ్రెష్ చేయండి.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "ఎంపిక చేసిన ఫైల్‌కు ఫైల్ పేరు లేదు."
+  },
+  "previewLoading": {
+    "message": "ప్రివ్యూ లోడ్ అవుతోంది…"
+  },
+  "previewUnavailable": {
+    "message": "ప్రివ్యూ అందుబాటులో లేదు"
+  },
+  "previewUnavailableDescription": {
+    "message": "ఈ ఫైల్ రకాన్ని ఇక్కడ ప్రివ్యూ చేయలేరు. అయినప్పటికీ మీరు దీన్ని డౌన్‌లోడ్ చేసుకోవచ్చు."
+  },
+  "downloadButton": {
+    "message": "డౌన్‌లోడ్"
+  },
+  "phFileRequestFailed": {
+    "message": "ఫైల్ అభ్యర్థన విఫలమైంది ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "మద్దతు"
+  },
+  "supportTitle": {
+    "message": "GPT Space Manager అభివృద్ధికి మద్దతు ఇవ్వండి"
+  },
+  "supportDescription": {
+    "message": "GPT Space Manager మీ సమయాన్ని ఆదా చేస్తే, కొనసాగుతున్న అభివృద్ధి మరియు భవిష్యత్ మెరుగుదలలకు ఐచ్ఛికంగా మద్దతు ఇవ్వవచ్చు."
+  },
+  "monthlySupport": {
+    "message": "నెలవారీ మద్దతు"
+  },
+  "monthlySupportDescription": {
+    "message": "కార్డ్ మద్దతును కొత్త ట్యాబ్‌లో Stripe నిర్వహిస్తుంది."
+  },
+  "subscribeMonthly": {
+    "message": "సబ్‌స్క్రైబ్ · $P1$/నెల",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "కస్టమ్"
+  },
+  "chooseCustomAmount": {
+    "message": "కస్టమ్ మొత్తాన్ని ఎంచుకోండి"
+  },
+  "orDivider": {
+    "message": "లేదా"
+  },
+  "cryptoSupport": {
+    "message": "ఒక్కసారి క్రిప్టో మద్దతు"
+  },
+  "cryptoSupportDescription": {
+    "message": "నెట్‌వర్క్ ఎంచుకుని, చిరునామాను కాపీ చేయండి."
+  },
+  "networkLabel": {
+    "message": "నెట్‌వర్క్"
+  },
+  "copyAddress": {
+    "message": "చిరునామా కాపీ చేయండి"
+  },
+  "copied": {
+    "message": "కాపీ అయింది"
+  },
+  "couldNotCopy": {
+    "message": "కాపీ చేయలేకపోయాం"
+  },
+  "dontShowSupportPrompt": {
+    "message": "దీన్ని మళ్లీ స్వయంచాలకంగా చూపవద్దు"
+  },
+  "supportOptionalNote": {
+    "message": "మద్దతు ఐచ్ఛికం; ఇది ఫీచర్లను అన్‌లాక్ చేయదు."
+  },
+  "supportCheckoutFailed": {
+    "message": "మద్దతు పేజీని తెరవలేకపోయాం."
+  },
+  "projectFilesTitle": {
+    "message": "ప్రాజెక్ట్ ఫైళ్లు"
+  },
+  "projectFilesSubtitle": {
+    "message": "ఈ ప్రాజెక్ట్‌లోని ఫైళ్లను వెతకండి, ఫిల్టర్ చేయండి, ప్రివ్యూ చేయండి, ఎంచుకోండి మరియు తొలగించండి."
+  },
+  "searchProjectFiles": {
+    "message": "ప్రాజెక్ట్ ఫైళ్లను వెతకండి"
+  },
+  "projectFilesLoading": {
+    "message": "ప్రాజెక్ట్ ఫైళ్లు లోడ్ అవుతున్నాయి…"
+  },
+  "projectFilesNoCache": {
+    "message": "ప్రివ్యూ చేయడానికి లేదా తొలగించడానికి ఫైళ్లను ఎంచుకోండి."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ ప్రాజెక్ట్ ఫైళ్లు లోడ్ అయ్యాయి",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ ఫైల్ IDలు ఇంకా లోడ్ అవుతున్నాయి · ఈ ఫైళ్లను తొలగించే ముందు రిఫ్రెష్ చేయండి",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "రిఫ్రెష్"
+  },
+  "projectNoFiles": {
+    "message": "ప్రాజెక్ట్ ఫైళ్లు లేవు"
+  },
+  "projectAccessLoading": {
+    "message": "ప్రాజెక్ట్ యాక్సెస్ ఇంకా లోడ్ అవుతోంది. కొద్దిసేపటి తర్వాత మళ్లీ ప్రయత్నించండి; అందుబాటులో లేకపోతే ప్రాజెక్ట్ పేజీని మళ్లీ లోడ్ చేయండి."
+  },
+  "projectFileIdsLoading": {
+    "message": "కొన్ని ప్రాజెక్ట్ ఫైల్ IDలు ఇంకా లోడ్ అవుతున్నాయి. రిఫ్రెష్ చేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "projectUploadControlNotFound": {
+    "message": "ప్రాజెక్ట్ అప్‌లోడ్ నియంత్రణ కనబడలేదు. ప్రాజెక్ట్ పేజీని మళ్లీ లోడ్ చేయండి."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ ఎంచుకోబడ్డాయి. తొలగించిన ఫైళ్లు ఈ ప్రాజెక్ట్ నుండి తీసివేయబడతాయి.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "ప్రాజెక్ట్ యాక్సెస్ సిద్ధంగా లేదు. ప్రాజెక్ట్ పేజీని మళ్లీ లోడ్ చేసి ప్రయత్నించండి."
+  },
+  "phProjectIdMissing": {
+    "message": "ఈ ChatGPT ప్రాజెక్ట్‌ను గుర్తించలేకపోయాం."
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” కు ప్రాజెక్ట్ ఫైల్ ID లేదు. ప్రాజెక్ట్ ఫైళ్లను రిఫ్రెష్ చేయండి.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "స్పేస్ విభాగాలు"
+  },
+  "tabSuggested": {
+    "message": "సూచించినవి"
+  },
+  "tabFavorites": {
+    "message": "ఇష్టమైనవి"
+  },
+  "tabFolders": {
+    "message": "ఫోల్డర్‌లు"
+  },
+  "tabImages": {
+    "message": "చిత్రాలు"
+  },
+  "tabAll": {
+    "message": "అన్నీ"
+  },
+  "newFolder": {
+    "message": "కొత్త ఫోల్డర్"
+  },
+  "uploadFiles": {
+    "message": "ఫైళ్లను అప్‌లోడ్ చేయండి"
+  },
+  "viewOptions": {
+    "message": "వీక్షణ ఎంపికలు"
+  },
+  "listView": {
+    "message": "జాబితా వీక్షణ"
+  },
+  "gridView": {
+    "message": "గ్రిడ్ వీక్షణ"
+  },
+  "sortBy": {
+    "message": "దీని ప్రకారం క్రమబద్ధీకరించండి"
+  },
+  "sortDirection": {
+    "message": "క్రమాన్ని తిప్పండి"
+  },
+  "parentFolder": {
+    "message": "మూల ఫోల్డర్"
+  },
+  "fileActions": {
+    "message": "ఫైల్ చర్యలు"
+  },
+  "nativeControlsUnavailable": {
+    "message": "ప్రస్తుత వీక్షణలో ఈ చర్య అందుబాటులో లేదు."
+  },
+  "folderFilterLabel": {
+    "message": "ఫోల్డర్"
+  },
+  "folderAllOption": {
+    "message": "అన్ని ఫోల్డర్‌లు"
+  },
+  "folderRootOption": {
+    "message": "ఫోల్డర్ వెలుపల"
+  },
+  "folderUnknownOption": {
+    "message": "తెలియని ఫోల్డర్"
+  },
+  "nativeOnlyDelete": {
+    "message": "తొలగించడానికి పూర్తి సమాచారం ఉన్న ఫైళ్లను ఎంచుకోండి."
+  },
+  "unstarButton": {
+    "message": "ఇష్టమైన వాటి నుండి తొలగించండి"
+  },
+  "openButton": {
+    "message": "తెరవండి"
+  },
+  "folderBusy": {
+    "message": "ప్రాసెస్ అవుతోంది…"
+  },
+  "nativeMoreOptions": {
+    "message": "మరిన్ని ChatGPT చర్యలు"
+  },
+  "folderCreated": {
+    "message": "ఫోల్డర్ సృష్టించబడింది"
+  },
+  "moveOnlyFiles": {
+    "message": "చెల్లుబాటు అయ్యే లైబ్రరీ ID ఉన్న ఫైళ్లను ఎంచుకోండి. ఈ చర్యతో ఫోల్డర్లను తరలించలేరు."
+  },
+  "moveNoFolders": {
+    "message": "ముందుగా ఫోల్డర్ సృష్టించండి లేదా లైబ్రరీని రిఫ్రెష్ చేయండి."
+  },
+  "folderName": {
+    "message": "ఫోల్డర్ పేరు"
+  },
+  "moveLimit": {
+    "message": "ఒకేసారి గరిష్ఠంగా 250 ఫైళ్లను తరలించండి."
+  },
+  "starButton": {
+    "message": "ఇష్టమైన వాటికి జోడించండి"
+  },
+  "folderLocation": {
+    "message": "స్థానం"
+  },
+  "moveToFolder": {
+    "message": "ఫోల్డర్‌కు తరలించండి"
+  },
+  "renameFolder": {
+    "message": "ఫోల్డర్ పేరు మార్చండి"
+  },
+  "folderUpdated": {
+    "message": "ఫోల్డర్ నవీకరించబడింది"
+  },
+  "folderInvalidName": {
+    "message": "స్లాష్‌లు లేని చెల్లుబాటు అయ్యే పేరును ఎంచుకోండి."
+  },
+  "folderInvalidDestination": {
+    "message": "ఈ ఫోల్డర్ వెలుపల వేరొక ఫోల్డర్‌ను ఎంచుకోండి."
+  },
+  "spaceTitle": {
+    "message": "స్పేస్‌లు"
+  },
+  "spaceSubtitle": {
+    "message": "మీ ఫైళ్లు, ఆర్టిఫాక్ట్‌లు ఒకే చోట"
+  },
+  "spaceSearch": {
+    "message": "ఫైళ్లు, ఆర్టిఫాక్ట్‌లను వెతకండి"
+  },
+  "spaceSections": {
+    "message": "స్పేస్ విభాగాలు"
+  },
+  "spaceCreateArtifact": {
+    "message": "ఆర్టిఫాక్ట్ సృష్టించండి"
+  },
+  "spaceNativeUnavailable": {
+    "message": "ప్రస్తుత వీక్షణలో ఈ చర్య అందుబాటులో లేదు."
+  },
+  "spaceMoreActions": {
+    "message": "మరిన్ని ChatGPT చర్యలు"
+  },
+  "spaceScopeNote": {
+    "message": "ఫైళ్లు స్థానిక క్యాష్‌లో నిల్వ చేయబడతాయి. ఆర్టిఫాక్ట్‌లను నిర్వహించడానికి తెరవండి."
+  },
+  "spaceSectionAll": {
+    "message": "అన్నీ"
+  },
+  "spaceSectionSuggested": {
+    "message": "సూచించినవి"
+  },
+  "spaceSectionPages": {
+    "message": "పేజీలు"
+  },
+  "spaceSectionSlides": {
+    "message": "స్లైడ్‌లు"
+  },
+  "spaceSectionSheets": {
+    "message": "స్ప్రెడ్‌షీట్‌లు"
+  },
+  "spaceSectionImages": {
+    "message": "చిత్రాలు"
+  },
+  "spaceSectionSites": {
+    "message": "సైట్‌లు"
+  },
+  "spaceSectionFavorites": {
+    "message": "ఇష్టమైనవి"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "వైట్‌బోర్డ్‌లు"
+  },
+  "spaceSectionFiles": {
+    "message": "ఫైళ్లు"
+  },
+  "spaceSectionFolders": {
+    "message": "ఫోల్డర్‌లు"
+  },
+  "spaceSectionArtifacts": {
+    "message": "ఆర్టిఫాక్ట్‌లు"
+  },
+  "spaceNoItems": {
+    "message": "సరిపోలే అంశాలు లేవు"
+  },
+  "sourceLabel": {
+    "message": "మూలం"
+  },
+  "sourceUploaded": {
+    "message": "అప్‌లోడ్ చేసినవి"
+  },
+  "sourceGenerated": {
+    "message": "సృష్టించినవి"
+  },
+  "hideFolders": {
+    "message": "ఫోల్డర్‌లను దాచండి"
+  },
+  "showFolders": {
+    "message": "ఫోల్డర్‌లను చూపండి"
+  },
+  "folderChecking": {
+    "message": "ఫోల్డర్‌లను తనిఖీ చేస్తోంది…"
+  },
+  "supportPaymentFrequency": {
+    "message": "చెల్లింపు తరచుదనం"
+  },
+  "oneTimeSupport": {
+    "message": "ఒక్కసారి మద్దతు"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Stripe ద్వారా కార్డుతో లేదా అందుబాటులో ఉన్న మరో పద్ధతితో ఒక్కసారి చెల్లించండి. సభ్యత్వం సృష్టించబడదు."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Stripe ఒక్కసారి చెల్లింపు కాన్ఫిగర్ చేయలేదు. చెల్లింపు ప్రారంభం కాలేదు."
+  },
+  "clearIndexHint": {
+    "message": "సేవ్ చేసిన జాబితాను మాత్రమే తొలగించండి. మీ ChatGPT ఫైళ్లు మారవు."
+  },
+  "expandFolder": {
+    "message": "విస్తరించు"
+  },
+  "collapseFolder": {
+    "message": "కుదించు"
+  },
+  "expandRecursive": {
+    "message": "అన్ని ఉపఫోల్డర్లను విస్తరించు"
+  },
+  "collapseRecursive": {
+    "message": "అన్ని ఉపఫోల్డర్లను కుదించు"
+  },
+  "deleteFolder": {
+    "message": "ఫోల్డర్ తొలగించు"
+  },
+  "deleteFolderWarning": {
+    "message": "ఇది మీ ChatGPT లైబ్రరీ నుంచి ఫోల్డర్‌ను తొలగిస్తుంది. ఫైళ్లు, ఉపఫోల్డర్లు కూడా ప్రభావితం కావచ్చు. ఈ చర్యను వెనక్కి తీసుకోలేరు."
+  },
+  "emptyFolder": {
+    "message": "ఖాళీ ఫోల్డర్"
+  },
+  "folderOperationFailed": {
+    "message": "ఫోల్డర్ చర్య విఫలమైంది."
+  },
+  "sourceVerifiedNote": {
+    "message": "ChatGPT మూల ఫిల్టర్ ధృవీకరించిన ఫైళ్లు మాత్రమే చూపబడతాయి. ఇతర క్యాష్ ఫైళ్లు వర్గీకరించబడకుండా ఉండవచ్చు."
+  },
+  "reconnectExtension": {
+    "message": "ఎక్స్‌టెన్షన్ అప్‌డేట్ అయింది. మళ్లీ కనెక్ట్ కావడానికి ఈ ChatGPT ట్యాబ్‌ను రిఫ్రెష్ చేయండి."
+  },
+  "folderNotChecked": {
+    "message": "ఇంకా తనిఖీ చేయలేదు"
+  },
+  "folderContents": {
+    "message": "లోపలి అంశాలు: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "తరలించినవి: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "దాటవేసినవి: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "ఇష్టమైన అంశాన్ని అప్‌డేట్ చేయలేకపోయాము."
+  },
+  "untitledArtifact": {
+    "message": "శీర్షిక లేదు"
+  },
+  "folderAllReady": {
+    "message": "అన్ని ఫోల్డర్లు తాజాగా ఉన్నాయి"
+  },
+  "supportOneTimePay": {
+    "message": "ఒక్కసారి చెల్లించండి · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "లోప నిర్ధారణ"
+  },
+  "diagnosticsDescription": {
+    "message": "సమస్యను రికార్డ్ చేసి, సున్నిత సమాచారం తొలగించిన నివేదికను సమీక్షించి పంపండి. నిర్ధారణకు ముందు అప్‌లోడ్ జరగదు."
+  },
+  "diagnosticsRecording": {
+    "message": "రికార్డింగ్ జరుగుతోంది"
+  },
+  "diagnosticsReady": {
+    "message": "రికార్డింగ్ సిద్ధంగా ఉంది"
+  },
+  "diagnosticsIdle": {
+    "message": "రికార్డింగ్ లేదు"
+  },
+  "diagnosticsRecord": {
+    "message": "రికార్డ్ చేయండి"
+  },
+  "diagnosticsReport": {
+    "message": "సమస్యను నివేదించండి"
+  }
+}

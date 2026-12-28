@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Kalıcı indeksleme, arama, filtreler, toplu seçim ve eşzamanlı silme ile ChatGPT Kitaplığı'nı daha hızlı yönetin."
+  },
+  "actionTitle": {
+    "message": "GPT Space Manager'ı aç/kapat"
+  },
+  "libraryTitle": {
+    "message": "Kitaplık"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "İndekslenmiş ChatGPT Kitaplığı"
+  },
+  "searchIndexedFiles": {
+    "message": "İndekslenmiş dosyalarda ara"
+  },
+  "clearSearch": {
+    "message": "Aramayı temizle"
+  },
+  "newButton": {
+    "message": "Yeni"
+  },
+  "settingsTitle": {
+    "message": "Ayarlar"
+  },
+  "viewButton": {
+    "message": "Görüntüle"
+  },
+  "detailsButton": {
+    "message": "Ayrıntılar"
+  },
+  "noIndexYet": {
+    "message": "Henüz indeks yok"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Tüm dosyalara yerel olarak göz atmak için bir kez indeksleyin."
+  },
+  "clearIndexButton": {
+    "message": "İndeksi temizle"
+  },
+  "fullSyncButton": {
+    "message": "Tam eşitleme"
+  },
+  "indexLibraryButton": {
+    "message": "Kitaplığı indeksle"
+  },
+  "fileTypeFilters": {
+    "message": "Dosya türü filtreleri"
+  },
+  "selectVisibleFiles": {
+    "message": "Görünür dosyaları seç"
+  },
+  "columnName": {
+    "message": "Ad"
+  },
+  "columnType": {
+    "message": "Tür"
+  },
+  "columnModified": {
+    "message": "Değiştirilme"
+  },
+  "columnSize": {
+    "message": "Boyut"
+  },
+  "clearSelectionButton": {
+    "message": "Temizle"
+  },
+  "deleteButton": {
+    "message": "Sil"
+  },
+  "libraryAccessLoading": {
+    "message": "Kitaplık erişimi hâlâ yükleniyor. Biraz sonra tekrar deneyin; kullanılamaz durumda kalırsa sayfayı yeniden yükleyin."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "İndeks grubu kaydedilemedi."
+  },
+  "addedNewFile": {
+    "message": "$P1$ yeni dosya eklendi.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "$P1$ yeni dosya eklendi.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Yeni dosya bulunamadı."
+  },
+  "fullSyncComplete": {
+    "message": "Tam eşitleme tamamlandı · $P1$ dosya önbelleğe alındı.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Eşitleme durduruldu."
+  },
+  "syncCouldNotContinue": {
+    "message": "Eşitlemeye devam edilemedi."
+  },
+  "localIndexCleared": {
+    "message": "Yerel indeks temizlendi."
+  },
+  "deleteFailed": {
+    "message": "Silme başarısız."
+  },
+  "fileRemoved": {
+    "message": "$P1$ dosya kaldırıldı.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ dosya kaldırıldı.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "$P1$ dosya silinsin mi?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "$P1$ dosya silinsin mi?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ seçildi. Silinen dosyalar bu Kitaplıktan kaldırılır.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ daha",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "İptal"
+  },
+  "deleteCount": {
+    "message": "$P1$ sil",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Tamamlandı · $P1$ başarısız",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "$P1$ dosya siliniyor",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "$P1$ dosya siliniyor",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "toplam $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P2$ dosyadan $P1$ tamamlandı · $P3$ etkin",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "tamamlandı"
+  },
+  "statusDeleted": {
+    "message": "silindi"
+  },
+  "statusAlreadyGone": {
+    "message": "zaten yok"
+  },
+  "statusFailed": {
+    "message": "başarısız"
+  },
+  "doneButton": {
+    "message": "Bitti"
+  },
+  "hideButton": {
+    "message": "Gizle"
+  },
+  "closeButton": {
+    "message": "Kapat"
+  },
+  "preparingRequests": {
+    "message": "İstekler hazırlanıyor…"
+  },
+  "attemptNumber": {
+    "message": "$P1$. deneme",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Paralel silmeler"
+  },
+  "parallelDeletesDescription": {
+    "message": "Aynı anda çalışabilecek dosya silme isteği sayısı."
+  },
+  "retries": {
+    "message": "Yeniden denemeler"
+  },
+  "retriesDescription": {
+    "message": "Geçici ağ, hız sınırı ve sunucu hatalarında yeniden deneyin."
+  },
+  "rowsPerPage": {
+    "message": "Sayfa başına satır"
+  },
+  "rowsPerPageDescription": {
+    "message": "Yalnızca yerel tablo oluşturmayı kontrol eder; tam indeks önbellekte kalır."
+  },
+  "syncAutomatically": {
+    "message": "Otomatik eşitle"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Kaydedilen indeksi hemen gösterin, ardından Kitaplık açıldığında yeni dosyalar için en yeni sayfaları kontrol edin."
+  },
+  "saveButton": {
+    "message": "Kaydet"
+  },
+  "couldNotSaveSettings": {
+    "message": "Ayarlar kaydedilemedi."
+  },
+  "settingsSaved": {
+    "message": "Ayarlar kaydedildi."
+  },
+  "checkingForNewFiles": {
+    "message": "Yeni dosyalar kontrol ediliyor"
+  },
+  "syncingFullLibrary": {
+    "message": "Tüm Kitaplık eşitleniyor"
+  },
+  "serverStatus": {
+    "message": "sunucu $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "ağ kesintisi"
+  },
+  "indexRetryMeta": {
+    "message": "Sayfa $P1$ · $P2$ · yeniden deneme $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Sayfa $P1$ · $P2$ yeni · $P3$ önbellekte",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Sayfa $P1$ · $P2$ önbellekte · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Durdur"
+  },
+  "filesCached": {
+    "message": "$P1$ dosya önbellekte",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Eşitleme kesintiye uğradı"
+  },
+  "quickSync": {
+    "message": "Hızlı eşitleme"
+  },
+  "fullSync": {
+    "message": "Tam eşitleme"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$, otomatik yeniden denemelerden sonra durdu. Kaydedilmiş indeksiniz hâlâ kullanılabilir.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Otomatik yeniden denemelerden sonra Kitaplık indekslenemedi. Tekrar deneyin."
+  },
+  "retrySyncButton": {
+    "message": "Eşitlemeyi yeniden dene"
+  },
+  "continueFullSyncButton": {
+    "message": "Tam eşitlemeye devam et"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · eşitlendi $P2$ · tam eşitleme $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · eşitlendi $P2$ · tam eşitleme tamamlanmadı",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Şimdi eşitle"
+  },
+  "completeIndexButton": {
+    "message": "İndeksi tamamla"
+  },
+  "noIndexDescription": {
+    "message": "Bir kez indeksleyin. Bundan sonra kaydedilen liste anında görünür ve hızlı eşitleme yalnızca yeni dosyaları kontrol eder."
+  },
+  "filterAll": {
+    "message": "Tümü"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Görseller"
+  },
+  "filterPdfs": {
+    "message": "PDF'ler"
+  },
+  "filterDocuments": {
+    "message": "Belgeler"
+  },
+  "filterSpreadsheets": {
+    "message": "E-tablolar"
+  },
+  "filterPresentations": {
+    "message": "Sunular"
+  },
+  "filterArchives": {
+    "message": "Arşivler"
+  },
+  "filterCode": {
+    "message": "Kod"
+  },
+  "filterAudio": {
+    "message": "Ses"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Diğer"
+  },
+  "noMatchingFiles": {
+    "message": "Eşleşen dosya yok"
+  },
+  "indexYourLibrary": {
+    "message": "Kitaplığınızı indeksleyin"
+  },
+  "tryAnotherSearch": {
+    "message": "Başka bir arama veya dosya türü deneyin."
+  },
+  "indexExplanation": {
+    "message": "İndeks, imleç API'si üzerinden tüm Kitaplığı okur ve hızlı filtreleme için meta verileri yerel olarak tutar."
+  },
+  "pagerRange": {
+    "message": "$P3$ dosyadan $P1$–$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Önceki"
+  },
+  "pagerPage": {
+    "message": "$P2$ sayfadan $P1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Sonraki"
+  },
+  "fileSelected": {
+    "message": "$P1$ dosya seçildi",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ dosya seçildi",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Silme tamamlandı · $P1$ başarısız",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ tamamlandı · $P2$ etkin",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Görsel"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Belge"
+  },
+  "typeSheet": {
+    "message": "E-tablo"
+  },
+  "typeSlides": {
+    "message": "Slaytlar"
+  },
+  "typeArchive": {
+    "message": "Arşiv"
+  },
+  "typeCode": {
+    "message": "Kod"
+  },
+  "typeAudio": {
+    "message": "Ses"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "Dosya"
+  },
+  "uploadControlNotFound": {
+    "message": "Yükleme denetimi bulunamadı. Kitaplık sayfasını yeniden yükleyin."
+  },
+  "justNow": {
+    "message": "az önce"
+  },
+  "deleteStateStarting": {
+    "message": "Başlatılıyor"
+  },
+  "deleteStateDeleting": {
+    "message": "Siliniyor"
+  },
+  "deleteStateMoving": {
+    "message": "Çöp kutusuna taşınıyor"
+  },
+  "deleteStateFinalizing": {
+    "message": "Tamamlanıyor"
+  },
+  "deleteStateRetrying": {
+    "message": "Yeniden deneniyor"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Kitaplık erişimi henüz hazır değil. Kitaplık sayfasını bir kez yeniden yükleyin, ardından tekrar deneyin."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Kitaplık yanıt biçimi değişti ve okunamadı."
+  },
+  "phIndexRequestFailed": {
+    "message": "Kitaplık indeks isteği başarısız oldu ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Gözlemlenen Kitaplık isteği artık geçerli değil."
+  },
+  "phNoFilesSelected": {
+    "message": "Hiçbir dosya seçilmedi."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Kitaplık erişimi hazır değil. Kitaplık sayfasını yeniden yükleyip tekrar deneyin."
+  },
+  "phCancelled": {
+    "message": "İptal edildi"
+  },
+  "phRetryLimitReached": {
+    "message": "Yeniden deneme sınırına ulaşıldı."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Kitaplık erişiminin süresi doldu. Sayfayı yeniden yükleyip tekrar deneyin."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Silme başarısız ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Silme onay akışı erken sona erdi."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” için indeksin yenilenmesi gerekiyor.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$” dosya meta verileri eksik. İndeksi yenileyin.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$” klasör meta verileri eksik. İndeksi yenileyin.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Seçilen bir dosyanın dosya adı yok."
+  },
+  "previewLoading": {
+    "message": "Önizleme yükleniyor…"
+  },
+  "previewUnavailable": {
+    "message": "Önizleme kullanılamıyor"
+  },
+  "previewUnavailableDescription": {
+    "message": "Bu dosya türü burada önizlenemez. Yine de dosyayı indirebilirsiniz."
+  },
+  "downloadButton": {
+    "message": "İndir"
+  },
+  "phFileRequestFailed": {
+    "message": "Dosya isteği başarısız oldu ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Destekle"
+  },
+  "supportTitle": {
+    "message": "GPT Space Manager geliştirmesini destekleyin"
+  },
+  "supportDescription": {
+    "message": "GPT Space Manager size zaman kazandırıyorsa, devam eden geliştirmeyi ve gelecekteki iyileştirmeleri isteğe bağlı olarak destekleyebilirsiniz."
+  },
+  "monthlySupport": {
+    "message": "Aylık destek"
+  },
+  "monthlySupportDescription": {
+    "message": "Kart desteği yeni bir sekmede Stripe tarafından işlenir."
+  },
+  "subscribeMonthly": {
+    "message": "Abone ol · $P1$/ay",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Özel"
+  },
+  "chooseCustomAmount": {
+    "message": "Özel tutar seç"
+  },
+  "orDivider": {
+    "message": "veya"
+  },
+  "cryptoSupport": {
+    "message": "Tek seferlik kripto desteği"
+  },
+  "cryptoSupportDescription": {
+    "message": "Bir ağ seçin, ardından adresi kopyalayın."
+  },
+  "networkLabel": {
+    "message": "Ağ"
+  },
+  "copyAddress": {
+    "message": "Adresi kopyala"
+  },
+  "copied": {
+    "message": "Kopyalandı"
+  },
+  "couldNotCopy": {
+    "message": "Kopyalanamadı"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Bunu tekrar otomatik gösterme"
+  },
+  "supportOptionalNote": {
+    "message": "Destek isteğe bağlıdır ve özelliklerin kilidini açmaz."
+  },
+  "supportCheckoutFailed": {
+    "message": "Destek sayfası açılamadı."
+  },
+  "projectFilesTitle": {
+    "message": "Proje dosyaları"
+  },
+  "projectFilesSubtitle": {
+    "message": "Bu projedeki dosyaları arayın, filtreleyin, önizleyin, seçin ve silin."
+  },
+  "searchProjectFiles": {
+    "message": "Proje dosyalarında ara"
+  },
+  "projectFilesLoading": {
+    "message": "Proje dosyaları yükleniyor…"
+  },
+  "projectFilesNoCache": {
+    "message": "Önizlemek veya silmek için dosyaları seçin."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ proje dosyası yüklendi",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ dosya kimliği hâlâ yükleniyor · bu dosyaları silmeden önce yenileyin",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Yenile"
+  },
+  "projectNoFiles": {
+    "message": "Proje dosyası yok"
+  },
+  "projectAccessLoading": {
+    "message": "Proje erişimi hâlâ yükleniyor. Birazdan tekrar deneyin; erişim sağlanamazsa proje sayfasını yeniden yükleyin."
+  },
+  "projectFileIdsLoading": {
+    "message": "Bazı proje dosyası kimlikleri hâlâ yükleniyor. Yenileyin ve tekrar deneyin."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Proje yükleme denetimi bulunamadı. Proje sayfasını yeniden yükleyin."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ seçildi. Silinen dosyalar bu projeden kaldırılır.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Proje erişimi hazır değil. Proje sayfasını yeniden yükleyip tekrar deneyin."
+  },
+  "phProjectIdMissing": {
+    "message": "Bu ChatGPT projesi tanımlanamadı."
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” için proje dosyası kimliği eksik. Proje dosyalarını yenileyin.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Alan bölümleri"
+  },
+  "tabSuggested": {
+    "message": "Önerilenler"
+  },
+  "tabFavorites": {
+    "message": "Favoriler"
+  },
+  "tabFolders": {
+    "message": "Klasörler"
+  },
+  "tabImages": {
+    "message": "Görseller"
+  },
+  "tabAll": {
+    "message": "Tümü"
+  },
+  "newFolder": {
+    "message": "Yeni klasör"
+  },
+  "uploadFiles": {
+    "message": "Dosya yükle"
+  },
+  "viewOptions": {
+    "message": "Görünüm seçenekleri"
+  },
+  "listView": {
+    "message": "Liste görünümü"
+  },
+  "gridView": {
+    "message": "Izgara görünümü"
+  },
+  "sortBy": {
+    "message": "Sıralama ölçütü"
+  },
+  "sortDirection": {
+    "message": "Sıralamayı tersine çevir"
+  },
+  "parentFolder": {
+    "message": "Üst klasör"
+  },
+  "fileActions": {
+    "message": "Dosya işlemleri"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Bu işlem geçerli görünümde kullanılamıyor."
+  },
+  "folderFilterLabel": {
+    "message": "Klasör"
+  },
+  "folderAllOption": {
+    "message": "Tüm klasörler"
+  },
+  "folderRootOption": {
+    "message": "Klasör dışında"
+  },
+  "folderUnknownOption": {
+    "message": "Bilinmeyen klasör"
+  },
+  "nativeOnlyDelete": {
+    "message": "Silme bilgileri eksiksiz olan dosyaları seçin."
+  },
+  "unstarButton": {
+    "message": "Favorilerden kaldır"
+  },
+  "openButton": {
+    "message": "Aç"
+  },
+  "folderBusy": {
+    "message": "İşleniyor…"
+  },
+  "nativeMoreOptions": {
+    "message": "Diğer ChatGPT işlemleri"
+  },
+  "folderCreated": {
+    "message": "Klasör oluşturuldu"
+  },
+  "moveOnlyFiles": {
+    "message": "Geçerli kitaplık kimlikleri olan dosyaları seçin. Bu işlemle klasörler taşınamaz."
+  },
+  "moveNoFolders": {
+    "message": "Önce bir klasör oluşturun veya kitaplığı yenileyin."
+  },
+  "folderName": {
+    "message": "Klasör adı"
+  },
+  "moveLimit": {
+    "message": "Bir seferde en fazla 250 dosya taşıyın."
+  },
+  "starButton": {
+    "message": "Favorilere ekle"
+  },
+  "folderLocation": {
+    "message": "Konum"
+  },
+  "moveToFolder": {
+    "message": "Klasöre taşı"
+  },
+  "renameFolder": {
+    "message": "Klasörü yeniden adlandır"
+  },
+  "folderUpdated": {
+    "message": "Klasör güncellendi"
+  },
+  "folderInvalidName": {
+    "message": "Eğik çizgi içermeyen geçerli bir ad seçin."
+  },
+  "folderInvalidDestination": {
+    "message": "Bu klasörün dışında başka bir klasör seçin."
+  },
+  "spaceTitle": {
+    "message": "Alanlar"
+  },
+  "spaceSubtitle": {
+    "message": "Dosyalarınız ve yapıtlarınız tek bir yerde"
+  },
+  "spaceSearch": {
+    "message": "Dosya ve yapıt ara"
+  },
+  "spaceSections": {
+    "message": "Alan bölümleri"
+  },
+  "spaceCreateArtifact": {
+    "message": "Yapıt oluştur"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Bu işlem geçerli görünümde kullanılamıyor."
+  },
+  "spaceMoreActions": {
+    "message": "Diğer ChatGPT işlemleri"
+  },
+  "spaceScopeNote": {
+    "message": "Dosyalar yerel önbellekte saklanır. Yapıtları yönetmek için açın."
+  },
+  "spaceSectionAll": {
+    "message": "Tümü"
+  },
+  "spaceSectionSuggested": {
+    "message": "Önerilenler"
+  },
+  "spaceSectionPages": {
+    "message": "Sayfalar"
+  },
+  "spaceSectionSlides": {
+    "message": "Slaytlar"
+  },
+  "spaceSectionSheets": {
+    "message": "E-tablolar"
+  },
+  "spaceSectionImages": {
+    "message": "Görseller"
+  },
+  "spaceSectionSites": {
+    "message": "Siteler"
+  },
+  "spaceSectionFavorites": {
+    "message": "Favoriler"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Beyaz tahtalar"
+  },
+  "spaceSectionFiles": {
+    "message": "Dosyalar"
+  },
+  "spaceSectionFolders": {
+    "message": "Klasörler"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Yapıtlar"
+  },
+  "spaceNoItems": {
+    "message": "Eşleşen öğe yok"
+  },
+  "sourceLabel": {
+    "message": "Kaynak"
+  },
+  "sourceUploaded": {
+    "message": "Yüklenenler"
+  },
+  "sourceGenerated": {
+    "message": "Oluşturulanlar"
+  },
+  "hideFolders": {
+    "message": "Klasörleri gizle"
+  },
+  "showFolders": {
+    "message": "Klasörleri göster"
+  },
+  "folderChecking": {
+    "message": "Klasörler denetleniyor…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Ödeme sıklığı"
+  },
+  "oneTimeSupport": {
+    "message": "Tek seferlik destek"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Stripe üzerinden kartla veya başka bir kullanılabilir yöntemle bir kez ödeme yapın. Abonelik oluşturulmaz."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Stripe üzerinden tek seferlik ödeme yapılandırılmamış. Hiçbir ödeme başlatılmadı."
+  },
+  "clearIndexHint": {
+    "message": "Yalnızca kayıtlı listeyi temizleyin. ChatGPT dosyalarınız değişmez."
+  },
+  "expandFolder": {
+    "message": "Genişlet"
+  },
+  "collapseFolder": {
+    "message": "Daralt"
+  },
+  "expandRecursive": {
+    "message": "Tüm alt klasörleri genişlet"
+  },
+  "collapseRecursive": {
+    "message": "Tüm alt klasörleri daralt"
+  },
+  "deleteFolder": {
+    "message": "Klasörü sil"
+  },
+  "deleteFolderWarning": {
+    "message": "Bu işlem klasörü ChatGPT kitaplığınızdan kaldırır. Dosyalar ve alt klasörler de etkilenebilir. Bu işlem geri alınamaz."
+  },
+  "emptyFolder": {
+    "message": "Boş klasör"
+  },
+  "folderOperationFailed": {
+    "message": "Klasör işlemi başarısız oldu."
+  },
+  "sourceVerifiedNote": {
+    "message": "Yalnızca ChatGPT kaynak filtresiyle doğrulanan dosyalar gösterilir. Diğer önbelleğe alınan dosyalar sınıflandırılmamış olabilir."
+  },
+  "reconnectExtension": {
+    "message": "Uzantı güncellendi. Yeniden bağlanmak için bu ChatGPT sekmesini yenileyin."
+  },
+  "folderNotChecked": {
+    "message": "Henüz kontrol edilmedi"
+  },
+  "folderContents": {
+    "message": "Klasördeki öğeler: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Taşınan: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Atlanan: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Favori güncellenemedi."
+  },
+  "untitledArtifact": {
+    "message": "Başlıksız"
+  },
+  "folderAllReady": {
+    "message": "Tüm klasörler güncel"
+  },
+  "supportOneTimePay": {
+    "message": "Tek sefer öde · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Tanılama"
+  },
+  "diagnosticsDescription": {
+    "message": "Sorunu kaydedin, hassas bilgileri çıkarılmış raporu inceleyip gönderin. Onaydan önce yükleme yapılmaz."
+  },
+  "diagnosticsRecording": {
+    "message": "Kaydediliyor"
+  },
+  "diagnosticsReady": {
+    "message": "Kayıt hazır"
+  },
+  "diagnosticsIdle": {
+    "message": "Kayıt yapılmıyor"
+  },
+  "diagnosticsRecord": {
+    "message": "Kaydet"
+  },
+  "diagnosticsReport": {
+    "message": "Sorun bildir"
+  }
+}

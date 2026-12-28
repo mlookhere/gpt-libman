@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "स्थायी इंडेक्सिंग, खोज, फ़िल्टर, बल्क चयन और समवर्ती डिलीट के साथ ChatGPT लाइब्रेरी को तेज़ी से प्रबंधित करें।"
+  },
+  "actionTitle": {
+    "message": "GPT Space Manager टॉगल करें"
+  },
+  "libraryTitle": {
+    "message": "लाइब्रेरी"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "इंडेक्स की गई ChatGPT लाइब्रेरी"
+  },
+  "searchIndexedFiles": {
+    "message": "इंडेक्स की गई फ़ाइलें खोजें"
+  },
+  "clearSearch": {
+    "message": "खोज साफ़ करें"
+  },
+  "newButton": {
+    "message": "नया"
+  },
+  "settingsTitle": {
+    "message": "सेटिंग्स"
+  },
+  "viewButton": {
+    "message": "देखें"
+  },
+  "detailsButton": {
+    "message": "विवरण"
+  },
+  "noIndexYet": {
+    "message": "अभी कोई इंडेक्स नहीं"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "सभी फ़ाइलों को स्थानीय रूप से ब्राउज़ करने के लिए एक बार इंडेक्स करें।"
+  },
+  "clearIndexButton": {
+    "message": "इंडेक्स साफ़ करें"
+  },
+  "fullSyncButton": {
+    "message": "पूर्ण सिंक"
+  },
+  "indexLibraryButton": {
+    "message": "लाइब्रेरी इंडेक्स करें"
+  },
+  "fileTypeFilters": {
+    "message": "फ़ाइल प्रकार फ़िल्टर"
+  },
+  "selectVisibleFiles": {
+    "message": "दिखाई दे रही फ़ाइलें चुनें"
+  },
+  "columnName": {
+    "message": "नाम"
+  },
+  "columnType": {
+    "message": "प्रकार"
+  },
+  "columnModified": {
+    "message": "संशोधित"
+  },
+  "columnSize": {
+    "message": "आकार"
+  },
+  "clearSelectionButton": {
+    "message": "साफ़ करें"
+  },
+  "deleteButton": {
+    "message": "डिलीट करें"
+  },
+  "libraryAccessLoading": {
+    "message": "लाइब्रेरी एक्सेस अभी लोड हो रही है। थोड़ी देर बाद फिर कोशिश करें; अगर यह उपलब्ध न हो तो पेज रीलोड करें।"
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "इंडेक्स बैच सेव नहीं किया जा सका।"
+  },
+  "addedNewFile": {
+    "message": "$P1$ नई फ़ाइल जोड़ी गई।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "$P1$ नई फ़ाइलें जोड़ी गईं।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "कोई नई फ़ाइल नहीं मिली।"
+  },
+  "fullSyncComplete": {
+    "message": "पूर्ण सिंक पूरा · $P1$ फ़ाइलें कैश की गईं।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "सिंक रोक दिया गया।"
+  },
+  "syncCouldNotContinue": {
+    "message": "सिंक जारी नहीं रह सका।"
+  },
+  "localIndexCleared": {
+    "message": "स्थानीय इंडेक्स साफ़ कर दिया गया।"
+  },
+  "deleteFailed": {
+    "message": "डिलीट विफल हुआ।"
+  },
+  "fileRemoved": {
+    "message": "$P1$ फ़ाइल हटाई गई।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ फ़ाइलें हटाई गईं।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "$P1$ फ़ाइल डिलीट करें?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "$P1$ फ़ाइलें डिलीट करें?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ चुनी गईं। डिलीट की गई फ़ाइलें इस लाइब्रेरी से हटा दी जाएंगी।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ और",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "रद्द करें"
+  },
+  "deleteCount": {
+    "message": "$P1$ डिलीट करें",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "पूरा · $P1$ विफल",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "$P1$ फ़ाइल डिलीट हो रही है",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "$P1$ फ़ाइलें डिलीट हो रही हैं",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "कुल $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P2$ में से $P1$ पूरी · $P3$ सक्रिय",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "पूर्ण"
+  },
+  "statusDeleted": {
+    "message": "डिलीट की गई"
+  },
+  "statusAlreadyGone": {
+    "message": "पहले से मौजूद नहीं"
+  },
+  "statusFailed": {
+    "message": "विफल"
+  },
+  "doneButton": {
+    "message": "हो गया"
+  },
+  "hideButton": {
+    "message": "छिपाएं"
+  },
+  "closeButton": {
+    "message": "बंद करें"
+  },
+  "preparingRequests": {
+    "message": "अनुरोध तैयार किए जा रहे हैं…"
+  },
+  "attemptNumber": {
+    "message": "प्रयास $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "समानांतर डिलीट"
+  },
+  "parallelDeletesDescription": {
+    "message": "एक साथ कितने फ़ाइल डिलीट अनुरोध चल सकते हैं।"
+  },
+  "retries": {
+    "message": "पुनः प्रयास"
+  },
+  "retriesDescription": {
+    "message": "अस्थायी नेटवर्क, रेट-लिमिट और सर्वर त्रुटियों पर पुनः प्रयास करें।"
+  },
+  "rowsPerPage": {
+    "message": "प्रति पेज पंक्तियां"
+  },
+  "rowsPerPageDescription": {
+    "message": "केवल स्थानीय टेबल रेंडरिंग नियंत्रित करता है; पूरा इंडेक्स कैश में रहता है।"
+  },
+  "syncAutomatically": {
+    "message": "स्वचालित सिंक"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "सेव किया गया इंडेक्स तुरंत दिखाएं, फिर लाइब्रेरी खुलने पर नई फ़ाइलों के लिए नवीनतम पेज जांचें।"
+  },
+  "saveButton": {
+    "message": "सेव करें"
+  },
+  "couldNotSaveSettings": {
+    "message": "सेटिंग्स सेव नहीं की जा सकीं।"
+  },
+  "settingsSaved": {
+    "message": "सेटिंग्स सेव हो गईं।"
+  },
+  "checkingForNewFiles": {
+    "message": "नई फ़ाइलें जांची जा रही हैं"
+  },
+  "syncingFullLibrary": {
+    "message": "पूरी लाइब्रेरी सिंक हो रही है"
+  },
+  "serverStatus": {
+    "message": "सर्वर $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "नेटवर्क रुकावट"
+  },
+  "indexRetryMeta": {
+    "message": "पेज $P1$ · $P2$ · पुनः प्रयास $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "पेज $P1$ · $P2$ नई · $P3$ कैश्ड",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "पेज $P1$ · $P2$ कैश्ड · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "रोकें"
+  },
+  "filesCached": {
+    "message": "$P1$ फ़ाइलें कैश्ड",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "सिंक बाधित"
+  },
+  "quickSync": {
+    "message": "त्वरित सिंक"
+  },
+  "fullSync": {
+    "message": "पूर्ण सिंक"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ स्वचालित पुनः प्रयासों के बाद रुक गया। आपका सेव किया गया इंडेक्स अभी भी उपलब्ध है।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "स्वचालित पुनः प्रयासों के बाद लाइब्रेरी इंडेक्स नहीं हो सकी। फिर कोशिश करें।"
+  },
+  "retrySyncButton": {
+    "message": "सिंक पुनः प्रयास करें"
+  },
+  "continueFullSyncButton": {
+    "message": "पूर्ण सिंक जारी रखें"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · सिंक $P2$ · पूर्ण सिंक $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · सिंक $P2$ · पूर्ण सिंक पूरा नहीं हुआ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "अभी सिंक करें"
+  },
+  "completeIndexButton": {
+    "message": "इंडेक्स पूरा करें"
+  },
+  "noIndexDescription": {
+    "message": "एक बार इंडेक्स करें। उसके बाद सेव की गई सूची तुरंत दिखाई देती है और त्वरित सिंक केवल नई फ़ाइलें जांचता है।"
+  },
+  "filterAll": {
+    "message": "सभी"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "चित्र"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "दस्तावेज़"
+  },
+  "filterSpreadsheets": {
+    "message": "स्प्रेडशीट"
+  },
+  "filterPresentations": {
+    "message": "प्रेज़ेंटेशन"
+  },
+  "filterArchives": {
+    "message": "आर्काइव"
+  },
+  "filterCode": {
+    "message": "कोड"
+  },
+  "filterAudio": {
+    "message": "ऑडियो"
+  },
+  "filterVideo": {
+    "message": "वीडियो"
+  },
+  "filterOther": {
+    "message": "अन्य"
+  },
+  "noMatchingFiles": {
+    "message": "कोई मेल खाती फ़ाइल नहीं"
+  },
+  "indexYourLibrary": {
+    "message": "अपनी लाइब्रेरी इंडेक्स करें"
+  },
+  "tryAnotherSearch": {
+    "message": "कोई दूसरी खोज या फ़ाइल प्रकार आज़माएं।"
+  },
+  "indexExplanation": {
+    "message": "इंडेक्स कर्सर API के माध्यम से पूरी लाइब्रेरी पढ़ता है और तेज़ फ़िल्टरिंग के लिए मेटाडेटा स्थानीय रूप से रखता है।"
+  },
+  "pagerRange": {
+    "message": "$P3$ में से $P1$–$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "पिछला"
+  },
+  "pagerPage": {
+    "message": "$P2$ में से पेज $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "अगला"
+  },
+  "fileSelected": {
+    "message": "$P1$ फ़ाइल चुनी गई",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ फ़ाइलें चुनी गईं",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "डिलीट पूरा · $P1$ विफल",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ पूर्ण · $P2$ सक्रिय",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "चित्र"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "दस्तावेज़"
+  },
+  "typeSheet": {
+    "message": "शीट"
+  },
+  "typeSlides": {
+    "message": "स्लाइड्स"
+  },
+  "typeArchive": {
+    "message": "आर्काइव"
+  },
+  "typeCode": {
+    "message": "कोड"
+  },
+  "typeAudio": {
+    "message": "ऑडियो"
+  },
+  "typeVideo": {
+    "message": "वीडियो"
+  },
+  "fileGeneric": {
+    "message": "फ़ाइल"
+  },
+  "uploadControlNotFound": {
+    "message": "अपलोड कंट्रोल नहीं मिला। लाइब्रेरी पेज रीलोड करें।"
+  },
+  "justNow": {
+    "message": "अभी-अभी"
+  },
+  "deleteStateStarting": {
+    "message": "शुरू हो रहा है"
+  },
+  "deleteStateDeleting": {
+    "message": "डिलीट हो रहा है"
+  },
+  "deleteStateMoving": {
+    "message": "ट्रैश में भेजा जा रहा है"
+  },
+  "deleteStateFinalizing": {
+    "message": "अंतिम रूप दिया जा रहा है"
+  },
+  "deleteStateRetrying": {
+    "message": "पुनः प्रयास हो रहा है"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "लाइब्रेरी एक्सेस अभी तैयार नहीं है। लाइब्रेरी पेज एक बार रीलोड करें, फिर पुनः प्रयास करें।"
+  },
+  "phLibraryResponseChanged": {
+    "message": "लाइब्रेरी प्रतिक्रिया का प्रारूप बदल गया और पढ़ा नहीं जा सका।"
+  },
+  "phIndexRequestFailed": {
+    "message": "लाइब्रेरी इंडेक्स अनुरोध विफल हुआ ($P1$)।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "देखा गया लाइब्रेरी अनुरोध अब मान्य नहीं है।"
+  },
+  "phNoFilesSelected": {
+    "message": "कोई फ़ाइल नहीं चुनी गई।"
+  },
+  "phLibraryAccessNotReady": {
+    "message": "लाइब्रेरी एक्सेस तैयार नहीं है। लाइब्रेरी पेज रीलोड करें और फिर कोशिश करें।"
+  },
+  "phCancelled": {
+    "message": "रद्द किया गया"
+  },
+  "phRetryLimitReached": {
+    "message": "पुनः प्रयास सीमा पूरी हो गई।"
+  },
+  "phLibraryAccessExpired": {
+    "message": "लाइब्रेरी एक्सेस की समय-सीमा समाप्त हो गई। पेज रीलोड करें और फिर कोशिश करें।"
+  },
+  "phDeleteFailedStatus": {
+    "message": "डिलीट विफल हुआ ($P1$)।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "डिलीट पुष्टि स्ट्रीम जल्दी समाप्त हो गई।"
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” के लिए इंडेक्स रीफ़्रेश करना आवश्यक है।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$” में फ़ाइल मेटाडेटा नहीं है। इंडेक्स रीफ़्रेश करें।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$” में फ़ोल्डर मेटाडेटा नहीं है। इंडेक्स रीफ़्रेश करें।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "चुनी गई फ़ाइल का कोई फ़ाइल नाम नहीं है।"
+  },
+  "previewLoading": {
+    "message": "पूर्वावलोकन लोड हो रहा है…"
+  },
+  "previewUnavailable": {
+    "message": "पूर्वावलोकन उपलब्ध नहीं है"
+  },
+  "previewUnavailableDescription": {
+    "message": "इस फ़ाइल प्रकार का यहाँ पूर्वावलोकन नहीं किया जा सकता। आप इसे अभी भी डाउनलोड कर सकते हैं।"
+  },
+  "downloadButton": {
+    "message": "डाउनलोड करें"
+  },
+  "phFileRequestFailed": {
+    "message": "फ़ाइल अनुरोध विफल हुआ ($P1$)।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "सहायता"
+  },
+  "supportTitle": {
+    "message": "GPT Space Manager के विकास का समर्थन करें"
+  },
+  "supportDescription": {
+    "message": "अगर GPT Space Manager आपका समय बचाता है, तो आप चाहें तो निरंतर विकास और भविष्य के सुधारों का समर्थन कर सकते हैं।"
+  },
+  "monthlySupport": {
+    "message": "मासिक सहायता"
+  },
+  "monthlySupportDescription": {
+    "message": "कार्ड सहायता Stripe द्वारा एक नए टैब में संभाली जाती है।"
+  },
+  "subscribeMonthly": {
+    "message": "सदस्यता लें · $P1$/माह",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "कस्टम"
+  },
+  "chooseCustomAmount": {
+    "message": "कस्टम राशि चुनें"
+  },
+  "orDivider": {
+    "message": "या"
+  },
+  "cryptoSupport": {
+    "message": "एक बार की क्रिप्टो सहायता"
+  },
+  "cryptoSupportDescription": {
+    "message": "नेटवर्क चुनें, फिर पता कॉपी करें।"
+  },
+  "networkLabel": {
+    "message": "नेटवर्क"
+  },
+  "copyAddress": {
+    "message": "पता कॉपी करें"
+  },
+  "copied": {
+    "message": "कॉपी किया गया"
+  },
+  "couldNotCopy": {
+    "message": "कॉपी नहीं हो सका"
+  },
+  "dontShowSupportPrompt": {
+    "message": "इसे फिर अपने-आप न दिखाएँ"
+  },
+  "supportOptionalNote": {
+    "message": "सहायता वैकल्पिक है और कोई फीचर अनलॉक नहीं करती।"
+  },
+  "supportCheckoutFailed": {
+    "message": "सहायता पेज नहीं खुल सका।"
+  },
+  "projectFilesTitle": {
+    "message": "प्रोजेक्ट फ़ाइलें"
+  },
+  "projectFilesSubtitle": {
+    "message": "इस प्रोजेक्ट की फ़ाइलें खोजें, फ़िल्टर करें, प्रीव्यू करें, चुनें और हटाएँ।"
+  },
+  "searchProjectFiles": {
+    "message": "प्रोजेक्ट फ़ाइलें खोजें"
+  },
+  "projectFilesLoading": {
+    "message": "प्रोजेक्ट फ़ाइलें लोड हो रही हैं…"
+  },
+  "projectFilesNoCache": {
+    "message": "प्रीव्यू या हटाने के लिए फ़ाइलें चुनें।"
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ प्रोजेक्ट फ़ाइलें लोड हुईं",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ फ़ाइल आईडी अभी लोड हो रही हैं · इन फ़ाइलों को हटाने से पहले रीफ़्रेश करें",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "रीफ़्रेश"
+  },
+  "projectNoFiles": {
+    "message": "कोई प्रोजेक्ट फ़ाइल नहीं"
+  },
+  "projectAccessLoading": {
+    "message": "प्रोजेक्ट एक्सेस अभी लोड हो रहा है। थोड़ी देर में फिर कोशिश करें; उपलब्ध न रहने पर प्रोजेक्ट पेज फिर से लोड करें।"
+  },
+  "projectFileIdsLoading": {
+    "message": "कुछ प्रोजेक्ट फ़ाइल आईडी अभी लोड हो रही हैं। रीफ़्रेश करके फिर कोशिश करें।"
+  },
+  "projectUploadControlNotFound": {
+    "message": "प्रोजेक्ट अपलोड कंट्रोल नहीं मिला। प्रोजेक्ट पेज फिर से लोड करें।"
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ चुनी गईं। हटाई गई फ़ाइलें इस प्रोजेक्ट से निकाल दी जाएँगी।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "प्रोजेक्ट एक्सेस तैयार नहीं है। प्रोजेक्ट पेज फिर से लोड करें और दोबारा कोशिश करें।"
+  },
+  "phProjectIdMissing": {
+    "message": "इस ChatGPT प्रोजेक्ट की पहचान नहीं हो सकी।"
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” की प्रोजेक्ट फ़ाइल आईडी मौजूद नहीं है। प्रोजेक्ट फ़ाइलें रीफ़्रेश करें।",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "स्पेस के अनुभाग"
+  },
+  "tabSuggested": {
+    "message": "सुझाए गए"
+  },
+  "tabFavorites": {
+    "message": "पसंदीदा"
+  },
+  "tabFolders": {
+    "message": "फ़ोल्डर"
+  },
+  "tabImages": {
+    "message": "चित्र"
+  },
+  "tabAll": {
+    "message": "सभी"
+  },
+  "newFolder": {
+    "message": "नया फ़ोल्डर"
+  },
+  "uploadFiles": {
+    "message": "फ़ाइलें अपलोड करें"
+  },
+  "viewOptions": {
+    "message": "दृश्य विकल्प"
+  },
+  "listView": {
+    "message": "सूची दृश्य"
+  },
+  "gridView": {
+    "message": "ग्रिड दृश्य"
+  },
+  "sortBy": {
+    "message": "इसके अनुसार क्रमबद्ध करें"
+  },
+  "sortDirection": {
+    "message": "उलटा क्रम"
+  },
+  "parentFolder": {
+    "message": "मूल फ़ोल्डर"
+  },
+  "fileActions": {
+    "message": "फ़ाइल कार्रवाइयाँ"
+  },
+  "nativeControlsUnavailable": {
+    "message": "यह कार्रवाई वर्तमान दृश्य में उपलब्ध नहीं है।"
+  },
+  "folderFilterLabel": {
+    "message": "फ़ोल्डर"
+  },
+  "folderAllOption": {
+    "message": "सभी फ़ोल्डर"
+  },
+  "folderRootOption": {
+    "message": "फ़ोल्डर के बाहर"
+  },
+  "folderUnknownOption": {
+    "message": "अज्ञात फ़ोल्डर"
+  },
+  "nativeOnlyDelete": {
+    "message": "हटाने की पूरी जानकारी वाली फ़ाइलें चुनें।"
+  },
+  "unstarButton": {
+    "message": "पसंदीदा से हटाएँ"
+  },
+  "openButton": {
+    "message": "खोलें"
+  },
+  "folderBusy": {
+    "message": "कार्य जारी है…"
+  },
+  "nativeMoreOptions": {
+    "message": "ChatGPT की और कार्रवाइयाँ"
+  },
+  "folderCreated": {
+    "message": "फ़ोल्डर बनाया गया"
+  },
+  "moveOnlyFiles": {
+    "message": "मान्य लाइब्रेरी आईडी वाली फ़ाइलें चुनें। इस कार्रवाई से फ़ोल्डर नहीं ले जाए जा सकते।"
+  },
+  "moveNoFolders": {
+    "message": "पहले फ़ोल्डर बनाएँ या लाइब्रेरी रीफ़्रेश करें।"
+  },
+  "folderName": {
+    "message": "फ़ोल्डर का नाम"
+  },
+  "moveLimit": {
+    "message": "एक बार में अधिकतम 250 फ़ाइलें ले जाएँ।"
+  },
+  "starButton": {
+    "message": "पसंदीदा में जोड़ें"
+  },
+  "folderLocation": {
+    "message": "स्थान"
+  },
+  "moveToFolder": {
+    "message": "फ़ोल्डर में ले जाएँ"
+  },
+  "renameFolder": {
+    "message": "फ़ोल्डर का नाम बदलें"
+  },
+  "folderUpdated": {
+    "message": "फ़ोल्डर अपडेट हुआ"
+  },
+  "folderInvalidName": {
+    "message": "स्लैश के बिना मान्य नाम चुनें।"
+  },
+  "folderInvalidDestination": {
+    "message": "इस फ़ोल्डर के बाहर कोई अन्य फ़ोल्डर चुनें।"
+  },
+  "spaceTitle": {
+    "message": "स्पेस"
+  },
+  "spaceSubtitle": {
+    "message": "आपकी फ़ाइलें और आर्टिफ़ैक्ट एक ही जगह"
+  },
+  "spaceSearch": {
+    "message": "फ़ाइलें और आर्टिफ़ैक्ट खोजें"
+  },
+  "spaceSections": {
+    "message": "स्पेस के अनुभाग"
+  },
+  "spaceCreateArtifact": {
+    "message": "आर्टिफ़ैक्ट बनाएँ"
+  },
+  "spaceNativeUnavailable": {
+    "message": "यह कार्रवाई वर्तमान दृश्य में उपलब्ध नहीं है।"
+  },
+  "spaceMoreActions": {
+    "message": "ChatGPT की और कार्रवाइयाँ"
+  },
+  "spaceScopeNote": {
+    "message": "फ़ाइलें स्थानीय कैश में सहेजी जाती हैं। आर्टिफ़ैक्ट प्रबंधित करने के लिए उन्हें खोलें।"
+  },
+  "spaceSectionAll": {
+    "message": "सभी"
+  },
+  "spaceSectionSuggested": {
+    "message": "सुझाए गए"
+  },
+  "spaceSectionPages": {
+    "message": "पृष्ठ"
+  },
+  "spaceSectionSlides": {
+    "message": "स्लाइड्स"
+  },
+  "spaceSectionSheets": {
+    "message": "स्प्रेडशीट"
+  },
+  "spaceSectionImages": {
+    "message": "चित्र"
+  },
+  "spaceSectionSites": {
+    "message": "साइटें"
+  },
+  "spaceSectionFavorites": {
+    "message": "पसंदीदा"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "व्हाइटबोर्ड"
+  },
+  "spaceSectionFiles": {
+    "message": "फ़ाइलें"
+  },
+  "spaceSectionFolders": {
+    "message": "फ़ोल्डर"
+  },
+  "spaceSectionArtifacts": {
+    "message": "आर्टिफ़ैक्ट"
+  },
+  "spaceNoItems": {
+    "message": "कोई मेल खाने वाला आइटम नहीं"
+  },
+  "sourceLabel": {
+    "message": "स्रोत"
+  },
+  "sourceUploaded": {
+    "message": "अपलोड की गई"
+  },
+  "sourceGenerated": {
+    "message": "जनरेट की गई"
+  },
+  "hideFolders": {
+    "message": "फ़ोल्डर छिपाएँ"
+  },
+  "showFolders": {
+    "message": "फ़ोल्डर दिखाएँ"
+  },
+  "folderChecking": {
+    "message": "फ़ोल्डर जाँचे जा रहे हैं…"
+  },
+  "supportPaymentFrequency": {
+    "message": "भुगतान की आवृत्ति"
+  },
+  "oneTimeSupport": {
+    "message": "एक बार का सहयोग"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Stripe के ज़रिए कार्ड या अन्य उपलब्ध तरीके से एक बार भुगतान करें। कोई सदस्यता नहीं बनेगी।"
+  },
+  "supportOneTimeNotReady": {
+    "message": "Stripe का एकमुश्त भुगतान कॉन्फ़िगर नहीं है। कोई भुगतान शुरू नहीं हुआ।"
+  },
+  "clearIndexHint": {
+    "message": "केवल सहेजी गई सूची साफ़ करें। आपकी ChatGPT फ़ाइलें नहीं बदलेंगी।"
+  },
+  "expandFolder": {
+    "message": "विस्तार करें"
+  },
+  "collapseFolder": {
+    "message": "समेटें"
+  },
+  "expandRecursive": {
+    "message": "सभी उपफ़ोल्डर खोलें"
+  },
+  "collapseRecursive": {
+    "message": "सभी उपफ़ोल्डर समेटें"
+  },
+  "deleteFolder": {
+    "message": "फ़ोल्डर हटाएँ"
+  },
+  "deleteFolderWarning": {
+    "message": "इससे आपकी ChatGPT लाइब्रेरी से फ़ोल्डर हट जाएगा। फ़ाइलें और उपफ़ोल्डर भी प्रभावित हो सकते हैं। यह कार्रवाई वापस नहीं ली जा सकती।"
+  },
+  "emptyFolder": {
+    "message": "खाली फ़ोल्डर"
+  },
+  "folderOperationFailed": {
+    "message": "फ़ोल्डर की कार्रवाई विफल रही।"
+  },
+  "sourceVerifiedNote": {
+    "message": "केवल ChatGPT के स्रोत फ़िल्टर से सत्यापित फ़ाइलें दिखाई जाती हैं। अन्य कैश की गई फ़ाइलें अवर्गीकृत रह सकती हैं।"
+  },
+  "reconnectExtension": {
+    "message": "एक्सटेंशन अपडेट हुआ है। फिर से कनेक्ट करने के लिए यह ChatGPT टैब रीफ़्रेश करें।"
+  },
+  "folderNotChecked": {
+    "message": "अभी जाँच नहीं हुई"
+  },
+  "folderContents": {
+    "message": "अंदर के आइटम: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "स्थानांतरित: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "छोड़े गए: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "पसंदीदा अपडेट नहीं हो सका।"
+  },
+  "untitledArtifact": {
+    "message": "शीर्षक रहित"
+  },
+  "folderAllReady": {
+    "message": "सभी फ़ोल्डर अपडेट हैं"
+  },
+  "supportOneTimePay": {
+    "message": "एक बार भुगतान करें · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "निदान"
+  },
+  "diagnosticsDescription": {
+    "message": "समस्या रिकॉर्ड करें, फिर संवेदनशील जानकारी हटाई गई रिपोर्ट की समीक्षा करके भेजें। पुष्टि से पहले अपलोड नहीं होगा।"
+  },
+  "diagnosticsRecording": {
+    "message": "रिकॉर्डिंग जारी है"
+  },
+  "diagnosticsReady": {
+    "message": "रिकॉर्डिंग तैयार है"
+  },
+  "diagnosticsIdle": {
+    "message": "रिकॉर्डिंग नहीं हो रही"
+  },
+  "diagnosticsRecord": {
+    "message": "रिकॉर्ड करें"
+  },
+  "diagnosticsReport": {
+    "message": "समस्या की रिपोर्ट करें"
+  }
+}

@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Управляйте библиотекой ChatGPT быстрее с постоянным индексом, поиском, фильтрами, массовым выбором и параллельным удалением."
+  },
+  "actionTitle": {
+    "message": "Переключить GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Библиотека"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Проиндексированная библиотека ChatGPT"
+  },
+  "searchIndexedFiles": {
+    "message": "Поиск по проиндексированным файлам"
+  },
+  "clearSearch": {
+    "message": "Очистить поиск"
+  },
+  "newButton": {
+    "message": "Новый"
+  },
+  "settingsTitle": {
+    "message": "Настройки"
+  },
+  "viewButton": {
+    "message": "Открыть"
+  },
+  "detailsButton": {
+    "message": "Подробности"
+  },
+  "noIndexYet": {
+    "message": "Индекса пока нет"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Проиндексируйте один раз, чтобы просматривать все файлы локально."
+  },
+  "clearIndexButton": {
+    "message": "Очистить индекс"
+  },
+  "fullSyncButton": {
+    "message": "Полная синхронизация"
+  },
+  "indexLibraryButton": {
+    "message": "Индексировать библиотеку"
+  },
+  "fileTypeFilters": {
+    "message": "Фильтры типов файлов"
+  },
+  "selectVisibleFiles": {
+    "message": "Выбрать видимые файлы"
+  },
+  "columnName": {
+    "message": "Имя"
+  },
+  "columnType": {
+    "message": "Тип"
+  },
+  "columnModified": {
+    "message": "Изменено"
+  },
+  "columnSize": {
+    "message": "Размер"
+  },
+  "clearSelectionButton": {
+    "message": "Очистить"
+  },
+  "deleteButton": {
+    "message": "Удалить"
+  },
+  "libraryAccessLoading": {
+    "message": "Доступ к библиотеке ещё загружается. Попробуйте через несколько секунд; если доступ не появится, перезагрузите страницу."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Не удалось сохранить пакет индекса."
+  },
+  "addedNewFile": {
+    "message": "Добавлен $P1$ новый файл.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Добавлено $P1$ новых файлов.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Новых файлов не найдено."
+  },
+  "fullSyncComplete": {
+    "message": "Полная синхронизация завершена · в кэше $P1$ файлов.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Синхронизация остановлена."
+  },
+  "syncCouldNotContinue": {
+    "message": "Не удалось продолжить синхронизацию."
+  },
+  "localIndexCleared": {
+    "message": "Локальный индекс очищен."
+  },
+  "deleteFailed": {
+    "message": "Не удалось удалить."
+  },
+  "fileRemoved": {
+    "message": "Удалён $P1$ файл.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "Удалено $P1$ файлов.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Удалить $P1$ файл?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Удалить $P1$ файлов?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "Выбрано: $P1$. Удалённые файлы будут удалены из этой библиотеки.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+ ещё $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Отмена"
+  },
+  "deleteCount": {
+    "message": "Удалить $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Завершено, ошибок: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Удаление $P1$ файла",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Удаление $P1$ файлов",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "всего $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "Завершено $P1$ из $P2$ · активно: $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "завершено"
+  },
+  "statusDeleted": {
+    "message": "удалено"
+  },
+  "statusAlreadyGone": {
+    "message": "уже отсутствует"
+  },
+  "statusFailed": {
+    "message": "ошибка"
+  },
+  "doneButton": {
+    "message": "Готово"
+  },
+  "hideButton": {
+    "message": "Скрыть"
+  },
+  "closeButton": {
+    "message": "Закрыть"
+  },
+  "preparingRequests": {
+    "message": "Подготовка запросов…"
+  },
+  "attemptNumber": {
+    "message": "попытка $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Параллельное удаление"
+  },
+  "parallelDeletesDescription": {
+    "message": "Сколько запросов на удаление файлов могут выполняться одновременно."
+  },
+  "retries": {
+    "message": "Повторные попытки"
+  },
+  "retriesDescription": {
+    "message": "Повторять при временных ошибках сети, ограничении частоты запросов и сервера."
+  },
+  "rowsPerPage": {
+    "message": "Строк на странице"
+  },
+  "rowsPerPageDescription": {
+    "message": "Управляет только локальным отображением таблицы; полный индекс остаётся в кэше."
+  },
+  "syncAutomatically": {
+    "message": "Синхронизировать автоматически"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Сразу показывать сохранённый индекс, а при открытии библиотеки проверять новые файлы на последних страницах."
+  },
+  "saveButton": {
+    "message": "Сохранить"
+  },
+  "couldNotSaveSettings": {
+    "message": "Не удалось сохранить настройки."
+  },
+  "settingsSaved": {
+    "message": "Настройки сохранены."
+  },
+  "checkingForNewFiles": {
+    "message": "Проверка новых файлов"
+  },
+  "syncingFullLibrary": {
+    "message": "Синхронизация всей библиотеки"
+  },
+  "serverStatus": {
+    "message": "сервер $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "сбой сети"
+  },
+  "indexRetryMeta": {
+    "message": "Страница $P1$ · $P2$ · попытка $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Страница $P1$ · новых: $P2$ · в кэше: $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Страница $P1$ · в кэше: $P2$ · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Остановить"
+  },
+  "filesCached": {
+    "message": "В кэше $P1$ файлов",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Синхронизация прервана"
+  },
+  "quickSync": {
+    "message": "Быстрая синхронизация"
+  },
+  "fullSync": {
+    "message": "Полная синхронизация"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ остановлена после автоматических повторных попыток. Сохранённый индекс по-прежнему доступен.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Не удалось проиндексировать библиотеку после автоматических повторных попыток. Попробуйте снова."
+  },
+  "retrySyncButton": {
+    "message": "Повторить синхронизацию"
+  },
+  "continueFullSyncButton": {
+    "message": "Продолжить полную синхронизацию"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · синхронизировано $P2$ · полная синхронизация $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · синхронизировано $P2$ · полная синхронизация не завершена",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Синхронизировать сейчас"
+  },
+  "completeIndexButton": {
+    "message": "Завершить индекс"
+  },
+  "noIndexDescription": {
+    "message": "Проиндексируйте один раз. После этого сохранённый список появляется мгновенно, а быстрая синхронизация проверяет только новые файлы."
+  },
+  "filterAll": {
+    "message": "Все"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Изображения"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "Документы"
+  },
+  "filterSpreadsheets": {
+    "message": "Таблицы"
+  },
+  "filterPresentations": {
+    "message": "Презентации"
+  },
+  "filterArchives": {
+    "message": "Архивы"
+  },
+  "filterCode": {
+    "message": "Код"
+  },
+  "filterAudio": {
+    "message": "Аудио"
+  },
+  "filterVideo": {
+    "message": "Видео"
+  },
+  "filterOther": {
+    "message": "Другое"
+  },
+  "noMatchingFiles": {
+    "message": "Подходящих файлов нет"
+  },
+  "indexYourLibrary": {
+    "message": "Индексировать библиотеку"
+  },
+  "tryAnotherSearch": {
+    "message": "Попробуйте другой запрос или тип файла."
+  },
+  "indexExplanation": {
+    "message": "Индекс считывает всю библиотеку через курсорный API и хранит метаданные локально для быстрой фильтрации."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ из $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Назад"
+  },
+  "pagerPage": {
+    "message": "Страница $P1$ из $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Далее"
+  },
+  "fileSelected": {
+    "message": "Выбран $P1$ файл",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "Выбрано $P1$ файлов",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Удаление завершено · ошибок: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "Завершено: $P1$ · активно: $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Изображение"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Документ"
+  },
+  "typeSheet": {
+    "message": "Таблица"
+  },
+  "typeSlides": {
+    "message": "Слайды"
+  },
+  "typeArchive": {
+    "message": "Архив"
+  },
+  "typeCode": {
+    "message": "Код"
+  },
+  "typeAudio": {
+    "message": "Аудио"
+  },
+  "typeVideo": {
+    "message": "Видео"
+  },
+  "fileGeneric": {
+    "message": "Файл"
+  },
+  "uploadControlNotFound": {
+    "message": "Элемент загрузки не найден. Перезагрузите страницу библиотеки."
+  },
+  "justNow": {
+    "message": "только что"
+  },
+  "deleteStateStarting": {
+    "message": "Запуск"
+  },
+  "deleteStateDeleting": {
+    "message": "Удаление"
+  },
+  "deleteStateMoving": {
+    "message": "Перемещение в корзину"
+  },
+  "deleteStateFinalizing": {
+    "message": "Завершение"
+  },
+  "deleteStateRetrying": {
+    "message": "Повторная попытка"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Доступ к библиотеке ещё не готов. Один раз перезагрузите страницу библиотеки и попробуйте снова."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Формат ответа библиотеки изменился, и его не удалось прочитать."
+  },
+  "phIndexRequestFailed": {
+    "message": "Запрос индекса библиотеки завершился ошибкой ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Наблюдаемый запрос библиотеки больше недействителен."
+  },
+  "phNoFilesSelected": {
+    "message": "Файлы не выбраны."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Доступ к библиотеке не готов. Перезагрузите страницу библиотеки и попробуйте снова."
+  },
+  "phCancelled": {
+    "message": "Отменено"
+  },
+  "phRetryLimitReached": {
+    "message": "Достигнут лимит повторных попыток."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Срок доступа к библиотеке истёк. Перезагрузите страницу и попробуйте снова."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Не удалось удалить ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Поток подтверждения удаления завершился слишком рано."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "Для «$P1$» нужно обновить индекс.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "Для «$P1$» отсутствуют метаданные файла. Обновите индекс.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "Для «$P1$» отсутствуют метаданные папки. Обновите индекс.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "У выбранного файла нет имени."
+  },
+  "previewLoading": {
+    "message": "Загрузка предпросмотра…"
+  },
+  "previewUnavailable": {
+    "message": "Предпросмотр недоступен"
+  },
+  "previewUnavailableDescription": {
+    "message": "Этот тип файла нельзя просмотреть здесь. Вы всё равно можете его скачать."
+  },
+  "downloadButton": {
+    "message": "Скачать"
+  },
+  "phFileRequestFailed": {
+    "message": "Запрос файла завершился ошибкой ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Поддержать"
+  },
+  "supportTitle": {
+    "message": "Поддержать разработку GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Если GPT Space Manager экономит ваше время, вы можете добровольно поддержать дальнейшую разработку и будущие улучшения."
+  },
+  "monthlySupport": {
+    "message": "Ежемесячная поддержка"
+  },
+  "monthlySupportDescription": {
+    "message": "Оплата картой обрабатывается Stripe в новой вкладке."
+  },
+  "subscribeMonthly": {
+    "message": "Подписаться · $P1$/месяц",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Другая сумма"
+  },
+  "chooseCustomAmount": {
+    "message": "Выбрать другую сумму"
+  },
+  "orDivider": {
+    "message": "или"
+  },
+  "cryptoSupport": {
+    "message": "Разовая поддержка криптовалютой"
+  },
+  "cryptoSupportDescription": {
+    "message": "Выберите сеть, затем скопируйте адрес."
+  },
+  "networkLabel": {
+    "message": "Сеть"
+  },
+  "copyAddress": {
+    "message": "Копировать адрес"
+  },
+  "copied": {
+    "message": "Скопировано"
+  },
+  "couldNotCopy": {
+    "message": "Не удалось скопировать"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Больше не показывать автоматически"
+  },
+  "supportOptionalNote": {
+    "message": "Поддержка добровольная и не открывает дополнительные функции."
+  },
+  "supportCheckoutFailed": {
+    "message": "Не удалось открыть страницу поддержки."
+  },
+  "projectFilesTitle": {
+    "message": "Файлы проекта"
+  },
+  "projectFilesSubtitle": {
+    "message": "Ищите, фильтруйте, просматривайте, выбирайте и удаляйте файлы из этого проекта."
+  },
+  "searchProjectFiles": {
+    "message": "Поиск файлов проекта"
+  },
+  "projectFilesLoading": {
+    "message": "Загрузка файлов проекта…"
+  },
+  "projectFilesNoCache": {
+    "message": "Выберите файлы для просмотра или удаления."
+  },
+  "projectFilesLoaded": {
+    "message": "Загружено файлов проекта: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ идентификаторов файлов всё ещё загружаются · обновите перед удалением этих файлов",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Обновить"
+  },
+  "projectNoFiles": {
+    "message": "Нет файлов проекта"
+  },
+  "projectAccessLoading": {
+    "message": "Доступ к проекту всё ещё загружается. Повторите попытку через мгновение; перезагрузите страницу проекта, если доступ не появится."
+  },
+  "projectFileIdsLoading": {
+    "message": "Некоторые идентификаторы файлов проекта всё ещё загружаются. Обновите и повторите попытку."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Элемент загрузки проекта не найден. Перезагрузите страницу проекта."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "Выбрано: $P1$. Удалённые файлы будут удалены из этого проекта.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Доступ к проекту ещё не готов. Перезагрузите страницу проекта и повторите попытку."
+  },
+  "phProjectIdMissing": {
+    "message": "Не удалось определить этот проект ChatGPT."
+  },
+  "phProjectFileMetadata": {
+    "message": "У «$P1$» отсутствует идентификатор файла проекта. Обновите файлы проекта.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Разделы пространства"
+  },
+  "tabSuggested": {
+    "message": "Рекомендуемые"
+  },
+  "tabFavorites": {
+    "message": "Избранное"
+  },
+  "tabFolders": {
+    "message": "Папки"
+  },
+  "tabImages": {
+    "message": "Изображения"
+  },
+  "tabAll": {
+    "message": "Все"
+  },
+  "newFolder": {
+    "message": "Новая папка"
+  },
+  "uploadFiles": {
+    "message": "Загрузить файлы"
+  },
+  "viewOptions": {
+    "message": "Параметры вида"
+  },
+  "listView": {
+    "message": "Список"
+  },
+  "gridView": {
+    "message": "Сетка"
+  },
+  "sortBy": {
+    "message": "Сортировать по"
+  },
+  "sortDirection": {
+    "message": "Обратный порядок"
+  },
+  "parentFolder": {
+    "message": "Родительская папка"
+  },
+  "fileActions": {
+    "message": "Действия с файлом"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Это действие недоступно в текущем представлении."
+  },
+  "folderFilterLabel": {
+    "message": "Папка"
+  },
+  "folderAllOption": {
+    "message": "Все папки"
+  },
+  "folderRootOption": {
+    "message": "Вне папок"
+  },
+  "folderUnknownOption": {
+    "message": "Неизвестная папка"
+  },
+  "nativeOnlyDelete": {
+    "message": "Выберите файлы с полными данными для удаления."
+  },
+  "unstarButton": {
+    "message": "Удалить из избранного"
+  },
+  "openButton": {
+    "message": "Открыть"
+  },
+  "folderBusy": {
+    "message": "Обработка…"
+  },
+  "nativeMoreOptions": {
+    "message": "Другие действия ChatGPT"
+  },
+  "folderCreated": {
+    "message": "Папка создана"
+  },
+  "moveOnlyFiles": {
+    "message": "Выберите файлы с действительными идентификаторами библиотеки. Эта операция не позволяет перемещать папки."
+  },
+  "moveNoFolders": {
+    "message": "Сначала создайте папку или обновите библиотеку."
+  },
+  "folderName": {
+    "message": "Имя папки"
+  },
+  "moveLimit": {
+    "message": "Перемещайте до 250 файлов за раз."
+  },
+  "starButton": {
+    "message": "Добавить в избранное"
+  },
+  "folderLocation": {
+    "message": "Расположение"
+  },
+  "moveToFolder": {
+    "message": "Переместить в папку"
+  },
+  "renameFolder": {
+    "message": "Переименовать папку"
+  },
+  "folderUpdated": {
+    "message": "Папка обновлена"
+  },
+  "folderInvalidName": {
+    "message": "Выберите допустимое имя без косых черт."
+  },
+  "folderInvalidDestination": {
+    "message": "Выберите другую папку за пределами этой папки."
+  },
+  "spaceTitle": {
+    "message": "Пространства"
+  },
+  "spaceSubtitle": {
+    "message": "Ваши файлы и артефакты в одном месте"
+  },
+  "spaceSearch": {
+    "message": "Поиск файлов и артефактов"
+  },
+  "spaceSections": {
+    "message": "Разделы пространства"
+  },
+  "spaceCreateArtifact": {
+    "message": "Создать артефакт"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Это действие недоступно в текущем представлении."
+  },
+  "spaceMoreActions": {
+    "message": "Другие действия ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "Файлы сохраняются в локальном кеше. Откройте артефакты для управления ими."
+  },
+  "spaceSectionAll": {
+    "message": "Все"
+  },
+  "spaceSectionSuggested": {
+    "message": "Рекомендуемые"
+  },
+  "spaceSectionPages": {
+    "message": "Страницы"
+  },
+  "spaceSectionSlides": {
+    "message": "Слайды"
+  },
+  "spaceSectionSheets": {
+    "message": "Таблицы"
+  },
+  "spaceSectionImages": {
+    "message": "Изображения"
+  },
+  "spaceSectionSites": {
+    "message": "Сайты"
+  },
+  "spaceSectionFavorites": {
+    "message": "Избранное"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Доски"
+  },
+  "spaceSectionFiles": {
+    "message": "Файлы"
+  },
+  "spaceSectionFolders": {
+    "message": "Папки"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Артефакты"
+  },
+  "spaceNoItems": {
+    "message": "Нет подходящих элементов"
+  },
+  "sourceLabel": {
+    "message": "Источник"
+  },
+  "sourceUploaded": {
+    "message": "Загруженные"
+  },
+  "sourceGenerated": {
+    "message": "Сгенерированные"
+  },
+  "hideFolders": {
+    "message": "Скрыть папки"
+  },
+  "showFolders": {
+    "message": "Показать папки"
+  },
+  "folderChecking": {
+    "message": "Проверка папок…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Периодичность платежей"
+  },
+  "oneTimeSupport": {
+    "message": "Разовая поддержка"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Оплатите один раз через Stripe картой или другим доступным способом. Подписка не создаётся."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Разовый платёж через Stripe не настроен. Платёж не начат."
+  },
+  "clearIndexHint": {
+    "message": "Очистите только сохранённый список. Ваши файлы ChatGPT останутся без изменений."
+  },
+  "expandFolder": {
+    "message": "Развернуть"
+  },
+  "collapseFolder": {
+    "message": "Свернуть"
+  },
+  "expandRecursive": {
+    "message": "Развернуть все вложенные папки"
+  },
+  "collapseRecursive": {
+    "message": "Свернуть все вложенные папки"
+  },
+  "deleteFolder": {
+    "message": "Удалить папку"
+  },
+  "deleteFolderWarning": {
+    "message": "Это удалит папку из вашей библиотеки ChatGPT. Файлы и вложенные папки также могут быть затронуты. Действие нельзя отменить."
+  },
+  "emptyFolder": {
+    "message": "Пустая папка"
+  },
+  "folderOperationFailed": {
+    "message": "Не удалось выполнить операцию с папкой."
+  },
+  "sourceVerifiedNote": {
+    "message": "Показаны только файлы, проверенные фильтром источника ChatGPT. Другие файлы в кэше могут остаться без классификации."
+  },
+  "reconnectExtension": {
+    "message": "Расширение обновлено. Перезагрузите эту вкладку ChatGPT для повторного подключения."
+  },
+  "folderNotChecked": {
+    "message": "Ещё не проверено"
+  },
+  "folderContents": {
+    "message": "Элементов внутри: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Перемещено: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Пропущено: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Не удалось обновить избранное."
+  },
+  "untitledArtifact": {
+    "message": "Без названия"
+  },
+  "folderAllReady": {
+    "message": "Все папки обновлены"
+  },
+  "supportOneTimePay": {
+    "message": "Оплатить один раз · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Диагностика"
+  },
+  "diagnosticsDescription": {
+    "message": "Запишите проблему, проверьте и отправьте отчёт без конфиденциальных данных. До подтверждения ничего не загружается."
+  },
+  "diagnosticsRecording": {
+    "message": "Идёт запись"
+  },
+  "diagnosticsReady": {
+    "message": "Запись готова"
+  },
+  "diagnosticsIdle": {
+    "message": "Нет записи"
+  },
+  "diagnosticsRecord": {
+    "message": "Записать"
+  },
+  "diagnosticsReport": {
+    "message": "Сообщить о проблеме"
+  }
+}

@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Gestisci più velocemente la Libreria di ChatGPT con indicizzazione persistente, ricerca, filtri, selezione multipla ed eliminazione simultanea."
+  },
+  "actionTitle": {
+    "message": "Mostra o nascondi GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Libreria"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Libreria ChatGPT indicizzata"
+  },
+  "searchIndexedFiles": {
+    "message": "Cerca nei file indicizzati"
+  },
+  "clearSearch": {
+    "message": "Cancella ricerca"
+  },
+  "newButton": {
+    "message": "Nuovo"
+  },
+  "settingsTitle": {
+    "message": "Impostazioni"
+  },
+  "viewButton": {
+    "message": "Visualizza"
+  },
+  "detailsButton": {
+    "message": "Dettagli"
+  },
+  "noIndexYet": {
+    "message": "Nessun indice"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indicizza una volta per sfogliare tutti i file localmente."
+  },
+  "clearIndexButton": {
+    "message": "Cancella indice"
+  },
+  "fullSyncButton": {
+    "message": "Sincronizzazione completa"
+  },
+  "indexLibraryButton": {
+    "message": "Indicizza Libreria"
+  },
+  "fileTypeFilters": {
+    "message": "Filtri per tipo di file"
+  },
+  "selectVisibleFiles": {
+    "message": "Seleziona i file visibili"
+  },
+  "columnName": {
+    "message": "Nome"
+  },
+  "columnType": {
+    "message": "Tipo"
+  },
+  "columnModified": {
+    "message": "Modificato"
+  },
+  "columnSize": {
+    "message": "Dimensione"
+  },
+  "clearSelectionButton": {
+    "message": "Deseleziona"
+  },
+  "deleteButton": {
+    "message": "Elimina"
+  },
+  "libraryAccessLoading": {
+    "message": "L’accesso alla Libreria è ancora in caricamento. Riprova tra un momento; ricarica la pagina se rimane non disponibile."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Impossibile salvare il batch dell’indice."
+  },
+  "addedNewFile": {
+    "message": "Aggiunto $P1$ nuovo file.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Aggiunti $P1$ nuovi file.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Nessun nuovo file trovato."
+  },
+  "fullSyncComplete": {
+    "message": "Sincronizzazione completa terminata · $P1$ file in cache.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Sincronizzazione interrotta."
+  },
+  "syncCouldNotContinue": {
+    "message": "Impossibile continuare la sincronizzazione."
+  },
+  "localIndexCleared": {
+    "message": "Indice locale cancellato."
+  },
+  "deleteFailed": {
+    "message": "Eliminazione non riuscita."
+  },
+  "fileRemoved": {
+    "message": "$P1$ file rimosso.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ file rimossi.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Eliminare $P1$ file?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Eliminare $P1$ file?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ selezionato. I file eliminati vengono rimossi da questa Libreria.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+ altri $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Annulla"
+  },
+  "deleteCount": {
+    "message": "Elimina $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Terminato con $P1$ non riusciti",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Eliminazione di $P1$ file",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Eliminazione di $P1$ file",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "$P1$ in totale",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ di $P2$ terminati · $P3$ attivi",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "terminati"
+  },
+  "statusDeleted": {
+    "message": "eliminati"
+  },
+  "statusAlreadyGone": {
+    "message": "già assenti"
+  },
+  "statusFailed": {
+    "message": "non riusciti"
+  },
+  "doneButton": {
+    "message": "Fine"
+  },
+  "hideButton": {
+    "message": "Nascondi"
+  },
+  "closeButton": {
+    "message": "Chiudi"
+  },
+  "preparingRequests": {
+    "message": "Preparazione delle richieste…"
+  },
+  "attemptNumber": {
+    "message": "tentativo $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Eliminazioni parallele"
+  },
+  "parallelDeletesDescription": {
+    "message": "Quante richieste di eliminazione file possono essere eseguite contemporaneamente."
+  },
+  "retries": {
+    "message": "Tentativi"
+  },
+  "retriesDescription": {
+    "message": "Riprova in caso di errori temporanei di rete, limite di richieste e server."
+  },
+  "rowsPerPage": {
+    "message": "Righe per pagina"
+  },
+  "rowsPerPageDescription": {
+    "message": "Controlla solo il rendering locale della tabella; l’indice completo resta in cache."
+  },
+  "syncAutomatically": {
+    "message": "Sincronizza automaticamente"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Mostra subito l’indice salvato, quindi controlla le pagine più recenti della Libreria per nuovi file quando viene aperta."
+  },
+  "saveButton": {
+    "message": "Salva"
+  },
+  "couldNotSaveSettings": {
+    "message": "Impossibile salvare le impostazioni."
+  },
+  "settingsSaved": {
+    "message": "Impostazioni salvate."
+  },
+  "checkingForNewFiles": {
+    "message": "Ricerca di nuovi file"
+  },
+  "syncingFullLibrary": {
+    "message": "Sincronizzazione dell’intera Libreria"
+  },
+  "serverStatus": {
+    "message": "server $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "interruzione di rete"
+  },
+  "indexRetryMeta": {
+    "message": "Pagina $P1$ · $P2$ · tentativo $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Pagina $P1$ · $P2$ nuovi · $P3$ in cache",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Pagina $P1$ · $P2$ in cache · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Interrompi"
+  },
+  "filesCached": {
+    "message": "$P1$ file in cache",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Sincronizzazione interrotta"
+  },
+  "quickSync": {
+    "message": "Sincronizzazione rapida"
+  },
+  "fullSync": {
+    "message": "Sincronizzazione completa"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ interrotta dopo i tentativi automatici. L’indice salvato è ancora disponibile.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Non è stato possibile indicizzare la Libreria dopo i tentativi automatici. Riprova."
+  },
+  "retrySyncButton": {
+    "message": "Riprova sincronizzazione"
+  },
+  "continueFullSyncButton": {
+    "message": "Continua sincronizzazione completa"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · sincronizzato $P2$ · sincronizzazione completa $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · sincronizzato $P2$ · sincronizzazione completa non terminata",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Sincronizza ora"
+  },
+  "completeIndexButton": {
+    "message": "Completa indice"
+  },
+  "noIndexDescription": {
+    "message": "Indicizza una volta. In seguito, l’elenco salvato appare subito e la sincronizzazione rapida controlla solo i nuovi file."
+  },
+  "filterAll": {
+    "message": "Tutti"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Immagini"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "Documenti"
+  },
+  "filterSpreadsheets": {
+    "message": "Fogli di calcolo"
+  },
+  "filterPresentations": {
+    "message": "Presentazioni"
+  },
+  "filterArchives": {
+    "message": "Archivi"
+  },
+  "filterCode": {
+    "message": "Codice"
+  },
+  "filterAudio": {
+    "message": "Audio"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Altro"
+  },
+  "noMatchingFiles": {
+    "message": "Nessun file corrispondente"
+  },
+  "indexYourLibrary": {
+    "message": "Indicizza la tua Libreria"
+  },
+  "tryAnotherSearch": {
+    "message": "Prova un’altra ricerca o un altro tipo di file."
+  },
+  "indexExplanation": {
+    "message": "L’indice legge l’intera Libreria tramite la sua API a cursore e conserva localmente i metadati per filtri rapidi."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ di $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Precedente"
+  },
+  "pagerPage": {
+    "message": "Pagina $P1$ di $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Successivo"
+  },
+  "fileSelected": {
+    "message": "$P1$ file selezionato",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ file selezionati",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Eliminazione terminata · $P1$ non riusciti",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ terminati · $P2$ attivi",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Immagine"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Documento"
+  },
+  "typeSheet": {
+    "message": "Foglio"
+  },
+  "typeSlides": {
+    "message": "Diapositive"
+  },
+  "typeArchive": {
+    "message": "Archivio"
+  },
+  "typeCode": {
+    "message": "Codice"
+  },
+  "typeAudio": {
+    "message": "Audio"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "File"
+  },
+  "uploadControlNotFound": {
+    "message": "Controllo di caricamento non trovato. Ricarica la pagina della Libreria."
+  },
+  "justNow": {
+    "message": "proprio ora"
+  },
+  "deleteStateStarting": {
+    "message": "Avvio"
+  },
+  "deleteStateDeleting": {
+    "message": "Eliminazione"
+  },
+  "deleteStateMoving": {
+    "message": "Spostamento nel cestino"
+  },
+  "deleteStateFinalizing": {
+    "message": "Finalizzazione"
+  },
+  "deleteStateRetrying": {
+    "message": "Nuovo tentativo"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "L’accesso alla Libreria non è ancora pronto. Ricarica una volta la pagina della Libreria e riprova."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Il formato di risposta della Libreria è cambiato e non è stato possibile leggerlo."
+  },
+  "phIndexRequestFailed": {
+    "message": "Richiesta dell’indice della Libreria non riuscita ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "La richiesta osservata della Libreria non è più valida."
+  },
+  "phNoFilesSelected": {
+    "message": "Nessun file selezionato."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "L’accesso alla Libreria non è pronto. Ricarica la pagina della Libreria e riprova."
+  },
+  "phCancelled": {
+    "message": "Annullato"
+  },
+  "phRetryLimitReached": {
+    "message": "Limite di tentativi raggiunto."
+  },
+  "phLibraryAccessExpired": {
+    "message": "L’accesso alla Libreria è scaduto. Ricarica la pagina e riprova."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Eliminazione non riuscita ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Il flusso di conferma dell’eliminazione è terminato in anticipo."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” richiede un indice aggiornato.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "Mancano i metadati del file per “$P1$”. Aggiorna l’indice.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "Mancano i metadati della cartella per “$P1$”. Aggiorna l’indice.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Un file selezionato non ha un nome file."
+  },
+  "previewLoading": {
+    "message": "Caricamento anteprima…"
+  },
+  "previewUnavailable": {
+    "message": "Anteprima non disponibile"
+  },
+  "previewUnavailableDescription": {
+    "message": "Questo tipo di file non può essere visualizzato in anteprima qui. Puoi comunque scaricarlo."
+  },
+  "downloadButton": {
+    "message": "Scarica"
+  },
+  "phFileRequestFailed": {
+    "message": "Richiesta del file non riuscita ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Supporta"
+  },
+  "supportTitle": {
+    "message": "Supporta lo sviluppo di GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Se GPT Space Manager ti fa risparmiare tempo, puoi sostenere facoltativamente lo sviluppo continuo e i miglioramenti futuri."
+  },
+  "monthlySupport": {
+    "message": "Supporto mensile"
+  },
+  "monthlySupportDescription": {
+    "message": "Il supporto con carta viene gestito da Stripe in una nuova scheda."
+  },
+  "subscribeMonthly": {
+    "message": "Abbonati · $P1$/mese",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Personalizzato"
+  },
+  "chooseCustomAmount": {
+    "message": "Scegli un importo personalizzato"
+  },
+  "orDivider": {
+    "message": "oppure"
+  },
+  "cryptoSupport": {
+    "message": "Supporto una tantum in criptovaluta"
+  },
+  "cryptoSupportDescription": {
+    "message": "Scegli una rete, quindi copia l’indirizzo."
+  },
+  "networkLabel": {
+    "message": "Rete"
+  },
+  "copyAddress": {
+    "message": "Copia indirizzo"
+  },
+  "copied": {
+    "message": "Copiato"
+  },
+  "couldNotCopy": {
+    "message": "Impossibile copiare"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Non mostrarlo più automaticamente"
+  },
+  "supportOptionalNote": {
+    "message": "Il supporto è facoltativo e non sblocca funzionalità."
+  },
+  "supportCheckoutFailed": {
+    "message": "Impossibile aprire la pagina di supporto."
+  },
+  "projectFilesTitle": {
+    "message": "File del progetto"
+  },
+  "projectFilesSubtitle": {
+    "message": "Cerca, filtra, visualizza in anteprima, seleziona ed elimina i file di questo progetto."
+  },
+  "searchProjectFiles": {
+    "message": "Cerca nei file del progetto"
+  },
+  "projectFilesLoading": {
+    "message": "Caricamento dei file del progetto…"
+  },
+  "projectFilesNoCache": {
+    "message": "Seleziona i file per visualizzarli in anteprima o eliminarli."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ file del progetto caricati",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ identificatori di file sono ancora in caricamento · aggiorna prima di eliminare questi file",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Aggiorna"
+  },
+  "projectNoFiles": {
+    "message": "Nessun file del progetto"
+  },
+  "projectAccessLoading": {
+    "message": "L’accesso al progetto è ancora in caricamento. Riprova tra poco; ricarica la pagina del progetto se resta non disponibile."
+  },
+  "projectFileIdsLoading": {
+    "message": "Alcuni identificatori dei file del progetto sono ancora in caricamento. Aggiorna e riprova."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Il controllo di caricamento del progetto non è stato trovato. Ricarica la pagina del progetto."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ selezionati. I file eliminati vengono rimossi da questo progetto.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "L’accesso al progetto non è pronto. Ricarica la pagina del progetto e riprova."
+  },
+  "phProjectIdMissing": {
+    "message": "Impossibile identificare questo progetto ChatGPT."
+  },
+  "phProjectFileMetadata": {
+    "message": "A “$P1$” manca l’identificatore del file di progetto. Aggiorna i file del progetto.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Sezioni dello spazio"
+  },
+  "tabSuggested": {
+    "message": "Suggeriti"
+  },
+  "tabFavorites": {
+    "message": "Preferiti"
+  },
+  "tabFolders": {
+    "message": "Cartelle"
+  },
+  "tabImages": {
+    "message": "Immagini"
+  },
+  "tabAll": {
+    "message": "Tutti"
+  },
+  "newFolder": {
+    "message": "Nuova cartella"
+  },
+  "uploadFiles": {
+    "message": "Carica file"
+  },
+  "viewOptions": {
+    "message": "Opzioni di visualizzazione"
+  },
+  "listView": {
+    "message": "Vista elenco"
+  },
+  "gridView": {
+    "message": "Vista griglia"
+  },
+  "sortBy": {
+    "message": "Ordina per"
+  },
+  "sortDirection": {
+    "message": "Inverti ordine"
+  },
+  "parentFolder": {
+    "message": "Cartella superiore"
+  },
+  "fileActions": {
+    "message": "Azioni file"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Questa azione non è disponibile nella vista corrente."
+  },
+  "folderFilterLabel": {
+    "message": "Cartella"
+  },
+  "folderAllOption": {
+    "message": "Tutte le cartelle"
+  },
+  "folderRootOption": {
+    "message": "Fuori dalle cartelle"
+  },
+  "folderUnknownOption": {
+    "message": "Cartella sconosciuta"
+  },
+  "nativeOnlyDelete": {
+    "message": "Seleziona i file con tutti i dati necessari per l’eliminazione."
+  },
+  "unstarButton": {
+    "message": "Rimuovi dai preferiti"
+  },
+  "openButton": {
+    "message": "Apri"
+  },
+  "folderBusy": {
+    "message": "Elaborazione…"
+  },
+  "nativeMoreOptions": {
+    "message": "Altre azioni di ChatGPT"
+  },
+  "folderCreated": {
+    "message": "Cartella creata"
+  },
+  "moveOnlyFiles": {
+    "message": "Seleziona i file con ID di libreria validi. Questa azione non consente di spostare cartelle."
+  },
+  "moveNoFolders": {
+    "message": "Crea prima una cartella o aggiorna la libreria."
+  },
+  "folderName": {
+    "message": "Nome cartella"
+  },
+  "moveLimit": {
+    "message": "Sposta fino a 250 file alla volta."
+  },
+  "starButton": {
+    "message": "Aggiungi ai preferiti"
+  },
+  "folderLocation": {
+    "message": "Posizione"
+  },
+  "moveToFolder": {
+    "message": "Sposta nella cartella"
+  },
+  "renameFolder": {
+    "message": "Rinomina cartella"
+  },
+  "folderUpdated": {
+    "message": "Cartella aggiornata"
+  },
+  "folderInvalidName": {
+    "message": "Scegli un nome valido senza barre oblique."
+  },
+  "folderInvalidDestination": {
+    "message": "Scegli un’altra cartella esterna a questa."
+  },
+  "spaceTitle": {
+    "message": "Spazi"
+  },
+  "spaceSubtitle": {
+    "message": "I tuoi file e artefatti in un unico posto"
+  },
+  "spaceSearch": {
+    "message": "Cerca file e artefatti"
+  },
+  "spaceSections": {
+    "message": "Sezioni dello spazio"
+  },
+  "spaceCreateArtifact": {
+    "message": "Crea artefatto"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Questa azione non è disponibile nella vista corrente."
+  },
+  "spaceMoreActions": {
+    "message": "Altre azioni di ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "I file vengono memorizzati nella cache locale. Apri gli artefatti per gestirli."
+  },
+  "spaceSectionAll": {
+    "message": "Tutti"
+  },
+  "spaceSectionSuggested": {
+    "message": "Suggeriti"
+  },
+  "spaceSectionPages": {
+    "message": "Pagine"
+  },
+  "spaceSectionSlides": {
+    "message": "Diapositive"
+  },
+  "spaceSectionSheets": {
+    "message": "Fogli di calcolo"
+  },
+  "spaceSectionImages": {
+    "message": "Immagini"
+  },
+  "spaceSectionSites": {
+    "message": "Siti"
+  },
+  "spaceSectionFavorites": {
+    "message": "Preferiti"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Lavagne"
+  },
+  "spaceSectionFiles": {
+    "message": "File"
+  },
+  "spaceSectionFolders": {
+    "message": "Cartelle"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artefatti"
+  },
+  "spaceNoItems": {
+    "message": "Nessun elemento corrispondente"
+  },
+  "sourceLabel": {
+    "message": "Origine"
+  },
+  "sourceUploaded": {
+    "message": "Caricati"
+  },
+  "sourceGenerated": {
+    "message": "Generati"
+  },
+  "hideFolders": {
+    "message": "Nascondi cartelle"
+  },
+  "showFolders": {
+    "message": "Mostra cartelle"
+  },
+  "folderChecking": {
+    "message": "Controllo delle cartelle…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Frequenza di pagamento"
+  },
+  "oneTimeSupport": {
+    "message": "Sostegno una tantum"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Paga una sola volta tramite Stripe con carta o un altro metodo disponibile. Non viene creato alcun abbonamento."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Il pagamento una tantum tramite Stripe non è configurato. Nessun pagamento è stato avviato."
+  },
+  "clearIndexHint": {
+    "message": "Cancella solo l’elenco salvato. I tuoi file ChatGPT rimangono invariati."
+  },
+  "expandFolder": {
+    "message": "Espandi"
+  },
+  "collapseFolder": {
+    "message": "Comprimi"
+  },
+  "expandRecursive": {
+    "message": "Espandi tutte le sottocartelle"
+  },
+  "collapseRecursive": {
+    "message": "Comprimi tutte le sottocartelle"
+  },
+  "deleteFolder": {
+    "message": "Elimina cartella"
+  },
+  "deleteFolderWarning": {
+    "message": "Questa azione rimuove la cartella dalla tua libreria ChatGPT. Anche file e sottocartelle potrebbero essere interessati. L’azione non può essere annullata."
+  },
+  "emptyFolder": {
+    "message": "Cartella vuota"
+  },
+  "folderOperationFailed": {
+    "message": "Operazione sulla cartella non riuscita."
+  },
+  "sourceVerifiedNote": {
+    "message": "Vengono mostrati solo i file verificati dal filtro di origine di ChatGPT. Altri file nella cache potrebbero restare non classificati."
+  },
+  "reconnectExtension": {
+    "message": "L’estensione è stata aggiornata. Ricarica questa scheda di ChatGPT per riconnetterti."
+  },
+  "folderNotChecked": {
+    "message": "Non ancora verificata"
+  },
+  "folderContents": {
+    "message": "Elementi nella cartella: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Spostati: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Saltati: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Impossibile aggiornare il preferito."
+  },
+  "untitledArtifact": {
+    "message": "Senza titolo"
+  },
+  "folderAllReady": {
+    "message": "Tutte le cartelle sono aggiornate"
+  },
+  "supportOneTimePay": {
+    "message": "Paga una volta · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnostica"
+  },
+  "diagnosticsDescription": {
+    "message": "Registra il problema, controlla e invia il rapporto ripulito. Nessun caricamento prima della conferma."
+  },
+  "diagnosticsRecording": {
+    "message": "Registrazione in corso"
+  },
+  "diagnosticsReady": {
+    "message": "Registrazione pronta"
+  },
+  "diagnosticsIdle": {
+    "message": "Nessuna registrazione"
+  },
+  "diagnosticsRecord": {
+    "message": "Registra"
+  },
+  "diagnosticsReport": {
+    "message": "Segnala un problema"
+  }
+}

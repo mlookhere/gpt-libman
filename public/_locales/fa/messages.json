@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "کتابخانه ChatGPT را با نمایه‌سازی ماندگار، جستجو، فیلترها، انتخاب گروهی و حذف هم‌زمان سریع‌تر مدیریت کنید."
+  },
+  "actionTitle": {
+    "message": "تغییر وضعیت GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "کتابخانه"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "کتابخانه نمایه‌شده ChatGPT"
+  },
+  "searchIndexedFiles": {
+    "message": "جستجو در فایل‌های نمایه‌شده"
+  },
+  "clearSearch": {
+    "message": "پاک کردن جستجو"
+  },
+  "newButton": {
+    "message": "جدید"
+  },
+  "settingsTitle": {
+    "message": "تنظیمات"
+  },
+  "viewButton": {
+    "message": "نمایش"
+  },
+  "detailsButton": {
+    "message": "جزئیات"
+  },
+  "noIndexYet": {
+    "message": "هنوز نمایه‌ای وجود ندارد"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "یک‌بار نمایه‌سازی کنید تا همه فایل‌ها را به‌صورت محلی مرور کنید."
+  },
+  "clearIndexButton": {
+    "message": "پاک کردن نمایه"
+  },
+  "fullSyncButton": {
+    "message": "همگام‌سازی کامل"
+  },
+  "indexLibraryButton": {
+    "message": "نمایه‌سازی کتابخانه"
+  },
+  "fileTypeFilters": {
+    "message": "فیلترهای نوع فایل"
+  },
+  "selectVisibleFiles": {
+    "message": "انتخاب فایل‌های قابل مشاهده"
+  },
+  "columnName": {
+    "message": "نام"
+  },
+  "columnType": {
+    "message": "نوع"
+  },
+  "columnModified": {
+    "message": "تاریخ تغییر"
+  },
+  "columnSize": {
+    "message": "اندازه"
+  },
+  "clearSelectionButton": {
+    "message": "پاک کردن"
+  },
+  "deleteButton": {
+    "message": "حذف"
+  },
+  "libraryAccessLoading": {
+    "message": "دسترسی به کتابخانه هنوز در حال بارگذاری است. لحظه‌ای بعد دوباره تلاش کنید؛ اگر همچنان در دسترس نبود، صفحه را تازه‌سازی کنید."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "ذخیره دسته نمایه ممکن نشد."
+  },
+  "addedNewFile": {
+    "message": "$P1$ فایل جدید اضافه شد.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "$P1$ فایل جدید اضافه شد.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "فایل جدیدی پیدا نشد."
+  },
+  "fullSyncComplete": {
+    "message": "همگام‌سازی کامل انجام شد · $P1$ فایل در حافظه پنهان است.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "همگام‌سازی متوقف شد."
+  },
+  "syncCouldNotContinue": {
+    "message": "ادامه همگام‌سازی ممکن نشد."
+  },
+  "localIndexCleared": {
+    "message": "نمایه محلی پاک شد."
+  },
+  "deleteFailed": {
+    "message": "حذف ناموفق بود."
+  },
+  "fileRemoved": {
+    "message": "$P1$ فایل حذف شد.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ فایل حذف شد.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "$P1$ فایل حذف شود؟",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "$P1$ فایل حذف شوند؟",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ مورد انتخاب شده است. فایل‌های حذف‌شده از این کتابخانه برداشته می‌شوند.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "$P1$+ مورد دیگر",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "لغو"
+  },
+  "deleteCount": {
+    "message": "حذف $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "پایان یافت · $P1$ ناموفق",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "در حال حذف $P1$ فایل",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "در حال حذف $P1$ فایل",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "مجموع $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ از $P2$ تمام شد · $P3$ فعال",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "تمام‌شده"
+  },
+  "statusDeleted": {
+    "message": "حذف‌شده"
+  },
+  "statusAlreadyGone": {
+    "message": "از قبل وجود ندارد"
+  },
+  "statusFailed": {
+    "message": "ناموفق"
+  },
+  "doneButton": {
+    "message": "انجام شد"
+  },
+  "hideButton": {
+    "message": "پنهان کردن"
+  },
+  "closeButton": {
+    "message": "بستن"
+  },
+  "preparingRequests": {
+    "message": "در حال آماده‌سازی درخواست‌ها…"
+  },
+  "attemptNumber": {
+    "message": "تلاش $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "حذف‌های موازی"
+  },
+  "parallelDeletesDescription": {
+    "message": "تعداد درخواست‌های حذف فایل که می‌توانند هم‌زمان اجرا شوند."
+  },
+  "retries": {
+    "message": "تلاش مجدد"
+  },
+  "retriesDescription": {
+    "message": "در خطاهای موقت شبکه، محدودیت نرخ و سرور دوباره تلاش شود."
+  },
+  "rowsPerPage": {
+    "message": "ردیف در هر صفحه"
+  },
+  "rowsPerPageDescription": {
+    "message": "فقط نمایش محلی جدول را کنترل می‌کند؛ نمایه کامل در حافظه پنهان باقی می‌ماند."
+  },
+  "syncAutomatically": {
+    "message": "همگام‌سازی خودکار"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "نمایه ذخیره‌شده را فوراً نشان دهید، سپس هنگام باز شدن کتابخانه جدیدترین صفحات را برای فایل‌های تازه بررسی کنید."
+  },
+  "saveButton": {
+    "message": "ذخیره"
+  },
+  "couldNotSaveSettings": {
+    "message": "ذخیره تنظیمات ممکن نشد."
+  },
+  "settingsSaved": {
+    "message": "تنظیمات ذخیره شد."
+  },
+  "checkingForNewFiles": {
+    "message": "در حال بررسی فایل‌های جدید"
+  },
+  "syncingFullLibrary": {
+    "message": "در حال همگام‌سازی کل کتابخانه"
+  },
+  "serverStatus": {
+    "message": "سرور $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "اختلال شبکه"
+  },
+  "indexRetryMeta": {
+    "message": "صفحه $P1$ · $P2$ · تلاش مجدد $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "صفحه $P1$ · $P2$ جدید · $P3$ در حافظه پنهان",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "صفحه $P1$ · $P2$ در حافظه پنهان · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "توقف"
+  },
+  "filesCached": {
+    "message": "$P1$ فایل در حافظه پنهان",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "همگام‌سازی قطع شد"
+  },
+  "quickSync": {
+    "message": "همگام‌سازی سریع"
+  },
+  "fullSync": {
+    "message": "همگام‌سازی کامل"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ پس از تلاش‌های مجدد خودکار متوقف شد. نمایه ذخیره‌شده همچنان در دسترس است.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "پس از تلاش‌های مجدد خودکار، نمایه‌سازی کتابخانه ممکن نشد. دوباره تلاش کنید."
+  },
+  "retrySyncButton": {
+    "message": "تلاش دوباره برای همگام‌سازی"
+  },
+  "continueFullSyncButton": {
+    "message": "ادامه همگام‌سازی کامل"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · همگام‌شده $P2$ · همگام‌سازی کامل $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · همگام‌شده $P2$ · همگام‌سازی کامل نشده است",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "همگام‌سازی اکنون"
+  },
+  "completeIndexButton": {
+    "message": "تکمیل نمایه"
+  },
+  "noIndexDescription": {
+    "message": "یک‌بار نمایه‌سازی کنید. پس از آن، فهرست ذخیره‌شده فوراً ظاهر می‌شود و همگام‌سازی سریع فقط فایل‌های جدید را بررسی می‌کند."
+  },
+  "filterAll": {
+    "message": "همه"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "تصاویر"
+  },
+  "filterPdfs": {
+    "message": "PDFها"
+  },
+  "filterDocuments": {
+    "message": "اسناد"
+  },
+  "filterSpreadsheets": {
+    "message": "صفحه‌گسترده‌ها"
+  },
+  "filterPresentations": {
+    "message": "ارائه‌ها"
+  },
+  "filterArchives": {
+    "message": "بایگانی‌ها"
+  },
+  "filterCode": {
+    "message": "کد"
+  },
+  "filterAudio": {
+    "message": "صدا"
+  },
+  "filterVideo": {
+    "message": "ویدیو"
+  },
+  "filterOther": {
+    "message": "سایر"
+  },
+  "noMatchingFiles": {
+    "message": "فایل منطبقی وجود ندارد"
+  },
+  "indexYourLibrary": {
+    "message": "نمایه‌سازی کتابخانه"
+  },
+  "tryAnotherSearch": {
+    "message": "جستجو یا نوع فایل دیگری را امتحان کنید."
+  },
+  "indexExplanation": {
+    "message": "نمایه، کل کتابخانه را از طریق API مکان‌نما می‌خواند و فراداده را برای فیلتر سریع به‌صورت محلی نگه می‌دارد."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ از $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "قبلی"
+  },
+  "pagerPage": {
+    "message": "صفحه $P1$ از $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "بعدی"
+  },
+  "fileSelected": {
+    "message": "$P1$ فایل انتخاب شده",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ فایل انتخاب شده",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "حذف تمام شد · $P1$ ناموفق",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ تمام شد · $P2$ فعال",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "تصویر"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "سند"
+  },
+  "typeSheet": {
+    "message": "صفحه‌گسترده"
+  },
+  "typeSlides": {
+    "message": "اسلایدها"
+  },
+  "typeArchive": {
+    "message": "بایگانی"
+  },
+  "typeCode": {
+    "message": "کد"
+  },
+  "typeAudio": {
+    "message": "صدا"
+  },
+  "typeVideo": {
+    "message": "ویدیو"
+  },
+  "fileGeneric": {
+    "message": "فایل"
+  },
+  "uploadControlNotFound": {
+    "message": "کنترل بارگذاری پیدا نشد. صفحه کتابخانه را تازه‌سازی کنید."
+  },
+  "justNow": {
+    "message": "همین حالا"
+  },
+  "deleteStateStarting": {
+    "message": "در حال شروع"
+  },
+  "deleteStateDeleting": {
+    "message": "در حال حذف"
+  },
+  "deleteStateMoving": {
+    "message": "در حال انتقال به سطل زباله"
+  },
+  "deleteStateFinalizing": {
+    "message": "در حال نهایی‌سازی"
+  },
+  "deleteStateRetrying": {
+    "message": "در حال تلاش مجدد"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "دسترسی به کتابخانه هنوز آماده نیست. صفحه کتابخانه را یک‌بار تازه‌سازی کرده و دوباره تلاش کنید."
+  },
+  "phLibraryResponseChanged": {
+    "message": "قالب پاسخ کتابخانه تغییر کرده و قابل خواندن نیست."
+  },
+  "phIndexRequestFailed": {
+    "message": "درخواست نمایه کتابخانه ناموفق بود ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "درخواست مشاهده‌شده کتابخانه دیگر معتبر نیست."
+  },
+  "phNoFilesSelected": {
+    "message": "هیچ فایلی انتخاب نشده است."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "دسترسی به کتابخانه آماده نیست. صفحه کتابخانه را تازه‌سازی کرده و دوباره تلاش کنید."
+  },
+  "phCancelled": {
+    "message": "لغو شد"
+  },
+  "phRetryLimitReached": {
+    "message": "به حد تلاش مجدد رسیدید."
+  },
+  "phLibraryAccessExpired": {
+    "message": "دسترسی به کتابخانه منقضی شده است. صفحه را تازه‌سازی کرده و دوباره تلاش کنید."
+  },
+  "phDeleteFailedStatus": {
+    "message": "حذف ناموفق بود ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "جریان تأیید حذف زودتر از موعد پایان یافت."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” به تازه‌سازی نمایه نیاز دارد.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "فراداده فایل “$P1$” موجود نیست. نمایه را تازه‌سازی کنید.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "فراداده پوشه “$P1$” موجود نیست. نمایه را تازه‌سازی کنید.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "فایل انتخاب‌شده نام فایل ندارد."
+  },
+  "previewLoading": {
+    "message": "در حال بارگذاری پیش‌نمایش…"
+  },
+  "previewUnavailable": {
+    "message": "پیش‌نمایش در دسترس نیست"
+  },
+  "previewUnavailableDescription": {
+    "message": "پیش‌نمایش این نوع فایل در اینجا ممکن نیست. همچنان می‌توانید آن را دانلود کنید."
+  },
+  "downloadButton": {
+    "message": "دانلود"
+  },
+  "phFileRequestFailed": {
+    "message": "درخواست فایل ناموفق بود ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "حمایت"
+  },
+  "supportTitle": {
+    "message": "حمایت از توسعه GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "اگر GPT Space Manager در وقت شما صرفه‌جویی می‌کند، می‌توانید به‌صورت اختیاری از ادامه توسعه و بهبودهای آینده حمایت کنید."
+  },
+  "monthlySupport": {
+    "message": "حمایت ماهانه"
+  },
+  "monthlySupportDescription": {
+    "message": "پرداخت کارتی توسط Stripe در یک برگه جدید انجام می‌شود."
+  },
+  "subscribeMonthly": {
+    "message": "اشتراک · $P1$/ماه",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "دلخواه"
+  },
+  "chooseCustomAmount": {
+    "message": "انتخاب مبلغ دلخواه"
+  },
+  "orDivider": {
+    "message": "یا"
+  },
+  "cryptoSupport": {
+    "message": "حمایت یک‌باره با رمزارز"
+  },
+  "cryptoSupportDescription": {
+    "message": "شبکه را انتخاب کنید و سپس آدرس را کپی کنید."
+  },
+  "networkLabel": {
+    "message": "شبکه"
+  },
+  "copyAddress": {
+    "message": "کپی آدرس"
+  },
+  "copied": {
+    "message": "کپی شد"
+  },
+  "couldNotCopy": {
+    "message": "کپی نشد"
+  },
+  "dontShowSupportPrompt": {
+    "message": "دیگر به‌طور خودکار نمایش نده"
+  },
+  "supportOptionalNote": {
+    "message": "حمایت اختیاری است و هیچ قابلیتی را باز نمی‌کند."
+  },
+  "supportCheckoutFailed": {
+    "message": "صفحه حمایت باز نشد."
+  },
+  "projectFilesTitle": {
+    "message": "فایل‌های پروژه"
+  },
+  "projectFilesSubtitle": {
+    "message": "فایل‌های این پروژه را جستجو، فیلتر، پیش‌نمایش، انتخاب و حذف کنید."
+  },
+  "searchProjectFiles": {
+    "message": "جستجوی فایل‌های پروژه"
+  },
+  "projectFilesLoading": {
+    "message": "در حال بارگذاری فایل‌های پروژه…"
+  },
+  "projectFilesNoCache": {
+    "message": "برای پیش‌نمایش یا حذف، فایل‌ها را انتخاب کنید."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ فایل پروژه بارگذاری شد",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ شناسه فایل هنوز در حال بارگذاری است · پیش از حذف این فایل‌ها تازه‌سازی کنید",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "تازه‌سازی"
+  },
+  "projectNoFiles": {
+    "message": "هیچ فایل پروژه‌ای وجود ندارد"
+  },
+  "projectAccessLoading": {
+    "message": "دسترسی به پروژه هنوز در حال بارگذاری است. کمی بعد دوباره تلاش کنید؛ اگر همچنان در دسترس نبود، صفحه پروژه را دوباره بارگذاری کنید."
+  },
+  "projectFileIdsLoading": {
+    "message": "برخی شناسه‌های فایل پروژه هنوز در حال بارگذاری هستند. تازه‌سازی کنید و دوباره تلاش کنید."
+  },
+  "projectUploadControlNotFound": {
+    "message": "کنترل بارگذاری پروژه پیدا نشد. صفحه پروژه را دوباره بارگذاری کنید."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ مورد انتخاب شد. فایل‌های حذف‌شده از این پروژه برداشته می‌شوند.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "دسترسی به پروژه آماده نیست. صفحه پروژه را دوباره بارگذاری کنید و دوباره تلاش کنید."
+  },
+  "phProjectIdMissing": {
+    "message": "این پروژه ChatGPT قابل شناسایی نبود."
+  },
+  "phProjectFileMetadata": {
+    "message": "شناسه فایل پروژه برای «$P1$» موجود نیست. فایل‌های پروژه را تازه‌سازی کنید.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "بخش‌های فضا"
+  },
+  "tabSuggested": {
+    "message": "پیشنهادی"
+  },
+  "tabFavorites": {
+    "message": "علاقه‌مندی‌ها"
+  },
+  "tabFolders": {
+    "message": "پوشه‌ها"
+  },
+  "tabImages": {
+    "message": "تصاویر"
+  },
+  "tabAll": {
+    "message": "همه"
+  },
+  "newFolder": {
+    "message": "پوشه جدید"
+  },
+  "uploadFiles": {
+    "message": "بارگذاری فایل‌ها"
+  },
+  "viewOptions": {
+    "message": "گزینه‌های نمایش"
+  },
+  "listView": {
+    "message": "نمای فهرستی"
+  },
+  "gridView": {
+    "message": "نمای شبکه‌ای"
+  },
+  "sortBy": {
+    "message": "مرتب‌سازی بر اساس"
+  },
+  "sortDirection": {
+    "message": "معکوس کردن ترتیب"
+  },
+  "parentFolder": {
+    "message": "پوشه والد"
+  },
+  "fileActions": {
+    "message": "اقدام‌های فایل"
+  },
+  "nativeControlsUnavailable": {
+    "message": "این عمل در نمای فعلی در دسترس نیست."
+  },
+  "folderFilterLabel": {
+    "message": "پوشه"
+  },
+  "folderAllOption": {
+    "message": "همه پوشه‌ها"
+  },
+  "folderRootOption": {
+    "message": "خارج از پوشه‌ها"
+  },
+  "folderUnknownOption": {
+    "message": "پوشه ناشناخته"
+  },
+  "nativeOnlyDelete": {
+    "message": "فایل‌هایی را انتخاب کنید که اطلاعات لازم برای حذف آن‌ها کامل است."
+  },
+  "unstarButton": {
+    "message": "حذف از علاقه‌مندی‌ها"
+  },
+  "openButton": {
+    "message": "باز کردن"
+  },
+  "folderBusy": {
+    "message": "در حال انجام…"
+  },
+  "nativeMoreOptions": {
+    "message": "اقدام‌های بیشتر ChatGPT"
+  },
+  "folderCreated": {
+    "message": "پوشه ایجاد شد"
+  },
+  "moveOnlyFiles": {
+    "message": "فایل‌هایی با شناسه معتبر کتابخانه انتخاب کنید. با این عمل نمی‌توان پوشه‌ها را جابه‌جا کرد."
+  },
+  "moveNoFolders": {
+    "message": "ابتدا پوشه‌ای بسازید یا کتابخانه را تازه‌سازی کنید."
+  },
+  "folderName": {
+    "message": "نام پوشه"
+  },
+  "moveLimit": {
+    "message": "حداکثر ۲۵۰ فایل را در هر نوبت جابه‌جا کنید."
+  },
+  "starButton": {
+    "message": "افزودن به علاقه‌مندی‌ها"
+  },
+  "folderLocation": {
+    "message": "مکان"
+  },
+  "moveToFolder": {
+    "message": "انتقال به پوشه"
+  },
+  "renameFolder": {
+    "message": "تغییر نام پوشه"
+  },
+  "folderUpdated": {
+    "message": "پوشه به‌روزرسانی شد"
+  },
+  "folderInvalidName": {
+    "message": "نام معتبری بدون خط مورب انتخاب کنید."
+  },
+  "folderInvalidDestination": {
+    "message": "پوشه دیگری خارج از این پوشه انتخاب کنید."
+  },
+  "spaceTitle": {
+    "message": "فضاها"
+  },
+  "spaceSubtitle": {
+    "message": "فایل‌ها و آثار شما در یک جا"
+  },
+  "spaceSearch": {
+    "message": "جستجوی فایل‌ها و آثار"
+  },
+  "spaceSections": {
+    "message": "بخش‌های فضا"
+  },
+  "spaceCreateArtifact": {
+    "message": "ایجاد اثر"
+  },
+  "spaceNativeUnavailable": {
+    "message": "این عمل در نمای فعلی در دسترس نیست."
+  },
+  "spaceMoreActions": {
+    "message": "اقدام‌های بیشتر ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "فایل‌ها در حافظهٔ نهان محلی ذخیره می‌شوند. برای مدیریت آثار، آن‌ها را باز کنید."
+  },
+  "spaceSectionAll": {
+    "message": "همه"
+  },
+  "spaceSectionSuggested": {
+    "message": "پیشنهادی"
+  },
+  "spaceSectionPages": {
+    "message": "صفحه‌ها"
+  },
+  "spaceSectionSlides": {
+    "message": "اسلایدها"
+  },
+  "spaceSectionSheets": {
+    "message": "صفحه‌گسترده‌ها"
+  },
+  "spaceSectionImages": {
+    "message": "تصاویر"
+  },
+  "spaceSectionSites": {
+    "message": "وب‌سایت‌ها"
+  },
+  "spaceSectionFavorites": {
+    "message": "علاقه‌مندی‌ها"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "تخته‌های سفید"
+  },
+  "spaceSectionFiles": {
+    "message": "فایل‌ها"
+  },
+  "spaceSectionFolders": {
+    "message": "پوشه‌ها"
+  },
+  "spaceSectionArtifacts": {
+    "message": "آثار"
+  },
+  "spaceNoItems": {
+    "message": "مورد مطابقی یافت نشد"
+  },
+  "sourceLabel": {
+    "message": "منبع"
+  },
+  "sourceUploaded": {
+    "message": "بارگذاری‌شده"
+  },
+  "sourceGenerated": {
+    "message": "تولیدشده"
+  },
+  "hideFolders": {
+    "message": "پنهان کردن پوشه‌ها"
+  },
+  "showFolders": {
+    "message": "نمایش پوشه‌ها"
+  },
+  "folderChecking": {
+    "message": "در حال بررسی پوشه‌ها…"
+  },
+  "supportPaymentFrequency": {
+    "message": "تناوب پرداخت"
+  },
+  "oneTimeSupport": {
+    "message": "حمایت یک‌باره"
+  },
+  "oneTimeSupportDescription": {
+    "message": "یک‌بار از طریق Stripe با کارت یا روش موجود دیگری پرداخت کنید. اشتراکی ایجاد نمی‌شود."
+  },
+  "supportOneTimeNotReady": {
+    "message": "پرداخت یک‌باره Stripe تنظیم نشده است. هیچ پرداختی آغاز نشده است."
+  },
+  "clearIndexHint": {
+    "message": "فقط فهرست ذخیره‌شده را پاک کنید. فایل‌های ChatGPT شما تغییر نمی‌کنند."
+  },
+  "expandFolder": {
+    "message": "باز کردن"
+  },
+  "collapseFolder": {
+    "message": "جمع کردن"
+  },
+  "expandRecursive": {
+    "message": "باز کردن همه زیرپوشه‌ها"
+  },
+  "collapseRecursive": {
+    "message": "جمع کردن همه زیرپوشه‌ها"
+  },
+  "deleteFolder": {
+    "message": "حذف پوشه"
+  },
+  "deleteFolderWarning": {
+    "message": "با این کار پوشه از کتابخانه ChatGPT شما حذف می‌شود. فایل‌ها و زیرپوشه‌ها نیز ممکن است تحت تأثیر قرار گیرند. این عمل قابل بازگشت نیست."
+  },
+  "emptyFolder": {
+    "message": "پوشه خالی"
+  },
+  "folderOperationFailed": {
+    "message": "عملیات پوشه ناموفق بود."
+  },
+  "sourceVerifiedNote": {
+    "message": "فقط فایل‌هایی نمایش داده می‌شوند که فیلتر منبع ChatGPT تأیید کرده است. سایر فایل‌های ذخیره‌شده در حافظه نهان ممکن است دسته‌بندی نشده باشند."
+  },
+  "reconnectExtension": {
+    "message": "افزونه به‌روز شده است. برای اتصال دوباره، این زبانه ChatGPT را تازه‌سازی کنید."
+  },
+  "folderNotChecked": {
+    "message": "هنوز بررسی نشده"
+  },
+  "folderContents": {
+    "message": "موارد داخل پوشه: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "جابه‌جا شده: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "رد شده: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "به‌روزرسانی مورد دلخواه ممکن نبود."
+  },
+  "untitledArtifact": {
+    "message": "بدون عنوان"
+  },
+  "folderAllReady": {
+    "message": "همه پوشه‌ها به‌روز هستند"
+  },
+  "supportOneTimePay": {
+    "message": "یک‌بار پرداخت کنید · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "عیب‌یابی"
+  },
+  "diagnosticsDescription": {
+    "message": "مشکل را ضبط کنید، سپس گزارش پالایش‌شده را بررسی و ارسال کنید. پیش از تأیید چیزی بارگذاری نمی‌شود."
+  },
+  "diagnosticsRecording": {
+    "message": "در حال ضبط"
+  },
+  "diagnosticsReady": {
+    "message": "ضبط آماده است"
+  },
+  "diagnosticsIdle": {
+    "message": "در حال ضبط نیست"
+  },
+  "diagnosticsRecord": {
+    "message": "ضبط"
+  },
+  "diagnosticsReport": {
+    "message": "گزارش مشکل"
+  }
+}

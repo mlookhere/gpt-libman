@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "נהלו את ספריית ChatGPT מהר יותר באמצעות אינדוקס קבוע, חיפוש, מסננים, בחירה מרובה ומחיקה במקביל."
+  },
+  "actionTitle": {
+    "message": "הצג או הסתר את GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "ספרייה"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "ספריית ChatGPT מאונדקסת"
+  },
+  "searchIndexedFiles": {
+    "message": "חיפוש בקבצים מאונדקסים"
+  },
+  "clearSearch": {
+    "message": "ניקוי החיפוש"
+  },
+  "newButton": {
+    "message": "חדש"
+  },
+  "settingsTitle": {
+    "message": "הגדרות"
+  },
+  "viewButton": {
+    "message": "הצגה"
+  },
+  "detailsButton": {
+    "message": "פרטים"
+  },
+  "noIndexYet": {
+    "message": "עדיין אין אינדקס"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "אינדוקס חד-פעמי מאפשר לעיין בכל הקבצים באופן מקומי."
+  },
+  "clearIndexButton": {
+    "message": "ניקוי האינדקס"
+  },
+  "fullSyncButton": {
+    "message": "סנכרון מלא"
+  },
+  "indexLibraryButton": {
+    "message": "אינדוקס הספרייה"
+  },
+  "fileTypeFilters": {
+    "message": "מסנני סוג קובץ"
+  },
+  "selectVisibleFiles": {
+    "message": "בחירת הקבצים המוצגים"
+  },
+  "columnName": {
+    "message": "שם"
+  },
+  "columnType": {
+    "message": "סוג"
+  },
+  "columnModified": {
+    "message": "שונה"
+  },
+  "columnSize": {
+    "message": "גודל"
+  },
+  "clearSelectionButton": {
+    "message": "ניקוי"
+  },
+  "deleteButton": {
+    "message": "מחיקה"
+  },
+  "libraryAccessLoading": {
+    "message": "הגישה לספרייה עדיין נטענת. נסו שוב בעוד רגע; אם היא נשארת לא זמינה, טענו מחדש את הדף."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "לא ניתן לשמור את אצוות האינדקס."
+  },
+  "addedNewFile": {
+    "message": "נוסף קובץ חדש אחד ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "נוספו $P1$ קבצים חדשים.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "לא נמצאו קבצים חדשים."
+  },
+  "fullSyncComplete": {
+    "message": "הסנכרון המלא הושלם · $P1$ קבצים נשמרו במטמון.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "הסנכרון הופסק."
+  },
+  "syncCouldNotContinue": {
+    "message": "לא ניתן להמשיך בסנכרון."
+  },
+  "localIndexCleared": {
+    "message": "האינדקס המקומי נוקה."
+  },
+  "deleteFailed": {
+    "message": "המחיקה נכשלה."
+  },
+  "fileRemoved": {
+    "message": "הוסר $P1$ קובץ.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "הוסרו $P1$ קבצים.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "למחוק $P1$ קובץ?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "למחוק $P1$ קבצים?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "נבחרו $P1$. קבצים שנמחקו יוסרו מספרייה זו.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ נוספים",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "ביטול"
+  },
+  "deleteCount": {
+    "message": "מחיקת $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "הסתיים עם $P1$ כשלונות",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "מוחק $P1$ קובץ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "מוחק $P1$ קבצים",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "$P1$ בסך הכול",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ מתוך $P2$ הושלמו · $P3$ פעילים",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "הושלם"
+  },
+  "statusDeleted": {
+    "message": "נמחק"
+  },
+  "statusAlreadyGone": {
+    "message": "כבר לא קיים"
+  },
+  "statusFailed": {
+    "message": "נכשל"
+  },
+  "doneButton": {
+    "message": "סיום"
+  },
+  "hideButton": {
+    "message": "הסתרה"
+  },
+  "closeButton": {
+    "message": "סגירה"
+  },
+  "preparingRequests": {
+    "message": "מכין בקשות…"
+  },
+  "attemptNumber": {
+    "message": "ניסיון $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "מחיקות במקביל"
+  },
+  "parallelDeletesDescription": {
+    "message": "כמה בקשות למחיקת קבצים יכולות לפעול בו-זמנית."
+  },
+  "retries": {
+    "message": "ניסיונות חוזרים"
+  },
+  "retriesDescription": {
+    "message": "ניסיון חוזר לאחר שגיאות זמניות ברשת, הגבלת קצב ושגיאות שרת."
+  },
+  "rowsPerPage": {
+    "message": "שורות בעמוד"
+  },
+  "rowsPerPageDescription": {
+    "message": "שולט רק בעיבוד הטבלה המקומי; האינדקס המלא נשאר במטמון."
+  },
+  "syncAutomatically": {
+    "message": "סנכרון אוטומטי"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "הצג מיד את האינדקס השמור, ואז בדוק את עמודי הספרייה החדשים ביותר עבור קבצים חדשים בעת פתיחת הספרייה."
+  },
+  "saveButton": {
+    "message": "שמירה"
+  },
+  "couldNotSaveSettings": {
+    "message": "לא ניתן לשמור את ההגדרות."
+  },
+  "settingsSaved": {
+    "message": "ההגדרות נשמרו."
+  },
+  "checkingForNewFiles": {
+    "message": "בודק קבצים חדשים"
+  },
+  "syncingFullLibrary": {
+    "message": "מסנכרן את הספרייה המלאה"
+  },
+  "serverStatus": {
+    "message": "שרת $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "הפרעת רשת"
+  },
+  "indexRetryMeta": {
+    "message": "עמוד $P1$ · $P2$ · ניסיון חוזר $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "עמוד $P1$ · $P2$ חדשים · $P3$ במטמון",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "עמוד $P1$ · $P2$ במטמון · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "עצירה"
+  },
+  "filesCached": {
+    "message": "$P1$ קבצים במטמון",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "הסנכרון נקטע"
+  },
+  "quickSync": {
+    "message": "סנכרון מהיר"
+  },
+  "fullSync": {
+    "message": "סנכרון מלא"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ הופסק לאחר ניסיונות חוזרים אוטומטיים. האינדקס השמור עדיין זמין.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "לא ניתן היה לאנדקס את הספרייה לאחר ניסיונות חוזרים אוטומטיים. נסו שוב."
+  },
+  "retrySyncButton": {
+    "message": "ניסיון סנכרון חוזר"
+  },
+  "continueFullSyncButton": {
+    "message": "המשך סנכרון מלא"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · סונכרן $P2$ · סנכרון מלא $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · סונכרן $P2$ · הסנכרון המלא לא הושלם",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "סנכרון עכשיו"
+  },
+  "completeIndexButton": {
+    "message": "השלמת האינדקס"
+  },
+  "noIndexDescription": {
+    "message": "בצעו אינדוקס פעם אחת. לאחר מכן הרשימה השמורה מופיעה מיד, והסנכרון המהיר בודק רק קבצים חדשים."
+  },
+  "filterAll": {
+    "message": "הכול"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "תמונות"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "מסמכים"
+  },
+  "filterSpreadsheets": {
+    "message": "גיליונות אלקטרוניים"
+  },
+  "filterPresentations": {
+    "message": "מצגות"
+  },
+  "filterArchives": {
+    "message": "ארכיונים"
+  },
+  "filterCode": {
+    "message": "קוד"
+  },
+  "filterAudio": {
+    "message": "שמע"
+  },
+  "filterVideo": {
+    "message": "וידאו"
+  },
+  "filterOther": {
+    "message": "אחר"
+  },
+  "noMatchingFiles": {
+    "message": "אין קבצים תואמים"
+  },
+  "indexYourLibrary": {
+    "message": "אינדוקס הספרייה שלכם"
+  },
+  "tryAnotherSearch": {
+    "message": "נסו חיפוש או סוג קובץ אחר."
+  },
+  "indexExplanation": {
+    "message": "האינדקס קורא את כל הספרייה דרך API מבוסס סמן ושומר את המטא-נתונים מקומית לסינון מהיר."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ מתוך $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "הקודם"
+  },
+  "pagerPage": {
+    "message": "עמוד $P1$ מתוך $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "הבא"
+  },
+  "fileSelected": {
+    "message": "נבחר $P1$ קובץ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "נבחרו $P1$ קבצים",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "המחיקה הסתיימה · $P1$ נכשלו",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ הושלמו · $P2$ פעילים",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "תמונה"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "מסמך"
+  },
+  "typeSheet": {
+    "message": "גיליון"
+  },
+  "typeSlides": {
+    "message": "שקופיות"
+  },
+  "typeArchive": {
+    "message": "ארכיון"
+  },
+  "typeCode": {
+    "message": "קוד"
+  },
+  "typeAudio": {
+    "message": "שמע"
+  },
+  "typeVideo": {
+    "message": "וידאו"
+  },
+  "fileGeneric": {
+    "message": "קובץ"
+  },
+  "uploadControlNotFound": {
+    "message": "פקד ההעלאה לא נמצא. טענו מחדש את דף הספרייה."
+  },
+  "justNow": {
+    "message": "עכשיו"
+  },
+  "deleteStateStarting": {
+    "message": "מתחיל"
+  },
+  "deleteStateDeleting": {
+    "message": "מוחק"
+  },
+  "deleteStateMoving": {
+    "message": "מעביר לאשפה"
+  },
+  "deleteStateFinalizing": {
+    "message": "מסיים"
+  },
+  "deleteStateRetrying": {
+    "message": "מנסה שוב"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "הגישה לספרייה עדיין אינה מוכנה. טענו מחדש את דף הספרייה פעם אחת ואז נסו שוב."
+  },
+  "phLibraryResponseChanged": {
+    "message": "פורמט התגובה של הספרייה השתנה ולא ניתן לקרוא אותו."
+  },
+  "phIndexRequestFailed": {
+    "message": "בקשת אינדקס הספרייה נכשלה ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "בקשת הספרייה שנצפתה אינה תקפה עוד."
+  },
+  "phNoFilesSelected": {
+    "message": "לא נבחרו קבצים."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "הגישה לספרייה אינה מוכנה. טענו מחדש את דף הספרייה ונסו שוב."
+  },
+  "phCancelled": {
+    "message": "בוטל"
+  },
+  "phRetryLimitReached": {
+    "message": "הגעתם למגבלת הניסיונות החוזרים."
+  },
+  "phLibraryAccessExpired": {
+    "message": "תוקף הגישה לספרייה פג. טענו מחדש את הדף ונסו שוב."
+  },
+  "phDeleteFailedStatus": {
+    "message": "המחיקה נכשלה ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "זרם אישור המחיקה הסתיים מוקדם מדי."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” דורש רענון של האינדקס.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "ל-“$P1$” חסרים מטא-נתונים של הקובץ. רעננו את האינדקס.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "ל-“$P1$” חסרים מטא-נתונים של התיקייה. רעננו את האינדקס.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "לקובץ שנבחר אין שם קובץ."
+  },
+  "previewLoading": {
+    "message": "התצוגה המקדימה נטענת…"
+  },
+  "previewUnavailable": {
+    "message": "תצוגה מקדימה אינה זמינה"
+  },
+  "previewUnavailableDescription": {
+    "message": "לא ניתן להציג כאן תצוגה מקדימה של סוג קובץ זה. עדיין אפשר להוריד אותו."
+  },
+  "downloadButton": {
+    "message": "הורדה"
+  },
+  "phFileRequestFailed": {
+    "message": "בקשת הקובץ נכשלה ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "תמיכה"
+  },
+  "supportTitle": {
+    "message": "תמיכה בפיתוח GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "אם GPT Space Manager חוסך לך זמן, אפשר לתמוך מרצון בהמשך הפיתוח ובשיפורים עתידיים."
+  },
+  "monthlySupport": {
+    "message": "תמיכה חודשית"
+  },
+  "monthlySupportDescription": {
+    "message": "תמיכה בכרטיס מטופלת על ידי Stripe בכרטיסייה חדשה."
+  },
+  "subscribeMonthly": {
+    "message": "הרשמה · $P1$/חודש",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "מותאם אישית"
+  },
+  "chooseCustomAmount": {
+    "message": "בחירת סכום מותאם אישית"
+  },
+  "orDivider": {
+    "message": "או"
+  },
+  "cryptoSupport": {
+    "message": "תמיכת קריפטו חד-פעמית"
+  },
+  "cryptoSupportDescription": {
+    "message": "בחרו רשת ולאחר מכן העתיקו את הכתובת."
+  },
+  "networkLabel": {
+    "message": "רשת"
+  },
+  "copyAddress": {
+    "message": "העתקת כתובת"
+  },
+  "copied": {
+    "message": "הועתק"
+  },
+  "couldNotCopy": {
+    "message": "לא ניתן להעתיק"
+  },
+  "dontShowSupportPrompt": {
+    "message": "לא להציג זאת שוב אוטומטית"
+  },
+  "supportOptionalNote": {
+    "message": "התמיכה היא רשות ואינה פותחת תכונות."
+  },
+  "supportCheckoutFailed": {
+    "message": "לא ניתן לפתוח את דף התמיכה."
+  },
+  "projectFilesTitle": {
+    "message": "קובצי הפרויקט"
+  },
+  "projectFilesSubtitle": {
+    "message": "חפש, סנן, הצג בתצוגה מקדימה, בחר ומחק קבצים מהפרויקט הזה."
+  },
+  "searchProjectFiles": {
+    "message": "חיפוש בקובצי הפרויקט"
+  },
+  "projectFilesLoading": {
+    "message": "קובצי הפרויקט נטענים…"
+  },
+  "projectFilesNoCache": {
+    "message": "בחר קבצים לתצוגה מקדימה או למחיקה."
+  },
+  "projectFilesLoaded": {
+    "message": "נטענו $P1$ קובצי פרויקט",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ מזהי קבצים עדיין נטענים · רענן לפני מחיקת קבצים אלה",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "רענון"
+  },
+  "projectNoFiles": {
+    "message": "אין קובצי פרויקט"
+  },
+  "projectAccessLoading": {
+    "message": "הגישה לפרויקט עדיין נטענת. נסה שוב בעוד רגע; טען מחדש את דף הפרויקט אם הוא עדיין לא זמין."
+  },
+  "projectFileIdsLoading": {
+    "message": "חלק ממזהי קובצי הפרויקט עדיין נטענים. רענן ונסה שוב."
+  },
+  "projectUploadControlNotFound": {
+    "message": "פקד העלאת הקבצים לפרויקט לא נמצא. טען מחדש את דף הפרויקט."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "נבחרו $P1$. קבצים שנמחקו יוסרו מהפרויקט הזה.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "הגישה לפרויקט עדיין לא מוכנה. טען מחדש את דף הפרויקט ונסה שוב."
+  },
+  "phProjectIdMissing": {
+    "message": "לא ניתן לזהות את פרויקט ChatGPT הזה."
+  },
+  "phProjectFileMetadata": {
+    "message": "ל-״$P1$״ חסר מזהה קובץ הפרויקט. רענן את קובצי הפרויקט.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "מדורי המרחב"
+  },
+  "tabSuggested": {
+    "message": "מוצעים"
+  },
+  "tabFavorites": {
+    "message": "מועדפים"
+  },
+  "tabFolders": {
+    "message": "תיקיות"
+  },
+  "tabImages": {
+    "message": "תמונות"
+  },
+  "tabAll": {
+    "message": "הכול"
+  },
+  "newFolder": {
+    "message": "תיקייה חדשה"
+  },
+  "uploadFiles": {
+    "message": "העלאת קבצים"
+  },
+  "viewOptions": {
+    "message": "אפשרויות תצוגה"
+  },
+  "listView": {
+    "message": "תצוגת רשימה"
+  },
+  "gridView": {
+    "message": "תצוגת רשת"
+  },
+  "sortBy": {
+    "message": "מיון לפי"
+  },
+  "sortDirection": {
+    "message": "היפוך סדר המיון"
+  },
+  "parentFolder": {
+    "message": "תיקיית אב"
+  },
+  "fileActions": {
+    "message": "פעולות קובץ"
+  },
+  "nativeControlsUnavailable": {
+    "message": "פעולה זו אינה זמינה בתצוגה הנוכחית."
+  },
+  "folderFilterLabel": {
+    "message": "תיקייה"
+  },
+  "folderAllOption": {
+    "message": "כל התיקיות"
+  },
+  "folderRootOption": {
+    "message": "מחוץ לתיקיות"
+  },
+  "folderUnknownOption": {
+    "message": "תיקייה לא ידועה"
+  },
+  "nativeOnlyDelete": {
+    "message": "בחרו קבצים עם נתוני מחיקה מלאים."
+  },
+  "unstarButton": {
+    "message": "הסרה מהמועדפים"
+  },
+  "openButton": {
+    "message": "פתיחה"
+  },
+  "folderBusy": {
+    "message": "מתבצע…"
+  },
+  "nativeMoreOptions": {
+    "message": "פעולות נוספות של ChatGPT"
+  },
+  "folderCreated": {
+    "message": "התיקייה נוצרה"
+  },
+  "moveOnlyFiles": {
+    "message": "בחרו קבצים בעלי מזהי ספרייה תקינים. לא ניתן להעביר תיקיות בפעולה זו."
+  },
+  "moveNoFolders": {
+    "message": "צרו תחילה תיקייה או רעננו את הספרייה."
+  },
+  "folderName": {
+    "message": "שם התיקייה"
+  },
+  "moveLimit": {
+    "message": "ניתן להעביר עד 250 קבצים בכל פעם."
+  },
+  "starButton": {
+    "message": "הוספה למועדפים"
+  },
+  "folderLocation": {
+    "message": "מיקום"
+  },
+  "moveToFolder": {
+    "message": "העברה לתיקייה"
+  },
+  "renameFolder": {
+    "message": "שינוי שם התיקייה"
+  },
+  "folderUpdated": {
+    "message": "התיקייה עודכנה"
+  },
+  "folderInvalidName": {
+    "message": "בחרו שם תקין ללא לוכסנים."
+  },
+  "folderInvalidDestination": {
+    "message": "בחרו תיקייה אחרת מחוץ לתיקייה זו."
+  },
+  "spaceTitle": {
+    "message": "מרחבים"
+  },
+  "spaceSubtitle": {
+    "message": "הקבצים והתוצרים שלך במקום אחד"
+  },
+  "spaceSearch": {
+    "message": "חיפוש קבצים ותוצרים"
+  },
+  "spaceSections": {
+    "message": "מדורי המרחב"
+  },
+  "spaceCreateArtifact": {
+    "message": "יצירת תוצר"
+  },
+  "spaceNativeUnavailable": {
+    "message": "פעולה זו אינה זמינה בתצוגה הנוכחית."
+  },
+  "spaceMoreActions": {
+    "message": "פעולות נוספות של ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "הקבצים נשמרים במטמון מקומי. יש לפתוח את התוצרים כדי לנהל אותם."
+  },
+  "spaceSectionAll": {
+    "message": "הכול"
+  },
+  "spaceSectionSuggested": {
+    "message": "מוצעים"
+  },
+  "spaceSectionPages": {
+    "message": "עמודים"
+  },
+  "spaceSectionSlides": {
+    "message": "שקופיות"
+  },
+  "spaceSectionSheets": {
+    "message": "גיליונות אלקטרוניים"
+  },
+  "spaceSectionImages": {
+    "message": "תמונות"
+  },
+  "spaceSectionSites": {
+    "message": "אתרים"
+  },
+  "spaceSectionFavorites": {
+    "message": "מועדפים"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "לוחות לבנים"
+  },
+  "spaceSectionFiles": {
+    "message": "קבצים"
+  },
+  "spaceSectionFolders": {
+    "message": "תיקיות"
+  },
+  "spaceSectionArtifacts": {
+    "message": "תוצרים"
+  },
+  "spaceNoItems": {
+    "message": "אין פריטים תואמים"
+  },
+  "sourceLabel": {
+    "message": "מקור"
+  },
+  "sourceUploaded": {
+    "message": "הועלו"
+  },
+  "sourceGenerated": {
+    "message": "נוצרו"
+  },
+  "hideFolders": {
+    "message": "הסתרת תיקיות"
+  },
+  "showFolders": {
+    "message": "הצגת תיקיות"
+  },
+  "folderChecking": {
+    "message": "בודק תיקיות…"
+  },
+  "supportPaymentFrequency": {
+    "message": "תדירות התשלום"
+  },
+  "oneTimeSupport": {
+    "message": "תמיכה חד-פעמית"
+  },
+  "oneTimeSupportDescription": {
+    "message": "שלמו פעם אחת דרך Stripe בכרטיס או באמצעי זמין אחר. לא ייווצר מנוי."
+  },
+  "supportOneTimeNotReady": {
+    "message": "תשלום חד-פעמי דרך Stripe אינו מוגדר. לא החל תשלום."
+  },
+  "clearIndexHint": {
+    "message": "נקו רק את הרשימה השמורה. קובצי ChatGPT שלכם לא ישתנו."
+  },
+  "expandFolder": {
+    "message": "הרחבה"
+  },
+  "collapseFolder": {
+    "message": "כיווץ"
+  },
+  "expandRecursive": {
+    "message": "הרחבת כל תיקיות המשנה"
+  },
+  "collapseRecursive": {
+    "message": "כיווץ כל תיקיות המשנה"
+  },
+  "deleteFolder": {
+    "message": "מחיקת תיקייה"
+  },
+  "deleteFolderWarning": {
+    "message": "פעולה זו מסירה את התיקייה מספריית ChatGPT שלכם. גם קבצים ותיקיות משנה עלולים להיות מושפעים. לא ניתן לבטל פעולה זו."
+  },
+  "emptyFolder": {
+    "message": "תיקייה ריקה"
+  },
+  "folderOperationFailed": {
+    "message": "פעולת התיקייה נכשלה."
+  },
+  "sourceVerifiedNote": {
+    "message": "מוצגים רק קבצים שאומתו באמצעות מסנן המקור של ChatGPT. קבצים אחרים במטמון עשויים להישאר ללא סיווג."
+  },
+  "reconnectExtension": {
+    "message": "התוסף עודכן. רעננו את כרטיסיית ChatGPT כדי להתחבר מחדש."
+  },
+  "folderNotChecked": {
+    "message": "טרם נבדק"
+  },
+  "folderContents": {
+    "message": "פריטים בתיקייה: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "הועברו: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "דולגו: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "לא ניתן לעדכן את המועדף."
+  },
+  "untitledArtifact": {
+    "message": "ללא כותרת"
+  },
+  "folderAllReady": {
+    "message": "כל התיקיות מעודכנות"
+  },
+  "supportOneTimePay": {
+    "message": "תשלום חד-פעמי · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "אבחון"
+  },
+  "diagnosticsDescription": {
+    "message": "הקליטו את הבעיה, בדקו ושלחו את הדוח לאחר הסרת מידע רגיש. לא מתבצעת העלאה לפני אישור."
+  },
+  "diagnosticsRecording": {
+    "message": "מקליט"
+  },
+  "diagnosticsReady": {
+    "message": "ההקלטה מוכנה"
+  },
+  "diagnosticsIdle": {
+    "message": "לא מקליט"
+  },
+  "diagnosticsRecord": {
+    "message": "הקלטה"
+  },
+  "diagnosticsReport": {
+    "message": "דיווח על בעיה"
+  }
+}

@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "أدِر مكتبة ChatGPT بشكل أسرع باستخدام الفهرسة الدائمة والبحث والتصفية والتحديد الجماعي والحذف المتزامن."
+  },
+  "actionTitle": {
+    "message": "تبديل GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "المكتبة"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "مكتبة ChatGPT المفهرسة"
+  },
+  "searchIndexedFiles": {
+    "message": "البحث في الملفات المفهرسة"
+  },
+  "clearSearch": {
+    "message": "مسح البحث"
+  },
+  "newButton": {
+    "message": "جديد"
+  },
+  "settingsTitle": {
+    "message": "الإعدادات"
+  },
+  "viewButton": {
+    "message": "عرض"
+  },
+  "detailsButton": {
+    "message": "التفاصيل"
+  },
+  "noIndexYet": {
+    "message": "لا يوجد فهرس بعد"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "أنشئ الفهرس مرة واحدة لتصفح جميع الملفات محليًا."
+  },
+  "clearIndexButton": {
+    "message": "مسح الفهرس"
+  },
+  "fullSyncButton": {
+    "message": "مزامنة كاملة"
+  },
+  "indexLibraryButton": {
+    "message": "فهرسة المكتبة"
+  },
+  "fileTypeFilters": {
+    "message": "مرشحات نوع الملف"
+  },
+  "selectVisibleFiles": {
+    "message": "تحديد الملفات الظاهرة"
+  },
+  "columnName": {
+    "message": "الاسم"
+  },
+  "columnType": {
+    "message": "النوع"
+  },
+  "columnModified": {
+    "message": "تاريخ التعديل"
+  },
+  "columnSize": {
+    "message": "الحجم"
+  },
+  "clearSelectionButton": {
+    "message": "مسح"
+  },
+  "deleteButton": {
+    "message": "حذف"
+  },
+  "libraryAccessLoading": {
+    "message": "لا يزال الوصول إلى المكتبة قيد التحميل. حاول مرة أخرى بعد لحظات؛ أعد تحميل الصفحة إذا ظل غير متاح."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "تعذر حفظ دفعة الفهرس."
+  },
+  "addedNewFile": {
+    "message": "تمت إضافة ملف جديد واحد ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "تمت إضافة $P1$ ملفات جديدة.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "لم يتم العثور على ملفات جديدة."
+  },
+  "fullSyncComplete": {
+    "message": "اكتملت المزامنة الكاملة · تم تخزين $P1$ ملفًا مؤقتًا.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "تم إيقاف المزامنة."
+  },
+  "syncCouldNotContinue": {
+    "message": "تعذر متابعة المزامنة."
+  },
+  "localIndexCleared": {
+    "message": "تم مسح الفهرس المحلي."
+  },
+  "deleteFailed": {
+    "message": "فشل الحذف."
+  },
+  "fileRemoved": {
+    "message": "تمت إزالة $P1$ ملف.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "تمت إزالة $P1$ ملفات.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "حذف $P1$ ملف؟",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "حذف $P1$ ملفات؟",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "تم تحديد $P1$. ستتم إزالة الملفات المحذوفة من هذه المكتبة.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ أخرى",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "إلغاء"
+  },
+  "deleteCount": {
+    "message": "حذف $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "اكتمل مع فشل $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "جارٍ حذف $P1$ ملف",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "جارٍ حذف $P1$ ملفات",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "الإجمالي $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "اكتمل $P1$ من $P2$ · $P3$ نشطة",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "مكتمل"
+  },
+  "statusDeleted": {
+    "message": "محذوف"
+  },
+  "statusAlreadyGone": {
+    "message": "غير موجود بالفعل"
+  },
+  "statusFailed": {
+    "message": "فشل"
+  },
+  "doneButton": {
+    "message": "تم"
+  },
+  "hideButton": {
+    "message": "إخفاء"
+  },
+  "closeButton": {
+    "message": "إغلاق"
+  },
+  "preparingRequests": {
+    "message": "جارٍ إعداد الطلبات…"
+  },
+  "attemptNumber": {
+    "message": "المحاولة $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "حذف متوازٍ"
+  },
+  "parallelDeletesDescription": {
+    "message": "عدد طلبات حذف الملفات التي يمكن تشغيلها في الوقت نفسه."
+  },
+  "retries": {
+    "message": "إعادات المحاولة"
+  },
+  "retriesDescription": {
+    "message": "إعادة المحاولة عند أخطاء الشبكة المؤقتة وحد معدل الطلبات وأخطاء الخادم."
+  },
+  "rowsPerPage": {
+    "message": "الصفوف لكل صفحة"
+  },
+  "rowsPerPageDescription": {
+    "message": "يتحكم فقط في عرض الجدول محليًا؛ يظل الفهرس الكامل مخزنًا مؤقتًا."
+  },
+  "syncAutomatically": {
+    "message": "المزامنة تلقائيًا"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "اعرض الفهرس المحفوظ فورًا، ثم افحص أحدث صفحات المكتبة بحثًا عن ملفات جديدة عند فتح المكتبة."
+  },
+  "saveButton": {
+    "message": "حفظ"
+  },
+  "couldNotSaveSettings": {
+    "message": "تعذر حفظ الإعدادات."
+  },
+  "settingsSaved": {
+    "message": "تم حفظ الإعدادات."
+  },
+  "checkingForNewFiles": {
+    "message": "جارٍ البحث عن ملفات جديدة"
+  },
+  "syncingFullLibrary": {
+    "message": "جارٍ مزامنة المكتبة كاملة"
+  },
+  "serverStatus": {
+    "message": "الخادم $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "انقطاع في الشبكة"
+  },
+  "indexRetryMeta": {
+    "message": "الصفحة $P1$ · $P2$ · إعادة المحاولة $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "الصفحة $P1$ · $P2$ جديدة · $P3$ مخزنة مؤقتًا",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "الصفحة $P1$ · $P2$ مخزنة مؤقتًا · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "إيقاف"
+  },
+  "filesCached": {
+    "message": "$P1$ ملفًا مخزنًا مؤقتًا",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "توقفت المزامنة"
+  },
+  "quickSync": {
+    "message": "مزامنة سريعة"
+  },
+  "fullSync": {
+    "message": "مزامنة كاملة"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "توقفت $P1$ بعد إعادة المحاولة تلقائيًا. لا يزال الفهرس المحفوظ متاحًا.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "تعذرت فهرسة المكتبة بعد عمليات إعادة المحاولة التلقائية. حاول مرة أخرى."
+  },
+  "retrySyncButton": {
+    "message": "إعادة محاولة المزامنة"
+  },
+  "continueFullSyncButton": {
+    "message": "متابعة المزامنة الكاملة"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · تمت المزامنة $P2$ · المزامنة الكاملة $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · تمت المزامنة $P2$ · لم تكتمل المزامنة الكاملة",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "المزامنة الآن"
+  },
+  "completeIndexButton": {
+    "message": "إكمال الفهرس"
+  },
+  "noIndexDescription": {
+    "message": "أنشئ الفهرس مرة واحدة. بعد ذلك تظهر القائمة المحفوظة فورًا، ولا تتحقق المزامنة السريعة إلا من الملفات الجديدة."
+  },
+  "filterAll": {
+    "message": "الكل"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "الصور"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "المستندات"
+  },
+  "filterSpreadsheets": {
+    "message": "جداول البيانات"
+  },
+  "filterPresentations": {
+    "message": "العروض التقديمية"
+  },
+  "filterArchives": {
+    "message": "الأرشيفات"
+  },
+  "filterCode": {
+    "message": "الرمز البرمجي"
+  },
+  "filterAudio": {
+    "message": "الصوت"
+  },
+  "filterVideo": {
+    "message": "الفيديو"
+  },
+  "filterOther": {
+    "message": "أخرى"
+  },
+  "noMatchingFiles": {
+    "message": "لا توجد ملفات مطابقة"
+  },
+  "indexYourLibrary": {
+    "message": "فهرسة مكتبتك"
+  },
+  "tryAnotherSearch": {
+    "message": "جرّب بحثًا أو نوع ملف آخر."
+  },
+  "indexExplanation": {
+    "message": "يقرأ الفهرس المكتبة كاملة عبر واجهة API ذات المؤشر ويحفظ البيانات الوصفية محليًا للتصفية السريعة."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ من $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "السابق"
+  },
+  "pagerPage": {
+    "message": "الصفحة $P1$ من $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "التالي"
+  },
+  "fileSelected": {
+    "message": "تم تحديد $P1$ ملف",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "تم تحديد $P1$ ملفات",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "اكتمل الحذف · فشل $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "اكتمل $P1$ · $P2$ نشطة",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "صورة"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "مستند"
+  },
+  "typeSheet": {
+    "message": "جدول بيانات"
+  },
+  "typeSlides": {
+    "message": "شرائح"
+  },
+  "typeArchive": {
+    "message": "أرشيف"
+  },
+  "typeCode": {
+    "message": "رمز برمجي"
+  },
+  "typeAudio": {
+    "message": "صوت"
+  },
+  "typeVideo": {
+    "message": "فيديو"
+  },
+  "fileGeneric": {
+    "message": "ملف"
+  },
+  "uploadControlNotFound": {
+    "message": "لم يتم العثور على عنصر التحكم في الرفع. أعد تحميل صفحة المكتبة."
+  },
+  "justNow": {
+    "message": "الآن"
+  },
+  "deleteStateStarting": {
+    "message": "جارٍ البدء"
+  },
+  "deleteStateDeleting": {
+    "message": "جارٍ الحذف"
+  },
+  "deleteStateMoving": {
+    "message": "جارٍ النقل إلى سلة المهملات"
+  },
+  "deleteStateFinalizing": {
+    "message": "جارٍ الإنهاء"
+  },
+  "deleteStateRetrying": {
+    "message": "جارٍ إعادة المحاولة"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "الوصول إلى المكتبة غير جاهز بعد. أعد تحميل صفحة المكتبة مرة واحدة ثم أعد المحاولة."
+  },
+  "phLibraryResponseChanged": {
+    "message": "تغيّر تنسيق استجابة المكتبة وتعذرت قراءته."
+  },
+  "phIndexRequestFailed": {
+    "message": "فشل طلب فهرس المكتبة ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "طلب المكتبة الذي تمت ملاحظته لم يعد صالحًا."
+  },
+  "phNoFilesSelected": {
+    "message": "لم يتم تحديد أي ملفات."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "الوصول إلى المكتبة غير جاهز. أعد تحميل صفحة المكتبة ثم أعد المحاولة."
+  },
+  "phCancelled": {
+    "message": "تم الإلغاء"
+  },
+  "phRetryLimitReached": {
+    "message": "تم بلوغ حد إعادة المحاولة."
+  },
+  "phLibraryAccessExpired": {
+    "message": "انتهت صلاحية الوصول إلى المكتبة. أعد تحميل الصفحة ثم أعد المحاولة."
+  },
+  "phDeleteFailedStatus": {
+    "message": "فشل الحذف ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "انتهى تدفق تأكيد الحذف مبكرًا."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "يحتاج “$P1$” إلى تحديث الفهرس.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "يفتقد “$P1$” البيانات الوصفية للملف. حدّث الفهرس.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "يفتقد “$P1$” البيانات الوصفية للمجلد. حدّث الفهرس.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "الملف المحدد بلا اسم."
+  },
+  "previewLoading": {
+    "message": "جارٍ تحميل المعاينة…"
+  },
+  "previewUnavailable": {
+    "message": "المعاينة غير متاحة"
+  },
+  "previewUnavailableDescription": {
+    "message": "لا يمكن معاينة هذا النوع من الملفات هنا. لا يزال بإمكانك تنزيله."
+  },
+  "downloadButton": {
+    "message": "تنزيل"
+  },
+  "phFileRequestFailed": {
+    "message": "فشل طلب الملف ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "دعم"
+  },
+  "supportTitle": {
+    "message": "دعم تطوير GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "إذا كان GPT Space Manager يوفر عليك الوقت، يمكنك دعم استمرار التطوير والتحسينات المستقبلية بشكل اختياري."
+  },
+  "monthlySupport": {
+    "message": "دعم شهري"
+  },
+  "monthlySupportDescription": {
+    "message": "تتم معالجة دعم البطاقة بواسطة Stripe في علامة تبويب جديدة."
+  },
+  "subscribeMonthly": {
+    "message": "اشترك · $P1$/شهر",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "مخصص"
+  },
+  "chooseCustomAmount": {
+    "message": "اختر مبلغًا مخصصًا"
+  },
+  "orDivider": {
+    "message": "أو"
+  },
+  "cryptoSupport": {
+    "message": "دعم بالعملات المشفرة لمرة واحدة"
+  },
+  "cryptoSupportDescription": {
+    "message": "اختر الشبكة، ثم انسخ العنوان."
+  },
+  "networkLabel": {
+    "message": "الشبكة"
+  },
+  "copyAddress": {
+    "message": "نسخ العنوان"
+  },
+  "copied": {
+    "message": "تم النسخ"
+  },
+  "couldNotCopy": {
+    "message": "تعذر النسخ"
+  },
+  "dontShowSupportPrompt": {
+    "message": "عدم إظهار هذا تلقائيًا مرة أخرى"
+  },
+  "supportOptionalNote": {
+    "message": "الدعم اختياري ولا يفتح أي ميزات."
+  },
+  "supportCheckoutFailed": {
+    "message": "تعذر فتح صفحة الدعم."
+  },
+  "projectFilesTitle": {
+    "message": "ملفات المشروع"
+  },
+  "projectFilesSubtitle": {
+    "message": "ابحث عن ملفات هذا المشروع وصفِّها وعاينها وحددها واحذفها."
+  },
+  "searchProjectFiles": {
+    "message": "البحث في ملفات المشروع"
+  },
+  "projectFilesLoading": {
+    "message": "جارٍ تحميل ملفات المشروع…"
+  },
+  "projectFilesNoCache": {
+    "message": "حدد الملفات لمعاينتها أو حذفها."
+  },
+  "projectFilesLoaded": {
+    "message": "تم تحميل $P1$ من ملفات المشروع",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "لا يزال $P1$ من معرّفات الملفات قيد التحميل · حدّث قبل حذف هذه الملفات",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "تحديث"
+  },
+  "projectNoFiles": {
+    "message": "لا توجد ملفات للمشروع"
+  },
+  "projectAccessLoading": {
+    "message": "لا يزال الوصول إلى المشروع قيد التحميل. حاول مرة أخرى بعد قليل؛ أعد تحميل صفحة المشروع إذا ظل غير متاح."
+  },
+  "projectFileIdsLoading": {
+    "message": "لا تزال بعض معرّفات ملفات المشروع قيد التحميل. حدّث وحاول مرة أخرى."
+  },
+  "projectUploadControlNotFound": {
+    "message": "تعذر العثور على عنصر رفع ملفات المشروع. أعد تحميل صفحة المشروع."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "تم تحديد $P1$. ستتم إزالة الملفات المحذوفة من هذا المشروع.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "الوصول إلى المشروع غير جاهز. أعد تحميل صفحة المشروع وحاول مرة أخرى."
+  },
+  "phProjectIdMissing": {
+    "message": "تعذر تحديد مشروع ChatGPT هذا."
+  },
+  "phProjectFileMetadata": {
+    "message": "يفتقد «$P1$» إلى معرّف ملف المشروع. حدّث ملفات المشروع.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "أقسام المساحة"
+  },
+  "tabSuggested": {
+    "message": "مقترحات"
+  },
+  "tabFavorites": {
+    "message": "المفضلة"
+  },
+  "tabFolders": {
+    "message": "المجلدات"
+  },
+  "tabImages": {
+    "message": "الصور"
+  },
+  "tabAll": {
+    "message": "الكل"
+  },
+  "newFolder": {
+    "message": "مجلد جديد"
+  },
+  "uploadFiles": {
+    "message": "رفع الملفات"
+  },
+  "viewOptions": {
+    "message": "خيارات العرض"
+  },
+  "listView": {
+    "message": "عرض القائمة"
+  },
+  "gridView": {
+    "message": "عرض الشبكة"
+  },
+  "sortBy": {
+    "message": "فرز حسب"
+  },
+  "sortDirection": {
+    "message": "عكس الفرز"
+  },
+  "parentFolder": {
+    "message": "المجلد الأصل"
+  },
+  "fileActions": {
+    "message": "إجراءات الملف"
+  },
+  "nativeControlsUnavailable": {
+    "message": "هذا الإجراء غير متاح في العرض الحالي."
+  },
+  "folderFilterLabel": {
+    "message": "المجلد"
+  },
+  "folderAllOption": {
+    "message": "كل المجلدات"
+  },
+  "folderRootOption": {
+    "message": "خارج المجلدات"
+  },
+  "folderUnknownOption": {
+    "message": "مجلد غير معروف"
+  },
+  "nativeOnlyDelete": {
+    "message": "اختر الملفات التي تتوفر بيانات حذفها كاملة."
+  },
+  "unstarButton": {
+    "message": "إزالة من المفضلة"
+  },
+  "openButton": {
+    "message": "فتح"
+  },
+  "folderBusy": {
+    "message": "جارٍ العمل…"
+  },
+  "nativeMoreOptions": {
+    "message": "المزيد من إجراءات ChatGPT"
+  },
+  "folderCreated": {
+    "message": "تم إنشاء المجلد"
+  },
+  "moveOnlyFiles": {
+    "message": "اختر ملفات بمعرّفات صالحة في المكتبة. لا يمكن نقل المجلدات بهذا الإجراء."
+  },
+  "moveNoFolders": {
+    "message": "أنشئ مجلدًا أولًا أو حدّث المكتبة."
+  },
+  "folderName": {
+    "message": "اسم المجلد"
+  },
+  "moveLimit": {
+    "message": "يمكن نقل 250 ملفًا كحد أقصى في المرة الواحدة."
+  },
+  "starButton": {
+    "message": "إضافة إلى المفضلة"
+  },
+  "folderLocation": {
+    "message": "الموقع"
+  },
+  "moveToFolder": {
+    "message": "نقل إلى مجلد"
+  },
+  "renameFolder": {
+    "message": "إعادة تسمية المجلد"
+  },
+  "folderUpdated": {
+    "message": "تم تحديث المجلد"
+  },
+  "folderInvalidName": {
+    "message": "اختر اسمًا صالحًا دون شرطات مائلة."
+  },
+  "folderInvalidDestination": {
+    "message": "اختر مجلدًا آخر خارج هذا المجلد."
+  },
+  "spaceTitle": {
+    "message": "المساحات"
+  },
+  "spaceSubtitle": {
+    "message": "ملفاتك وعناصرك في مكان واحد"
+  },
+  "spaceSearch": {
+    "message": "البحث في الملفات والعناصر"
+  },
+  "spaceSections": {
+    "message": "أقسام المساحة"
+  },
+  "spaceCreateArtifact": {
+    "message": "إنشاء عنصر"
+  },
+  "spaceNativeUnavailable": {
+    "message": "هذا الإجراء غير متاح في العرض الحالي."
+  },
+  "spaceMoreActions": {
+    "message": "المزيد من إجراءات ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "تُحفظ الملفات محليًا. افتح العناصر لإدارتها."
+  },
+  "spaceSectionAll": {
+    "message": "الكل"
+  },
+  "spaceSectionSuggested": {
+    "message": "مقترحات"
+  },
+  "spaceSectionPages": {
+    "message": "الصفحات"
+  },
+  "spaceSectionSlides": {
+    "message": "شرائح"
+  },
+  "spaceSectionSheets": {
+    "message": "جداول البيانات"
+  },
+  "spaceSectionImages": {
+    "message": "الصور"
+  },
+  "spaceSectionSites": {
+    "message": "المواقع"
+  },
+  "spaceSectionFavorites": {
+    "message": "المفضلة"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "اللوحات البيضاء"
+  },
+  "spaceSectionFiles": {
+    "message": "الملفات"
+  },
+  "spaceSectionFolders": {
+    "message": "المجلدات"
+  },
+  "spaceSectionArtifacts": {
+    "message": "العناصر"
+  },
+  "spaceNoItems": {
+    "message": "لا توجد عناصر مطابقة"
+  },
+  "sourceLabel": {
+    "message": "المصدر"
+  },
+  "sourceUploaded": {
+    "message": "مرفوعة"
+  },
+  "sourceGenerated": {
+    "message": "مولّدة"
+  },
+  "hideFolders": {
+    "message": "إخفاء المجلدات"
+  },
+  "showFolders": {
+    "message": "إظهار المجلدات"
+  },
+  "folderChecking": {
+    "message": "جارٍ فحص المجلدات…"
+  },
+  "supportPaymentFrequency": {
+    "message": "تكرار الدفع"
+  },
+  "oneTimeSupport": {
+    "message": "دعم لمرة واحدة"
+  },
+  "oneTimeSupportDescription": {
+    "message": "ادفع مرة واحدة عبر Stripe ببطاقة أو بطريقة دفع أخرى متاحة. لن يُنشأ اشتراك."
+  },
+  "supportOneTimeNotReady": {
+    "message": "لم يُعدّ الدفع لمرة واحدة عبر Stripe. لم تبدأ أي عملية دفع."
+  },
+  "clearIndexHint": {
+    "message": "امسح القائمة المحفوظة فقط. ستبقى ملفات ChatGPT دون تغيير."
+  },
+  "expandFolder": {
+    "message": "توسيع"
+  },
+  "collapseFolder": {
+    "message": "طي"
+  },
+  "expandRecursive": {
+    "message": "توسيع كل المجلدات الفرعية"
+  },
+  "collapseRecursive": {
+    "message": "طي كل المجلدات الفرعية"
+  },
+  "deleteFolder": {
+    "message": "حذف المجلد"
+  },
+  "deleteFolderWarning": {
+    "message": "سيُحذف المجلد من مكتبة ChatGPT. قد تتأثر الملفات والمجلدات الفرعية أيضًا. لا يمكن التراجع عن هذا الإجراء."
+  },
+  "emptyFolder": {
+    "message": "مجلد فارغ"
+  },
+  "folderOperationFailed": {
+    "message": "فشلت عملية المجلد."
+  },
+  "sourceVerifiedNote": {
+    "message": "تظهر فقط الملفات التي تحقق منها مرشح المصدر في ChatGPT. قد تبقى ملفات أخرى محفوظة دون تصنيف."
+  },
+  "reconnectExtension": {
+    "message": "تم تحديث الإضافة. حدّث علامة تبويب ChatGPT لإعادة الاتصال."
+  },
+  "folderNotChecked": {
+    "message": "لم يُفحص بعد"
+  },
+  "folderContents": {
+    "message": "العناصر داخل المجلد: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "تم النقل: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "تم التخطي: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "تعذر تحديث المفضلة."
+  },
+  "untitledArtifact": {
+    "message": "بلا عنوان"
+  },
+  "folderAllReady": {
+    "message": "جميع المجلدات محدّثة"
+  },
+  "supportOneTimePay": {
+    "message": "ادفع مرة واحدة · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "التشخيص"
+  },
+  "diagnosticsDescription": {
+    "message": "سجّل المشكلة، ثم راجع التقرير المنقّح وأرسله. لا يتم الرفع قبل التأكيد."
+  },
+  "diagnosticsRecording": {
+    "message": "جارٍ التسجيل"
+  },
+  "diagnosticsReady": {
+    "message": "التسجيل جاهز"
+  },
+  "diagnosticsIdle": {
+    "message": "لا يوجد تسجيل"
+  },
+  "diagnosticsRecord": {
+    "message": "تسجيل"
+  },
+  "diagnosticsReport": {
+    "message": "الإبلاغ عن مشكلة"
+  }
+}

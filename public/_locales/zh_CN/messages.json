@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "通过持久索引、搜索、筛选、批量选择和并发删除，更快地管理 ChatGPT 资料库。"
+  },
+  "actionTitle": {
+    "message": "切换 GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "资料库"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "已索引的 ChatGPT 资料库"
+  },
+  "searchIndexedFiles": {
+    "message": "搜索已索引文件"
+  },
+  "clearSearch": {
+    "message": "清除搜索"
+  },
+  "newButton": {
+    "message": "新建"
+  },
+  "settingsTitle": {
+    "message": "设置"
+  },
+  "viewButton": {
+    "message": "查看"
+  },
+  "detailsButton": {
+    "message": "详情"
+  },
+  "noIndexYet": {
+    "message": "尚无索引"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "只需索引一次，即可在本地浏览所有文件。"
+  },
+  "clearIndexButton": {
+    "message": "清除索引"
+  },
+  "fullSyncButton": {
+    "message": "完整同步"
+  },
+  "indexLibraryButton": {
+    "message": "索引资料库"
+  },
+  "fileTypeFilters": {
+    "message": "文件类型筛选"
+  },
+  "selectVisibleFiles": {
+    "message": "选择可见文件"
+  },
+  "columnName": {
+    "message": "名称"
+  },
+  "columnType": {
+    "message": "类型"
+  },
+  "columnModified": {
+    "message": "修改时间"
+  },
+  "columnSize": {
+    "message": "大小"
+  },
+  "clearSelectionButton": {
+    "message": "清除"
+  },
+  "deleteButton": {
+    "message": "删除"
+  },
+  "libraryAccessLoading": {
+    "message": "资料库访问权限仍在加载。请稍后重试；如果一直不可用，请重新加载页面。"
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "无法保存索引批次。"
+  },
+  "addedNewFile": {
+    "message": "已添加 $P1$ 个新文件。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "已添加 $P1$ 个新文件。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "未找到新文件。"
+  },
+  "fullSyncComplete": {
+    "message": "完整同步完成 · 已缓存 $P1$ 个文件。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "同步已停止。"
+  },
+  "syncCouldNotContinue": {
+    "message": "无法继续同步。"
+  },
+  "localIndexCleared": {
+    "message": "本地索引已清除。"
+  },
+  "deleteFailed": {
+    "message": "删除失败。"
+  },
+  "fileRemoved": {
+    "message": "已移除 $P1$ 个文件。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "已移除 $P1$ 个文件。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "删除 $P1$ 个文件？",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "删除 $P1$ 个文件？",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "已选择 $P1$ 个。删除的文件将从此资料库中移除。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "另外 $P1$ 个",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "取消"
+  },
+  "deleteCount": {
+    "message": "删除 $P1$ 个",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "完成 · $P1$ 个失败",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "正在删除 $P1$ 个文件",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "正在删除 $P1$ 个文件",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "总计 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "已完成 $P1$/$P2$ · $P3$ 个进行中",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "已完成"
+  },
+  "statusDeleted": {
+    "message": "已删除"
+  },
+  "statusAlreadyGone": {
+    "message": "已不存在"
+  },
+  "statusFailed": {
+    "message": "失败"
+  },
+  "doneButton": {
+    "message": "完成"
+  },
+  "hideButton": {
+    "message": "隐藏"
+  },
+  "closeButton": {
+    "message": "关闭"
+  },
+  "preparingRequests": {
+    "message": "正在准备请求…"
+  },
+  "attemptNumber": {
+    "message": "第 $P1$ 次尝试",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "并发删除"
+  },
+  "parallelDeletesDescription": {
+    "message": "可同时运行的文件删除请求数量。"
+  },
+  "retries": {
+    "message": "重试"
+  },
+  "retriesDescription": {
+    "message": "对临时网络、速率限制和服务器错误进行重试。"
+  },
+  "rowsPerPage": {
+    "message": "每页行数"
+  },
+  "rowsPerPageDescription": {
+    "message": "仅控制本地表格渲染；完整索引仍保留在缓存中。"
+  },
+  "syncAutomatically": {
+    "message": "自动同步"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "立即显示已保存的索引，并在打开资料库时检查最新页面中的新文件。"
+  },
+  "saveButton": {
+    "message": "保存"
+  },
+  "couldNotSaveSettings": {
+    "message": "无法保存设置。"
+  },
+  "settingsSaved": {
+    "message": "设置已保存。"
+  },
+  "checkingForNewFiles": {
+    "message": "正在检查新文件"
+  },
+  "syncingFullLibrary": {
+    "message": "正在同步完整资料库"
+  },
+  "serverStatus": {
+    "message": "服务器 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "网络中断"
+  },
+  "indexRetryMeta": {
+    "message": "第 $P1$ 页 · $P2$ · 重试 $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "第 $P1$ 页 · $P2$ 个新文件 · 已缓存 $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "第 $P1$ 页 · 已缓存 $P2$ · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "停止"
+  },
+  "filesCached": {
+    "message": "已缓存 $P1$ 个文件",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "同步中断"
+  },
+  "quickSync": {
+    "message": "快速同步"
+  },
+  "fullSync": {
+    "message": "完整同步"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ 在自动重试后停止。已保存的索引仍可使用。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "自动重试后仍无法索引资料库。请重试。"
+  },
+  "retrySyncButton": {
+    "message": "重试同步"
+  },
+  "continueFullSyncButton": {
+    "message": "继续完整同步"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · 同步于 $P2$ · 完整同步 $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · 同步于 $P2$ · 完整同步尚未完成",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "立即同步"
+  },
+  "completeIndexButton": {
+    "message": "完成索引"
+  },
+  "noIndexDescription": {
+    "message": "只需索引一次。之后会立即显示已保存的列表，快速同步只检查新文件。"
+  },
+  "filterAll": {
+    "message": "全部"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "图片"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "文档"
+  },
+  "filterSpreadsheets": {
+    "message": "电子表格"
+  },
+  "filterPresentations": {
+    "message": "演示文稿"
+  },
+  "filterArchives": {
+    "message": "压缩包"
+  },
+  "filterCode": {
+    "message": "代码"
+  },
+  "filterAudio": {
+    "message": "音频"
+  },
+  "filterVideo": {
+    "message": "视频"
+  },
+  "filterOther": {
+    "message": "其他"
+  },
+  "noMatchingFiles": {
+    "message": "没有匹配的文件"
+  },
+  "indexYourLibrary": {
+    "message": "索引资料库"
+  },
+  "tryAnotherSearch": {
+    "message": "请尝试其他搜索词或文件类型。"
+  },
+  "indexExplanation": {
+    "message": "索引通过游标 API 读取完整资料库，并将元数据保存在本地以便快速筛选。"
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$，共 $P3$ 个",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "上一页"
+  },
+  "pagerPage": {
+    "message": "第 $P1$ 页，共 $P2$ 页",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "下一页"
+  },
+  "fileSelected": {
+    "message": "已选择 $P1$ 个文件",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "已选择 $P1$ 个文件",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "删除完成 · $P1$ 个失败",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ 个完成 · $P2$ 个进行中",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "图片"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "文档"
+  },
+  "typeSheet": {
+    "message": "表格"
+  },
+  "typeSlides": {
+    "message": "幻灯片"
+  },
+  "typeArchive": {
+    "message": "压缩包"
+  },
+  "typeCode": {
+    "message": "代码"
+  },
+  "typeAudio": {
+    "message": "音频"
+  },
+  "typeVideo": {
+    "message": "视频"
+  },
+  "fileGeneric": {
+    "message": "文件"
+  },
+  "uploadControlNotFound": {
+    "message": "未找到上传控件。请重新加载资料库页面。"
+  },
+  "justNow": {
+    "message": "刚刚"
+  },
+  "deleteStateStarting": {
+    "message": "正在开始"
+  },
+  "deleteStateDeleting": {
+    "message": "正在删除"
+  },
+  "deleteStateMoving": {
+    "message": "正在移至回收站"
+  },
+  "deleteStateFinalizing": {
+    "message": "正在完成"
+  },
+  "deleteStateRetrying": {
+    "message": "正在重试"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "资料库访问尚未准备好。请重新加载一次资料库页面，然后重试。"
+  },
+  "phLibraryResponseChanged": {
+    "message": "资料库响应格式已更改，无法读取。"
+  },
+  "phIndexRequestFailed": {
+    "message": "资料库索引请求失败（$P1$）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "检测到的资料库请求已不再有效。"
+  },
+  "phNoFilesSelected": {
+    "message": "未选择任何文件。"
+  },
+  "phLibraryAccessNotReady": {
+    "message": "资料库访问尚未准备好。请重新加载资料库页面并重试。"
+  },
+  "phCancelled": {
+    "message": "已取消"
+  },
+  "phRetryLimitReached": {
+    "message": "已达到重试上限。"
+  },
+  "phLibraryAccessExpired": {
+    "message": "资料库访问已过期。请重新加载页面并重试。"
+  },
+  "phDeleteFailedStatus": {
+    "message": "删除失败（$P1$）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "删除确认流提前结束。"
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$”需要刷新索引。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$”缺少文件元数据。请刷新索引。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$”缺少文件夹元数据。请刷新索引。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "所选文件没有文件名。"
+  },
+  "previewLoading": {
+    "message": "正在加载预览…"
+  },
+  "previewUnavailable": {
+    "message": "无法预览"
+  },
+  "previewUnavailableDescription": {
+    "message": "此文件类型无法在此处预览，但你仍可以下载它。"
+  },
+  "downloadButton": {
+    "message": "下载"
+  },
+  "phFileRequestFailed": {
+    "message": "文件请求失败（$P1$）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "支持"
+  },
+  "supportTitle": {
+    "message": "支持 GPT Space Manager 的开发"
+  },
+  "supportDescription": {
+    "message": "如果 GPT Space Manager 为你节省了时间，你可以自愿支持持续开发和未来改进。"
+  },
+  "monthlySupport": {
+    "message": "每月支持"
+  },
+  "monthlySupportDescription": {
+    "message": "银行卡支持由 Stripe 在新标签页中处理。"
+  },
+  "subscribeMonthly": {
+    "message": "订阅 · $P1$/月",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "自定义"
+  },
+  "chooseCustomAmount": {
+    "message": "选择自定义金额"
+  },
+  "orDivider": {
+    "message": "或"
+  },
+  "cryptoSupport": {
+    "message": "一次性加密货币支持"
+  },
+  "cryptoSupportDescription": {
+    "message": "选择网络，然后复制地址。"
+  },
+  "networkLabel": {
+    "message": "网络"
+  },
+  "copyAddress": {
+    "message": "复制地址"
+  },
+  "copied": {
+    "message": "已复制"
+  },
+  "couldNotCopy": {
+    "message": "无法复制"
+  },
+  "dontShowSupportPrompt": {
+    "message": "以后不再自动显示"
+  },
+  "supportOptionalNote": {
+    "message": "支持完全自愿，不会解锁任何功能。"
+  },
+  "supportCheckoutFailed": {
+    "message": "无法打开支持页面。"
+  },
+  "projectFilesTitle": {
+    "message": "项目文件"
+  },
+  "projectFilesSubtitle": {
+    "message": "搜索、筛选、预览、选择和删除此项目中的文件。"
+  },
+  "searchProjectFiles": {
+    "message": "搜索项目文件"
+  },
+  "projectFilesLoading": {
+    "message": "正在加载项目文件…"
+  },
+  "projectFilesNoCache": {
+    "message": "选择要预览或删除的文件。"
+  },
+  "projectFilesLoaded": {
+    "message": "已加载 $P1$ 个项目文件",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "仍有 $P1$ 个文件 ID 正在加载 · 删除这些文件前请刷新",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "刷新"
+  },
+  "projectNoFiles": {
+    "message": "没有项目文件"
+  },
+  "projectAccessLoading": {
+    "message": "项目访问权限仍在加载。请稍后重试；如果仍不可用，请重新加载项目页面。"
+  },
+  "projectFileIdsLoading": {
+    "message": "部分项目文件 ID 仍在加载。请刷新后重试。"
+  },
+  "projectUploadControlNotFound": {
+    "message": "未找到项目上传控件。请重新加载项目页面。"
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "已选择 $P1$ 个。删除的文件将从此项目中移除。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "项目访问尚未就绪。请重新加载项目页面并重试。"
+  },
+  "phProjectIdMissing": {
+    "message": "无法识别此 ChatGPT 项目。"
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$”缺少项目文件 ID。请刷新项目文件。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "空间分区"
+  },
+  "tabSuggested": {
+    "message": "推荐"
+  },
+  "tabFavorites": {
+    "message": "收藏"
+  },
+  "tabFolders": {
+    "message": "文件夹"
+  },
+  "tabImages": {
+    "message": "图片"
+  },
+  "tabAll": {
+    "message": "全部"
+  },
+  "newFolder": {
+    "message": "新建文件夹"
+  },
+  "uploadFiles": {
+    "message": "上传文件"
+  },
+  "viewOptions": {
+    "message": "视图选项"
+  },
+  "listView": {
+    "message": "列表视图"
+  },
+  "gridView": {
+    "message": "网格视图"
+  },
+  "sortBy": {
+    "message": "排序依据"
+  },
+  "sortDirection": {
+    "message": "反向排序"
+  },
+  "parentFolder": {
+    "message": "上级文件夹"
+  },
+  "fileActions": {
+    "message": "文件操作"
+  },
+  "nativeControlsUnavailable": {
+    "message": "当前视图不支持此操作。"
+  },
+  "folderFilterLabel": {
+    "message": "文件夹"
+  },
+  "folderAllOption": {
+    "message": "所有文件夹"
+  },
+  "folderRootOption": {
+    "message": "不在文件夹中"
+  },
+  "folderUnknownOption": {
+    "message": "未知文件夹"
+  },
+  "nativeOnlyDelete": {
+    "message": "选择具有完整删除信息的文件。"
+  },
+  "unstarButton": {
+    "message": "取消收藏"
+  },
+  "openButton": {
+    "message": "打开"
+  },
+  "folderBusy": {
+    "message": "处理中…"
+  },
+  "nativeMoreOptions": {
+    "message": "更多 ChatGPT 操作"
+  },
+  "folderCreated": {
+    "message": "已创建文件夹"
+  },
+  "moveOnlyFiles": {
+    "message": "选择具有有效资料库 ID 的文件。此操作不能移动文件夹。"
+  },
+  "moveNoFolders": {
+    "message": "请先创建文件夹或刷新资料库。"
+  },
+  "folderName": {
+    "message": "文件夹名称"
+  },
+  "moveLimit": {
+    "message": "每次最多移动 250 个文件。"
+  },
+  "starButton": {
+    "message": "收藏"
+  },
+  "folderLocation": {
+    "message": "位置"
+  },
+  "moveToFolder": {
+    "message": "移动到文件夹"
+  },
+  "renameFolder": {
+    "message": "重命名文件夹"
+  },
+  "folderUpdated": {
+    "message": "已更新文件夹"
+  },
+  "folderInvalidName": {
+    "message": "请选择不含斜杠的有效名称。"
+  },
+  "folderInvalidDestination": {
+    "message": "请选择此文件夹之外的其他文件夹。"
+  },
+  "spaceTitle": {
+    "message": "空间"
+  },
+  "spaceSubtitle": {
+    "message": "在一处管理您的文件和作品"
+  },
+  "spaceSearch": {
+    "message": "搜索文件和作品"
+  },
+  "spaceSections": {
+    "message": "空间分区"
+  },
+  "spaceCreateArtifact": {
+    "message": "创建作品"
+  },
+  "spaceNativeUnavailable": {
+    "message": "当前视图不支持此操作。"
+  },
+  "spaceMoreActions": {
+    "message": "更多 ChatGPT 操作"
+  },
+  "spaceScopeNote": {
+    "message": "文件缓存在本地。打开作品即可管理。"
+  },
+  "spaceSectionAll": {
+    "message": "全部"
+  },
+  "spaceSectionSuggested": {
+    "message": "推荐"
+  },
+  "spaceSectionPages": {
+    "message": "页面"
+  },
+  "spaceSectionSlides": {
+    "message": "幻灯片"
+  },
+  "spaceSectionSheets": {
+    "message": "电子表格"
+  },
+  "spaceSectionImages": {
+    "message": "图片"
+  },
+  "spaceSectionSites": {
+    "message": "网站"
+  },
+  "spaceSectionFavorites": {
+    "message": "收藏"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "白板"
+  },
+  "spaceSectionFiles": {
+    "message": "文件"
+  },
+  "spaceSectionFolders": {
+    "message": "文件夹"
+  },
+  "spaceSectionArtifacts": {
+    "message": "作品"
+  },
+  "spaceNoItems": {
+    "message": "没有匹配的项目"
+  },
+  "sourceLabel": {
+    "message": "来源"
+  },
+  "sourceUploaded": {
+    "message": "已上传"
+  },
+  "sourceGenerated": {
+    "message": "已生成"
+  },
+  "hideFolders": {
+    "message": "隐藏文件夹"
+  },
+  "showFolders": {
+    "message": "显示文件夹"
+  },
+  "folderChecking": {
+    "message": "正在检查文件夹…"
+  },
+  "supportPaymentFrequency": {
+    "message": "付款频率"
+  },
+  "oneTimeSupport": {
+    "message": "一次性支持"
+  },
+  "oneTimeSupportDescription": {
+    "message": "通过 Stripe 使用银行卡或其他可用方式支付一次。不会创建订阅。"
+  },
+  "supportOneTimeNotReady": {
+    "message": "尚未配置 Stripe 一次性付款。未发起任何付款。"
+  },
+  "clearIndexHint": {
+    "message": "仅清除已保存的列表。您的 ChatGPT 文件不会更改。"
+  },
+  "expandFolder": {
+    "message": "展开"
+  },
+  "collapseFolder": {
+    "message": "折叠"
+  },
+  "expandRecursive": {
+    "message": "展开所有子文件夹"
+  },
+  "collapseRecursive": {
+    "message": "折叠所有子文件夹"
+  },
+  "deleteFolder": {
+    "message": "删除文件夹"
+  },
+  "deleteFolderWarning": {
+    "message": "此操作会从您的 ChatGPT 资料库中删除文件夹。文件和子文件夹也可能受到影响。此操作无法撤销。"
+  },
+  "emptyFolder": {
+    "message": "空文件夹"
+  },
+  "folderOperationFailed": {
+    "message": "文件夹操作失败。"
+  },
+  "sourceVerifiedNote": {
+    "message": "仅显示经 ChatGPT 来源筛选器验证的文件。其他缓存文件可能尚未分类。"
+  },
+  "reconnectExtension": {
+    "message": "扩展程序已更新。请刷新此 ChatGPT 标签页以重新连接。"
+  },
+  "folderNotChecked": {
+    "message": "尚未检查"
+  },
+  "folderContents": {
+    "message": "文件夹内的项目：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "已移动：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "已跳过：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "无法更新收藏。"
+  },
+  "untitledArtifact": {
+    "message": "无标题"
+  },
+  "folderAllReady": {
+    "message": "所有文件夹均已更新"
+  },
+  "supportOneTimePay": {
+    "message": "支付一次 · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "诊断"
+  },
+  "diagnosticsDescription": {
+    "message": "记录问题，检查并提交已移除敏感信息的报告。确认前不会上传。"
+  },
+  "diagnosticsRecording": {
+    "message": "正在记录"
+  },
+  "diagnosticsReady": {
+    "message": "记录已就绪"
+  },
+  "diagnosticsIdle": {
+    "message": "未记录"
+  },
+  "diagnosticsRecord": {
+    "message": "记录"
+  },
+  "diagnosticsReport": {
+    "message": "报告问题"
+  }
+}

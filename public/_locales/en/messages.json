@@ -1,0 +1,1277 @@
+{
+  "extName": {
+    "message": "GPT Space Manager",
+    "description": "GPT Space Manager UI string: GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Manage ChatGPT Spaces, files, artifacts, and Project Sources in one unified explorer.",
+    "description": "GPT Space Manager UI string: Manage ChatGPT Spaces, files, artifacts, and Project Sources in one unified explorer."
+  },
+  "actionTitle": {
+    "message": "Toggle GPT Space Manager",
+    "description": "GPT Space Manager UI string: Toggle GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Library",
+    "description": "GPT Space Manager UI string: Library"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Your ChatGPT files"
+  },
+  "searchIndexedFiles": {
+    "message": "Search your files"
+  },
+  "clearSearch": {
+    "message": "Clear search",
+    "description": "GPT Space Manager UI string: Clear search"
+  },
+  "newButton": {
+    "message": "New",
+    "description": "GPT Space Manager UI string: New"
+  },
+  "settingsTitle": {
+    "message": "Settings",
+    "description": "GPT Space Manager UI string: Settings"
+  },
+  "viewButton": {
+    "message": "View",
+    "description": "GPT Space Manager UI string: View"
+  },
+  "detailsButton": {
+    "message": "Details",
+    "description": "GPT Space Manager UI string: Details"
+  },
+  "noIndexYet": {
+    "message": "No files loaded yet"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Find your files to browse and organize them here."
+  },
+  "clearIndexButton": {
+    "message": "Clear saved list"
+  },
+  "fullSyncButton": {
+    "message": "Refresh all files"
+  },
+  "indexLibraryButton": {
+    "message": "Find my files"
+  },
+  "fileTypeFilters": {
+    "message": "File type filters",
+    "description": "GPT Space Manager UI string: File type filters"
+  },
+  "selectVisibleFiles": {
+    "message": "Select visible files",
+    "description": "GPT Space Manager UI string: Select visible files"
+  },
+  "columnName": {
+    "message": "Name",
+    "description": "GPT Space Manager UI string: Name"
+  },
+  "columnType": {
+    "message": "Type",
+    "description": "GPT Space Manager UI string: Type"
+  },
+  "columnModified": {
+    "message": "Modified",
+    "description": "GPT Space Manager UI string: Modified"
+  },
+  "columnSize": {
+    "message": "Size",
+    "description": "GPT Space Manager UI string: Size"
+  },
+  "clearSelectionButton": {
+    "message": "Clear",
+    "description": "GPT Space Manager UI string: Clear"
+  },
+  "deleteButton": {
+    "message": "Delete",
+    "description": "GPT Space Manager UI string: Delete"
+  },
+  "libraryAccessLoading": {
+    "message": "Library access is still loading. Try again in a moment; reload the page if it stays unavailable.",
+    "description": "GPT Space Manager UI string: Library access is still loading. Try again in a moment; reload the page if it stays unavailable."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Could not save index batch.",
+    "description": "GPT Space Manager UI string: Could not save index batch."
+  },
+  "addedNewFile": {
+    "message": "Added $P1$ new file.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Added {1} new file."
+  },
+  "addedNewFiles": {
+    "message": "Added $P1$ new files.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Added {1} new files."
+  },
+  "noNewFilesFound": {
+    "message": "No new files found.",
+    "description": "GPT Space Manager UI string: No new files found."
+  },
+  "fullSyncComplete": {
+    "message": "All set · $P1$ files ready.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Sync stopped.",
+    "description": "GPT Space Manager UI string: Sync stopped."
+  },
+  "syncCouldNotContinue": {
+    "message": "Sync could not continue.",
+    "description": "GPT Space Manager UI string: Sync could not continue."
+  },
+  "localIndexCleared": {
+    "message": "Saved list cleared. Your ChatGPT files are unchanged."
+  },
+  "deleteFailed": {
+    "message": "Delete failed.",
+    "description": "GPT Space Manager UI string: Delete failed."
+  },
+  "fileRemoved": {
+    "message": "$P1$ file removed.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} file removed."
+  },
+  "filesRemoved": {
+    "message": "$P1$ files removed.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} files removed."
+  },
+  "deleteFileQuestion": {
+    "message": "Delete $P1$ file?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Delete {1} file?"
+  },
+  "deleteFilesQuestion": {
+    "message": "Delete $P1$ files?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Delete {1} files?"
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ selected. Deleted files are removed from this Library.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} selected. Deleted files are removed from this Library."
+  },
+  "moreCount": {
+    "message": "+$P1$ more",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: +{1} more"
+  },
+  "cancelButton": {
+    "message": "Cancel",
+    "description": "GPT Space Manager UI string: Cancel"
+  },
+  "deleteCount": {
+    "message": "Delete $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Delete {1}"
+  },
+  "finishedWithFailed": {
+    "message": "Finished with $P1$ failed",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Finished with {1} failed"
+  },
+  "deletingFile": {
+    "message": "Deleting $P1$ file",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Deleting {1} file"
+  },
+  "deletingFiles": {
+    "message": "Deleting $P1$ files",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Deleting {1} files"
+  },
+  "durationTotal": {
+    "message": "$P1$ total",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} total"
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ of $P2$ finished · $P3$ active",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} of {2} finished · {3} active"
+  },
+  "statusFinished": {
+    "message": "finished",
+    "description": "GPT Space Manager UI string: finished"
+  },
+  "statusDeleted": {
+    "message": "deleted",
+    "description": "GPT Space Manager UI string: deleted"
+  },
+  "statusAlreadyGone": {
+    "message": "already gone",
+    "description": "GPT Space Manager UI string: already gone"
+  },
+  "statusFailed": {
+    "message": "failed",
+    "description": "GPT Space Manager UI string: failed"
+  },
+  "doneButton": {
+    "message": "Done",
+    "description": "GPT Space Manager UI string: Done"
+  },
+  "hideButton": {
+    "message": "Hide",
+    "description": "GPT Space Manager UI string: Hide"
+  },
+  "closeButton": {
+    "message": "Close",
+    "description": "GPT Space Manager UI string: Close"
+  },
+  "preparingRequests": {
+    "message": "Preparing requests…",
+    "description": "GPT Space Manager UI string: Preparing requests…"
+  },
+  "attemptNumber": {
+    "message": "attempt $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: attempt {1}"
+  },
+  "parallelDeletes": {
+    "message": "Parallel deletes",
+    "description": "GPT Space Manager UI string: Parallel deletes"
+  },
+  "parallelDeletesDescription": {
+    "message": "How many file delete requests can run at once.",
+    "description": "GPT Space Manager UI string: How many file delete requests can run at once."
+  },
+  "retries": {
+    "message": "Retries",
+    "description": "GPT Space Manager UI string: Retries"
+  },
+  "retriesDescription": {
+    "message": "Retry temporary network, rate-limit, and server errors.",
+    "description": "GPT Space Manager UI string: Retry temporary network, rate-limit, and server errors."
+  },
+  "rowsPerPage": {
+    "message": "Rows per page",
+    "description": "GPT Space Manager UI string: Rows per page"
+  },
+  "rowsPerPageDescription": {
+    "message": "Controls local table rendering only; the full index stays cached.",
+    "description": "GPT Space Manager UI string: Controls local table rendering only; the full index stays cached."
+  },
+  "syncAutomatically": {
+    "message": "Sync automatically",
+    "description": "GPT Space Manager UI string: Sync automatically"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Show the saved index immediately, then check newest Library pages for new files when Library opens.",
+    "description": "GPT Space Manager UI string: Show the saved index immediately, then check newest Library pages for new files when Library opens."
+  },
+  "saveButton": {
+    "message": "Save",
+    "description": "GPT Space Manager UI string: Save"
+  },
+  "couldNotSaveSettings": {
+    "message": "Could not save settings.",
+    "description": "GPT Space Manager UI string: Could not save settings."
+  },
+  "settingsSaved": {
+    "message": "Settings saved.",
+    "description": "GPT Space Manager UI string: Settings saved."
+  },
+  "checkingForNewFiles": {
+    "message": "Looking for new files…"
+  },
+  "syncingFullLibrary": {
+    "message": "Finding all your files…"
+  },
+  "serverStatus": {
+    "message": "server $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: server {1}"
+  },
+  "networkInterruption": {
+    "message": "network interruption",
+    "description": "GPT Space Manager UI string: network interruption"
+  },
+  "indexRetryMeta": {
+    "message": "Page $P1$ · $P2$ · retry $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    },
+    "description": "GPT Space Manager UI string: Page {1} · {2} · retry {3}/{4}"
+  },
+  "indexQuickMeta": {
+    "message": "Page $P1$ · $P2$ new · $P3$ cached",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    },
+    "description": "GPT Space Manager UI string: Page {1} · {2} new · {3} cached"
+  },
+  "indexFullMeta": {
+    "message": "Page $P1$ · $P2$ cached · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    },
+    "description": "GPT Space Manager UI string: Page {1} · {2} cached · {3}"
+  },
+  "stopButton": {
+    "message": "Stop",
+    "description": "GPT Space Manager UI string: Stop"
+  },
+  "filesCached": {
+    "message": "$P1$ files ready",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "File update interrupted"
+  },
+  "quickSync": {
+    "message": "Quick sync",
+    "description": "GPT Space Manager UI string: Quick sync"
+  },
+  "fullSync": {
+    "message": "Full sync",
+    "description": "GPT Space Manager UI string: Full sync"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "Couldn’t finish $P1$. Your saved files are still available.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Couldn’t finish loading your files. Try again."
+  },
+  "retrySyncButton": {
+    "message": "Try again"
+  },
+  "continueFullSyncButton": {
+    "message": "Keep loading"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · synced $P2$ · full sync $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} · synced {2} · full sync {3}"
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · last checked $P2$ · more files may be available",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Check for updates"
+  },
+  "completeIndexButton": {
+    "message": "Finish loading files"
+  },
+  "noIndexDescription": {
+    "message": "Find your files once, then they’ll be ready to browse whenever you return."
+  },
+  "filterAll": {
+    "message": "All",
+    "description": "GPT Space Manager UI string: All"
+  },
+  "filterZip": {
+    "message": "ZIP",
+    "description": "GPT Space Manager UI string: ZIP"
+  },
+  "filterImages": {
+    "message": "Images",
+    "description": "GPT Space Manager UI string: Images"
+  },
+  "filterPdfs": {
+    "message": "PDFs",
+    "description": "GPT Space Manager UI string: PDFs"
+  },
+  "filterDocuments": {
+    "message": "Documents",
+    "description": "GPT Space Manager UI string: Documents"
+  },
+  "filterSpreadsheets": {
+    "message": "Spreadsheets",
+    "description": "GPT Space Manager UI string: Spreadsheets"
+  },
+  "filterPresentations": {
+    "message": "Presentations",
+    "description": "GPT Space Manager UI string: Presentations"
+  },
+  "filterArchives": {
+    "message": "Archives",
+    "description": "GPT Space Manager UI string: Archives"
+  },
+  "filterCode": {
+    "message": "Code",
+    "description": "GPT Space Manager UI string: Code"
+  },
+  "filterAudio": {
+    "message": "Audio",
+    "description": "GPT Space Manager UI string: Audio"
+  },
+  "filterVideo": {
+    "message": "Video",
+    "description": "GPT Space Manager UI string: Video"
+  },
+  "filterOther": {
+    "message": "Other",
+    "description": "GPT Space Manager UI string: Other"
+  },
+  "noMatchingFiles": {
+    "message": "No matching files",
+    "description": "GPT Space Manager UI string: No matching files"
+  },
+  "indexYourLibrary": {
+    "message": "Index your Library",
+    "description": "GPT Space Manager UI string: Index your Library"
+  },
+  "tryAnotherSearch": {
+    "message": "Try another search or file type.",
+    "description": "GPT Space Manager UI string: Try another search or file type."
+  },
+  "indexExplanation": {
+    "message": "Your files will appear here as soon as they’re found."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ of $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1}–{2} of {3}"
+  },
+  "previousButton": {
+    "message": "Previous",
+    "description": "GPT Space Manager UI string: Previous"
+  },
+  "pagerPage": {
+    "message": "Page $P1$ of $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    },
+    "description": "GPT Space Manager UI string: Page {1} of {2}"
+  },
+  "nextButton": {
+    "message": "Next",
+    "description": "GPT Space Manager UI string: Next"
+  },
+  "fileSelected": {
+    "message": "$P1$ file selected",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} file selected"
+  },
+  "filesSelected": {
+    "message": "$P1$ files selected",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} files selected"
+  },
+  "deleteFinishedFailed": {
+    "message": "Delete finished · $P1$ failed",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Delete finished · {1} failed"
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ finished · $P2$ active",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} finished · {2} active"
+  },
+  "typeZip": {
+    "message": "ZIP",
+    "description": "GPT Space Manager UI string: ZIP"
+  },
+  "typeImage": {
+    "message": "Image",
+    "description": "GPT Space Manager UI string: Image"
+  },
+  "typePdf": {
+    "message": "PDF",
+    "description": "GPT Space Manager UI string: PDF"
+  },
+  "typeDocument": {
+    "message": "Document",
+    "description": "GPT Space Manager UI string: Document"
+  },
+  "typeSheet": {
+    "message": "Sheet",
+    "description": "GPT Space Manager UI string: Sheet"
+  },
+  "typeSlides": {
+    "message": "Slides",
+    "description": "GPT Space Manager UI string: Slides"
+  },
+  "typeArchive": {
+    "message": "Archive",
+    "description": "GPT Space Manager UI string: Archive"
+  },
+  "typeCode": {
+    "message": "Code",
+    "description": "GPT Space Manager UI string: Code"
+  },
+  "typeAudio": {
+    "message": "Audio",
+    "description": "GPT Space Manager UI string: Audio"
+  },
+  "typeVideo": {
+    "message": "Video",
+    "description": "GPT Space Manager UI string: Video"
+  },
+  "fileGeneric": {
+    "message": "File",
+    "description": "GPT Space Manager UI string: File"
+  },
+  "uploadControlNotFound": {
+    "message": "Upload control was not found. Reload the Library page.",
+    "description": "GPT Space Manager UI string: Upload control was not found. Reload the Library page."
+  },
+  "justNow": {
+    "message": "just now",
+    "description": "GPT Space Manager UI string: just now"
+  },
+  "deleteStateStarting": {
+    "message": "Starting",
+    "description": "GPT Space Manager UI string: Starting"
+  },
+  "deleteStateDeleting": {
+    "message": "Deleting",
+    "description": "GPT Space Manager UI string: Deleting"
+  },
+  "deleteStateMoving": {
+    "message": "Moving to trash",
+    "description": "GPT Space Manager UI string: Moving to trash"
+  },
+  "deleteStateFinalizing": {
+    "message": "Finalizing",
+    "description": "GPT Space Manager UI string: Finalizing"
+  },
+  "deleteStateRetrying": {
+    "message": "Retrying",
+    "description": "GPT Space Manager UI string: Retrying"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Library access is not ready yet. Reload the Library page once, then retry.",
+    "description": "GPT Space Manager UI string: Library access is not ready yet. Reload the Library page once, then retry."
+  },
+  "phLibraryResponseChanged": {
+    "message": "The Library response format changed and could not be read.",
+    "description": "GPT Space Manager UI string: The Library response format changed and could not be read."
+  },
+  "phIndexRequestFailed": {
+    "message": "Library index request failed ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Library index request failed ({1})."
+  },
+  "phObservedRequestInvalid": {
+    "message": "The observed Library request is no longer valid.",
+    "description": "GPT Space Manager UI string: The observed Library request is no longer valid."
+  },
+  "phNoFilesSelected": {
+    "message": "No files were selected.",
+    "description": "GPT Space Manager UI string: No files were selected."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Library access is not ready. Reload the Library page and retry.",
+    "description": "GPT Space Manager UI string: Library access is not ready. Reload the Library page and retry."
+  },
+  "phCancelled": {
+    "message": "Cancelled",
+    "description": "GPT Space Manager UI string: Cancelled"
+  },
+  "phRetryLimitReached": {
+    "message": "Retry limit reached.",
+    "description": "GPT Space Manager UI string: Retry limit reached."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Library access expired. Reload the page and retry.",
+    "description": "GPT Space Manager UI string: Library access expired. Reload the page and retry."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Delete failed ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Delete failed ({1})."
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Delete confirmation stream ended early.",
+    "description": "GPT Space Manager UI string: Delete confirmation stream ended early."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” needs a refreshed index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: “{1}” needs a refreshed index."
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$” is missing file metadata. Refresh the index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: “{1}” is missing file metadata. Refresh the index."
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$” is missing folder metadata. Refresh the index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: “{1}” is missing folder metadata. Refresh the index."
+  },
+  "phSelectedFileNoFilename": {
+    "message": "A selected file has no filename.",
+    "description": "GPT Space Manager UI string: A selected file has no filename."
+  },
+  "previewLoading": {
+    "message": "Loading preview…",
+    "description": "GPT Space Manager UI string: Loading preview…"
+  },
+  "previewUnavailable": {
+    "message": "Preview unavailable",
+    "description": "GPT Space Manager UI string: Preview unavailable"
+  },
+  "previewUnavailableDescription": {
+    "message": "This file type can’t be previewed here. You can still download it.",
+    "description": "GPT Space Manager UI string: This file type can’t be previewed here. You can still download it."
+  },
+  "downloadButton": {
+    "message": "Download",
+    "description": "GPT Space Manager UI string: Download"
+  },
+  "phFileRequestFailed": {
+    "message": "File request failed ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: File request failed ({1})."
+  },
+  "supportButton": {
+    "message": "Support",
+    "description": "GPT Space Manager UI string: Support"
+  },
+  "supportTitle": {
+    "message": "Support GPT Space Manager",
+    "description": "GPT Space Manager UI string: Support GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "If GPT Space Manager saves you time, you can optionally support continued development and future improvements.",
+    "description": "GPT Space Manager UI string: If GPT Space Manager saves you time, you can optionally support continued development and future improvements."
+  },
+  "monthlySupport": {
+    "message": "Monthly support",
+    "description": "GPT Space Manager UI string: Monthly support"
+  },
+  "monthlySupportDescription": {
+    "message": "Card support is handled by Stripe in a new tab.",
+    "description": "GPT Space Manager UI string: Card support is handled by Stripe in a new tab."
+  },
+  "subscribeMonthly": {
+    "message": "Subscribe · $P1$/month",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: Subscribe · {1}/month"
+  },
+  "customAmount": {
+    "message": "Custom",
+    "description": "GPT Space Manager UI string: Custom"
+  },
+  "chooseCustomAmount": {
+    "message": "Choose custom amount",
+    "description": "GPT Space Manager UI string: Choose custom amount"
+  },
+  "orDivider": {
+    "message": "or",
+    "description": "GPT Space Manager UI string: or"
+  },
+  "cryptoSupport": {
+    "message": "One-time crypto support",
+    "description": "GPT Space Manager UI string: One-time crypto support"
+  },
+  "cryptoSupportDescription": {
+    "message": "Choose a network, then copy the address.",
+    "description": "GPT Space Manager UI string: Choose a network, then copy the address."
+  },
+  "networkLabel": {
+    "message": "Network",
+    "description": "GPT Space Manager UI string: Network"
+  },
+  "copyAddress": {
+    "message": "Copy address",
+    "description": "GPT Space Manager UI string: Copy address"
+  },
+  "copied": {
+    "message": "Copied",
+    "description": "GPT Space Manager UI string: Copied"
+  },
+  "couldNotCopy": {
+    "message": "Couldn’t copy",
+    "description": "GPT Space Manager UI string: Couldn’t copy"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Don’t show this automatically again",
+    "description": "GPT Space Manager UI string: Don’t show this automatically again"
+  },
+  "supportOptionalNote": {
+    "message": "Support is optional and does not unlock features.",
+    "description": "GPT Space Manager UI string: Support is optional and does not unlock features."
+  },
+  "supportCheckoutFailed": {
+    "message": "Could not open the support page.",
+    "description": "GPT Space Manager UI string: Could not open the support page."
+  },
+  "projectFilesTitle": {
+    "message": "Project files",
+    "description": "GPT Space Manager UI string: Project files"
+  },
+  "projectFilesSubtitle": {
+    "message": "Search, filter, preview, select, and delete files from this project.",
+    "description": "GPT Space Manager UI string: Search, filter, preview, select, and delete files from this project."
+  },
+  "searchProjectFiles": {
+    "message": "Search project files",
+    "description": "GPT Space Manager UI string: Search project files"
+  },
+  "projectFilesLoading": {
+    "message": "Loading project files…",
+    "description": "GPT Space Manager UI string: Loading project files…"
+  },
+  "projectFilesNoCache": {
+    "message": "Select files to preview or delete.",
+    "description": "GPT Space Manager UI string: Select files to preview or delete."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ project files loaded",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} project files loaded"
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ file identifiers are still loading · refresh before deleting those files",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} file identifiers are still loading · refresh before deleting those files"
+  },
+  "refreshButton": {
+    "message": "Refresh",
+    "description": "GPT Space Manager UI string: Refresh"
+  },
+  "projectNoFiles": {
+    "message": "No project files",
+    "description": "GPT Space Manager UI string: No project files"
+  },
+  "projectAccessLoading": {
+    "message": "Project access is still loading. Try again in a moment; reload the project page if it stays unavailable.",
+    "description": "GPT Space Manager UI string: Project access is still loading. Try again in a moment; reload the project page if it stays unavailable."
+  },
+  "projectFileIdsLoading": {
+    "message": "Some project file identifiers are still loading. Refresh and try again.",
+    "description": "GPT Space Manager UI string: Some project file identifiers are still loading. Refresh and try again."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Project upload control was not found. Reload the project page.",
+    "description": "GPT Space Manager UI string: Project upload control was not found. Reload the project page."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ selected. Deleted files are removed from this project.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: {1} selected. Deleted files are removed from this project."
+  },
+  "phProjectAccessNotReady": {
+    "message": "Project access is not ready. Reload the project page and retry.",
+    "description": "GPT Space Manager UI string: Project access is not ready. Reload the project page and retry."
+  },
+  "phProjectIdMissing": {
+    "message": "Could not identify this ChatGPT project.",
+    "description": "GPT Space Manager UI string: Could not identify this ChatGPT project."
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” is missing its project file identifier. Refresh the project files.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    },
+    "description": "GPT Space Manager UI string: “{1}” is missing its project file identifier. Refresh the project files."
+  },
+  "librarySections": {
+    "message": "Space sections"
+  },
+  "tabSuggested": {
+    "message": "Suggested"
+  },
+  "tabFavorites": {
+    "message": "Favorites"
+  },
+  "tabFolders": {
+    "message": "Folders"
+  },
+  "tabImages": {
+    "message": "Images",
+    "description": "GPT Space Manager UI string: Images"
+  },
+  "tabAll": {
+    "message": "All",
+    "description": "GPT Space Manager UI string: All"
+  },
+  "newFolder": {
+    "message": "New folder"
+  },
+  "uploadFiles": {
+    "message": "Upload files"
+  },
+  "viewOptions": {
+    "message": "View options"
+  },
+  "listView": {
+    "message": "List view"
+  },
+  "gridView": {
+    "message": "Grid view"
+  },
+  "sortBy": {
+    "message": "Sort by"
+  },
+  "sortDirection": {
+    "message": "Reverse sort"
+  },
+  "parentFolder": {
+    "message": "Parent folder"
+  },
+  "fileActions": {
+    "message": "File actions"
+  },
+  "nativeControlsUnavailable": {
+    "message": "This action is unavailable in the current view."
+  },
+  "folderFilterLabel": {
+    "message": "Folder"
+  },
+  "folderAllOption": {
+    "message": "All folders"
+  },
+  "folderRootOption": {
+    "message": "Not in a folder"
+  },
+  "folderUnknownOption": {
+    "message": "Unknown folder"
+  },
+  "nativeOnlyDelete": {
+    "message": "Select files with complete delete metadata."
+  },
+  "unstarButton": {
+    "message": "Unstar"
+  },
+  "openButton": {
+    "message": "Open"
+  },
+  "folderBusy": {
+    "message": "Working…"
+  },
+  "nativeMoreOptions": {
+    "message": "More ChatGPT actions"
+  },
+  "folderCreated": {
+    "message": "Folder created"
+  },
+  "moveOnlyFiles": {
+    "message": "Select files with valid Library IDs. Folders cannot be moved with this action."
+  },
+  "moveNoFolders": {
+    "message": "Create a folder first or refresh the Library."
+  },
+  "folderName": {
+    "message": "Folder name"
+  },
+  "moveLimit": {
+    "message": "Move up to 250 files at a time."
+  },
+  "starButton": {
+    "message": "Star"
+  },
+  "folderLocation": {
+    "message": "Location"
+  },
+  "moveToFolder": {
+    "message": "Move to folder"
+  },
+  "renameFolder": {
+    "message": "Rename folder"
+  },
+  "folderUpdated": {
+    "message": "Folder updated"
+  },
+  "folderInvalidName": {
+    "message": "Choose a valid name without slashes."
+  },
+  "folderInvalidDestination": {
+    "message": "Choose a different folder outside this folder."
+  },
+  "spaceTitle": {
+    "message": "Spaces"
+  },
+  "spaceSubtitle": {
+    "message": "Your files and artifacts in one place"
+  },
+  "spaceSearch": {
+    "message": "Search files and artifacts"
+  },
+  "spaceSections": {
+    "message": "Space sections"
+  },
+  "spaceCreateArtifact": {
+    "message": "Create artifact"
+  },
+  "spaceNativeUnavailable": {
+    "message": "This action is unavailable in the current view."
+  },
+  "spaceMoreActions": {
+    "message": "More ChatGPT actions"
+  },
+  "spaceScopeNote": {
+    "message": "Files are cached locally. Open artifacts to manage them."
+  },
+  "spaceSectionAll": {
+    "message": "All",
+    "description": "GPT Space Manager UI string: All"
+  },
+  "spaceSectionSuggested": {
+    "message": "Suggested"
+  },
+  "spaceSectionPages": {
+    "message": "Pages"
+  },
+  "spaceSectionSlides": {
+    "message": "Slides",
+    "description": "GPT Space Manager UI string: Slides"
+  },
+  "spaceSectionSheets": {
+    "message": "Spreadsheets",
+    "description": "GPT Space Manager UI string: Spreadsheets"
+  },
+  "spaceSectionImages": {
+    "message": "Images",
+    "description": "GPT Space Manager UI string: Images"
+  },
+  "spaceSectionSites": {
+    "message": "Sites"
+  },
+  "spaceSectionFavorites": {
+    "message": "Favorites"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Whiteboards"
+  },
+  "spaceSectionFiles": {
+    "message": "Files"
+  },
+  "spaceSectionFolders": {
+    "message": "Folders"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artifacts"
+  },
+  "spaceNoItems": {
+    "message": "No matching items"
+  },
+  "sourceLabel": {
+    "message": "Source"
+  },
+  "sourceUploaded": {
+    "message": "Uploaded"
+  },
+  "sourceGenerated": {
+    "message": "Generated"
+  },
+  "hideFolders": {
+    "message": "Hide folders"
+  },
+  "showFolders": {
+    "message": "Show folders"
+  },
+  "folderChecking": {
+    "message": "Checking folders…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Payment frequency"
+  },
+  "oneTimeSupport": {
+    "message": "One-time support"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Pay once via Stripe by card or another available method. No subscription is created."
+  },
+  "supportOneTimeNotReady": {
+    "message": "One-time Stripe checkout is not configured. No payment was started."
+  },
+  "clearIndexHint": {
+    "message": "Clear only the saved list. Your ChatGPT files stay untouched."
+  },
+  "expandFolder": {
+    "message": "Expand"
+  },
+  "collapseFolder": {
+    "message": "Collapse"
+  },
+  "expandRecursive": {
+    "message": "Expand recursively"
+  },
+  "collapseRecursive": {
+    "message": "Collapse recursively"
+  },
+  "deleteFolder": {
+    "message": "Delete folder"
+  },
+  "deleteFolderWarning": {
+    "message": "This removes the folder from your ChatGPT Library. Files and nested folders may also be affected. This action cannot be undone."
+  },
+  "emptyFolder": {
+    "message": "Empty folder"
+  },
+  "folderOperationFailed": {
+    "message": "Folder operation failed."
+  },
+  "sourceVerifiedNote": {
+    "message": "Only files verified by ChatGPT's source filter are shown. Other cached files may be unclassified."
+  },
+  "reconnectExtension": {
+    "message": "The extension was updated. Refresh this ChatGPT tab to reconnect."
+  },
+  "folderNotChecked": {
+    "message": "Not checked yet"
+  },
+  "folderContents": {
+    "message": "Items inside: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Moved: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Skipped: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Could not update the favorite."
+  },
+  "untitledArtifact": {
+    "message": "Untitled"
+  },
+  "folderAllReady": {
+    "message": "All folders are up to date"
+  },
+  "supportOneTimePay": {
+    "message": "Pay once · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnostics"
+  },
+  "diagnosticsDescription": {
+    "message": "Record an issue, then review and submit the redacted report. No automatic upload before confirmation."
+  },
+  "diagnosticsRecording": {
+    "message": "Recording"
+  },
+  "diagnosticsReady": {
+    "message": "Recording ready"
+  },
+  "diagnosticsIdle": {
+    "message": "Not recording"
+  },
+  "diagnosticsRecord": {
+    "message": "Record"
+  },
+  "diagnosticsReport": {
+    "message": "Report issue"
+  }
+}

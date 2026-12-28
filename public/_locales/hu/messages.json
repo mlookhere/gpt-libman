@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Kezelje gyorsabban a ChatGPT Könyvtárat tartós indexeléssel, kereséssel, szűrőkkel, csoportos kijelöléssel és párhuzamos törléssel."
+  },
+  "actionTitle": {
+    "message": "GPT Space Manager be-/kikapcsolása"
+  },
+  "libraryTitle": {
+    "message": "Könyvtár"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Indexelt ChatGPT Könyvtár"
+  },
+  "searchIndexedFiles": {
+    "message": "Keresés az indexelt fájlokban"
+  },
+  "clearSearch": {
+    "message": "Keresés törlése"
+  },
+  "newButton": {
+    "message": "Új"
+  },
+  "settingsTitle": {
+    "message": "Beállítások"
+  },
+  "viewButton": {
+    "message": "Megtekintés"
+  },
+  "detailsButton": {
+    "message": "Részletek"
+  },
+  "noIndexYet": {
+    "message": "Még nincs index"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indexeljen egyszer, hogy minden fájlt helyben böngészhessen."
+  },
+  "clearIndexButton": {
+    "message": "Index törlése"
+  },
+  "fullSyncButton": {
+    "message": "Teljes szinkronizálás"
+  },
+  "indexLibraryButton": {
+    "message": "Könyvtár indexelése"
+  },
+  "fileTypeFilters": {
+    "message": "Fájltípus-szűrők"
+  },
+  "selectVisibleFiles": {
+    "message": "Látható fájlok kijelölése"
+  },
+  "columnName": {
+    "message": "Név"
+  },
+  "columnType": {
+    "message": "Típus"
+  },
+  "columnModified": {
+    "message": "Módosítva"
+  },
+  "columnSize": {
+    "message": "Méret"
+  },
+  "clearSelectionButton": {
+    "message": "Törlés"
+  },
+  "deleteButton": {
+    "message": "Törlés"
+  },
+  "libraryAccessLoading": {
+    "message": "A Könyvtár-hozzáférés még betöltődik. Próbálja újra rövidesen; ha továbbra sem érhető el, töltse újra az oldalt."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Az indexcsomag nem menthető."
+  },
+  "addedNewFile": {
+    "message": "$P1$ új fájl hozzáadva.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "$P1$ új fájl hozzáadva.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Nem található új fájl."
+  },
+  "fullSyncComplete": {
+    "message": "Teljes szinkronizálás kész · $P1$ fájl gyorsítótárban.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "A szinkronizálás leállt."
+  },
+  "syncCouldNotContinue": {
+    "message": "A szinkronizálás nem folytatható."
+  },
+  "localIndexCleared": {
+    "message": "A helyi index törölve."
+  },
+  "deleteFailed": {
+    "message": "A törlés sikertelen."
+  },
+  "fileRemoved": {
+    "message": "$P1$ fájl eltávolítva.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ fájl eltávolítva.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Törli ezt a(z) $P1$ fájlt?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Törli ezt a(z) $P1$ fájlt?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ kijelölve. A törölt fájlok eltávolításra kerülnek ebből a Könyvtárból.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ további",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Mégse"
+  },
+  "deleteCount": {
+    "message": "$P1$ törlése",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Kész, $P1$ sikertelen",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "$P1$ fájl törlése",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "$P1$ fájl törlése",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "összesen $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$/$P2$ kész · $P3$ aktív",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "kész"
+  },
+  "statusDeleted": {
+    "message": "törölve"
+  },
+  "statusAlreadyGone": {
+    "message": "már nincs meg"
+  },
+  "statusFailed": {
+    "message": "sikertelen"
+  },
+  "doneButton": {
+    "message": "Kész"
+  },
+  "hideButton": {
+    "message": "Elrejtés"
+  },
+  "closeButton": {
+    "message": "Bezárás"
+  },
+  "preparingRequests": {
+    "message": "Kérések előkészítése…"
+  },
+  "attemptNumber": {
+    "message": "$P1$. próbálkozás",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Párhuzamos törlések"
+  },
+  "parallelDeletesDescription": {
+    "message": "Egyszerre futtatható fájltörlési kérések száma."
+  },
+  "retries": {
+    "message": "Újrapróbálkozások"
+  },
+  "retriesDescription": {
+    "message": "Ideiglenes hálózati, sebességkorlátozási és szerverhibák újrapróbálása."
+  },
+  "rowsPerPage": {
+    "message": "Sorok oldalanként"
+  },
+  "rowsPerPageDescription": {
+    "message": "Csak a helyi táblázat megjelenítését szabályozza; a teljes index gyorsítótárban marad."
+  },
+  "syncAutomatically": {
+    "message": "Automatikus szinkronizálás"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Azonnal jelenítse meg a mentett indexet, majd a Könyvtár megnyitásakor ellenőrizze a legújabb oldalakat új fájlokért."
+  },
+  "saveButton": {
+    "message": "Mentés"
+  },
+  "couldNotSaveSettings": {
+    "message": "A beállítások nem menthetők."
+  },
+  "settingsSaved": {
+    "message": "Beállítások mentve."
+  },
+  "checkingForNewFiles": {
+    "message": "Új fájlok keresése"
+  },
+  "syncingFullLibrary": {
+    "message": "A teljes Könyvtár szinkronizálása"
+  },
+  "serverStatus": {
+    "message": "szerver $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "hálózati megszakítás"
+  },
+  "indexRetryMeta": {
+    "message": "$P1$. oldal · $P2$ · újrapróbálkozás $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "$P1$. oldal · $P2$ új · $P3$ gyorsítótárban",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "$P1$. oldal · $P2$ gyorsítótárban · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Leállítás"
+  },
+  "filesCached": {
+    "message": "$P1$ fájl gyorsítótárban",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "A szinkronizálás megszakadt"
+  },
+  "quickSync": {
+    "message": "Gyors szinkronizálás"
+  },
+  "fullSync": {
+    "message": "Teljes szinkronizálás"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "A(z) $P1$ leállt az automatikus újrapróbálkozások után. A mentett index továbbra is elérhető.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "A Könyvtár az automatikus újrapróbálkozások után sem indexelhető. Próbálja újra."
+  },
+  "retrySyncButton": {
+    "message": "Szinkronizálás újrapróbálása"
+  },
+  "continueFullSyncButton": {
+    "message": "Teljes szinkronizálás folytatása"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · szinkronizálva $P2$ · teljes szinkronizálás $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · szinkronizálva $P2$ · a teljes szinkronizálás nincs kész",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Szinkronizálás most"
+  },
+  "completeIndexButton": {
+    "message": "Index befejezése"
+  },
+  "noIndexDescription": {
+    "message": "Indexeljen egyszer. Ezután a mentett lista azonnal megjelenik, a gyors szinkronizálás pedig csak az új fájlokat ellenőrzi."
+  },
+  "filterAll": {
+    "message": "Mind"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Képek"
+  },
+  "filterPdfs": {
+    "message": "PDF-ek"
+  },
+  "filterDocuments": {
+    "message": "Dokumentumok"
+  },
+  "filterSpreadsheets": {
+    "message": "Táblázatok"
+  },
+  "filterPresentations": {
+    "message": "Prezentációk"
+  },
+  "filterArchives": {
+    "message": "Archívumok"
+  },
+  "filterCode": {
+    "message": "Kód"
+  },
+  "filterAudio": {
+    "message": "Hang"
+  },
+  "filterVideo": {
+    "message": "Videó"
+  },
+  "filterOther": {
+    "message": "Egyéb"
+  },
+  "noMatchingFiles": {
+    "message": "Nincsenek egyező fájlok"
+  },
+  "indexYourLibrary": {
+    "message": "Könyvtár indexelése"
+  },
+  "tryAnotherSearch": {
+    "message": "Próbáljon másik keresést vagy fájltípust."
+  },
+  "indexExplanation": {
+    "message": "Az index a kurzor API-n keresztül beolvassa a teljes Könyvtárat, és a metaadatokat helyben tartja a gyors szűréshez."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ / $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Előző"
+  },
+  "pagerPage": {
+    "message": "$P1$. oldal / $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Következő"
+  },
+  "fileSelected": {
+    "message": "$P1$ fájl kijelölve",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ fájl kijelölve",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Törlés kész · $P1$ sikertelen",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ kész · $P2$ aktív",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Kép"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Dokumentum"
+  },
+  "typeSheet": {
+    "message": "Táblázat"
+  },
+  "typeSlides": {
+    "message": "Diák"
+  },
+  "typeArchive": {
+    "message": "Archívum"
+  },
+  "typeCode": {
+    "message": "Kód"
+  },
+  "typeAudio": {
+    "message": "Hang"
+  },
+  "typeVideo": {
+    "message": "Videó"
+  },
+  "fileGeneric": {
+    "message": "Fájl"
+  },
+  "uploadControlNotFound": {
+    "message": "A feltöltési vezérlő nem található. Töltse újra a Könyvtár oldalát."
+  },
+  "justNow": {
+    "message": "épp most"
+  },
+  "deleteStateStarting": {
+    "message": "Indítás"
+  },
+  "deleteStateDeleting": {
+    "message": "Törlés"
+  },
+  "deleteStateMoving": {
+    "message": "Áthelyezés a kukába"
+  },
+  "deleteStateFinalizing": {
+    "message": "Befejezés"
+  },
+  "deleteStateRetrying": {
+    "message": "Újrapróbálkozás"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "A Könyvtár-hozzáférés még nem áll készen. Töltse újra egyszer a Könyvtár oldalát, majd próbálja újra."
+  },
+  "phLibraryResponseChanged": {
+    "message": "A Könyvtár válaszformátuma megváltozott és nem olvasható."
+  },
+  "phIndexRequestFailed": {
+    "message": "A Könyvtár indexkérése sikertelen ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "A megfigyelt Könyvtár-kérés már nem érvényes."
+  },
+  "phNoFilesSelected": {
+    "message": "Nincs kijelölt fájl."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "A Könyvtár-hozzáférés nem áll készen. Töltse újra a Könyvtár oldalát, majd próbálja újra."
+  },
+  "phCancelled": {
+    "message": "Megszakítva"
+  },
+  "phRetryLimitReached": {
+    "message": "Elérte az újrapróbálkozási korlátot."
+  },
+  "phLibraryAccessExpired": {
+    "message": "A Könyvtár-hozzáférés lejárt. Töltse újra az oldalt, majd próbálja újra."
+  },
+  "phDeleteFailedStatus": {
+    "message": "A törlés sikertelen ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "A törlés megerősítési adatfolyama túl korán véget ért."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "A(z) “$P1$” frissített indexet igényel.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "A(z) “$P1$” fájlmetaadatai hiányoznak. Frissítse az indexet.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "A(z) “$P1$” mappametaadatai hiányoznak. Frissítse az indexet.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Egy kijelölt fájlnak nincs fájlneve."
+  },
+  "previewLoading": {
+    "message": "Előnézet betöltése…"
+  },
+  "previewUnavailable": {
+    "message": "Az előnézet nem érhető el"
+  },
+  "previewUnavailableDescription": {
+    "message": "Ez a fájltípus itt nem tekinthető meg előnézetben. Ettől még letöltheti."
+  },
+  "downloadButton": {
+    "message": "Letöltés"
+  },
+  "phFileRequestFailed": {
+    "message": "A fájlkérés sikertelen ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Támogatás"
+  },
+  "supportTitle": {
+    "message": "A GPT Space Manager fejlesztésének támogatása"
+  },
+  "supportDescription": {
+    "message": "Ha a GPT Space Manager időt takarít meg, opcionálisan támogathatja a folyamatos fejlesztést és a jövőbeli fejlesztéseket."
+  },
+  "monthlySupport": {
+    "message": "Havi támogatás"
+  },
+  "monthlySupportDescription": {
+    "message": "A bankkártyás támogatást a Stripe kezeli egy új lapon."
+  },
+  "subscribeMonthly": {
+    "message": "Előfizetés · $P1$/hó",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Egyéni"
+  },
+  "chooseCustomAmount": {
+    "message": "Egyéni összeg választása"
+  },
+  "orDivider": {
+    "message": "vagy"
+  },
+  "cryptoSupport": {
+    "message": "Egyszeri kriptotámogatás"
+  },
+  "cryptoSupportDescription": {
+    "message": "Válasszon hálózatot, majd másolja ki a címet."
+  },
+  "networkLabel": {
+    "message": "Hálózat"
+  },
+  "copyAddress": {
+    "message": "Cím másolása"
+  },
+  "copied": {
+    "message": "Másolva"
+  },
+  "couldNotCopy": {
+    "message": "Nem sikerült másolni"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Ne jelenjen meg többé automatikusan"
+  },
+  "supportOptionalNote": {
+    "message": "A támogatás önkéntes, és nem old fel funkciókat."
+  },
+  "supportCheckoutFailed": {
+    "message": "Nem sikerült megnyitni a támogatási oldalt."
+  },
+  "projectFilesTitle": {
+    "message": "Projektfájlok"
+  },
+  "projectFilesSubtitle": {
+    "message": "Keress, szűrj, tekints meg, jelölj ki és törölj fájlokat ebből a projektből."
+  },
+  "searchProjectFiles": {
+    "message": "Keresés a projektfájlokban"
+  },
+  "projectFilesLoading": {
+    "message": "Projektfájlok betöltése…"
+  },
+  "projectFilesNoCache": {
+    "message": "Jelölj ki fájlokat az előnézethez vagy törléshez."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ projektfájl betöltve",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ fájlazonosító még betöltés alatt van · frissíts a fájlok törlése előtt",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Frissítés"
+  },
+  "projectNoFiles": {
+    "message": "Nincsenek projektfájlok"
+  },
+  "projectAccessLoading": {
+    "message": "A projekthez való hozzáférés még betöltés alatt van. Próbáld újra egy pillanat múlva; töltsd újra a projektoldalt, ha továbbra sem érhető el."
+  },
+  "projectFileIdsLoading": {
+    "message": "Néhány projektfájl-azonosító még betöltés alatt van. Frissíts és próbáld újra."
+  },
+  "projectUploadControlNotFound": {
+    "message": "A projekt feltöltési vezérlője nem található. Töltsd újra a projektoldalt."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ kijelölve. A törölt fájlok eltávolításra kerülnek ebből a projektből.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "A projekthez való hozzáférés még nem áll készen. Töltsd újra a projektoldalt, majd próbáld újra."
+  },
+  "phProjectIdMissing": {
+    "message": "Ez a ChatGPT-projekt nem azonosítható."
+  },
+  "phProjectFileMetadata": {
+    "message": "A(z) „$P1$” projektfájl-azonosítója hiányzik. Frissítsd a projektfájlokat.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "A tér szakaszai"
+  },
+  "tabSuggested": {
+    "message": "Javasolt"
+  },
+  "tabFavorites": {
+    "message": "Kedvencek"
+  },
+  "tabFolders": {
+    "message": "Mappák"
+  },
+  "tabImages": {
+    "message": "Képek"
+  },
+  "tabAll": {
+    "message": "Mind"
+  },
+  "newFolder": {
+    "message": "Új mappa"
+  },
+  "uploadFiles": {
+    "message": "Fájlok feltöltése"
+  },
+  "viewOptions": {
+    "message": "Nézetbeállítások"
+  },
+  "listView": {
+    "message": "Listanézet"
+  },
+  "gridView": {
+    "message": "Rácsnézet"
+  },
+  "sortBy": {
+    "message": "Rendezés alapja"
+  },
+  "sortDirection": {
+    "message": "Sorrend megfordítása"
+  },
+  "parentFolder": {
+    "message": "Szülőmappa"
+  },
+  "fileActions": {
+    "message": "Fájlműveletek"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Ez a művelet nem érhető el az aktuális nézetben."
+  },
+  "folderFilterLabel": {
+    "message": "Mappa"
+  },
+  "folderAllOption": {
+    "message": "Minden mappa"
+  },
+  "folderRootOption": {
+    "message": "Mappán kívül"
+  },
+  "folderUnknownOption": {
+    "message": "Ismeretlen mappa"
+  },
+  "nativeOnlyDelete": {
+    "message": "Válassz teljes törlési adatokkal rendelkező fájlokat."
+  },
+  "unstarButton": {
+    "message": "Eltávolítás a kedvencekből"
+  },
+  "openButton": {
+    "message": "Megnyitás"
+  },
+  "folderBusy": {
+    "message": "Feldolgozás…"
+  },
+  "nativeMoreOptions": {
+    "message": "További ChatGPT-műveletek"
+  },
+  "folderCreated": {
+    "message": "Mappa létrehozva"
+  },
+  "moveOnlyFiles": {
+    "message": "Válassz érvényes könyvtárazonosítóval rendelkező fájlokat. Ezzel a művelettel mappák nem helyezhetők át."
+  },
+  "moveNoFolders": {
+    "message": "Előbb hozz létre egy mappát, vagy frissítsd a könyvtárat."
+  },
+  "folderName": {
+    "message": "Mappa neve"
+  },
+  "moveLimit": {
+    "message": "Egyszerre legfeljebb 250 fájlt helyezz át."
+  },
+  "starButton": {
+    "message": "Hozzáadás a kedvencekhez"
+  },
+  "folderLocation": {
+    "message": "Hely"
+  },
+  "moveToFolder": {
+    "message": "Áthelyezés mappába"
+  },
+  "renameFolder": {
+    "message": "Mappa átnevezése"
+  },
+  "folderUpdated": {
+    "message": "Mappa frissítve"
+  },
+  "folderInvalidName": {
+    "message": "Válassz érvényes nevet perjelek nélkül."
+  },
+  "folderInvalidDestination": {
+    "message": "Válassz másik, ezen a mappán kívüli mappát."
+  },
+  "spaceTitle": {
+    "message": "Terek"
+  },
+  "spaceSubtitle": {
+    "message": "Fájljaid és műtermékeid egy helyen"
+  },
+  "spaceSearch": {
+    "message": "Fájlok és műtermékek keresése"
+  },
+  "spaceSections": {
+    "message": "A tér szakaszai"
+  },
+  "spaceCreateArtifact": {
+    "message": "Műtermék létrehozása"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Ez a művelet nem érhető el az aktuális nézetben."
+  },
+  "spaceMoreActions": {
+    "message": "További ChatGPT-műveletek"
+  },
+  "spaceScopeNote": {
+    "message": "A fájlok helyi gyorsítótárba kerülnek. A műtermékek kezeléséhez nyisd meg őket."
+  },
+  "spaceSectionAll": {
+    "message": "Mind"
+  },
+  "spaceSectionSuggested": {
+    "message": "Javasolt"
+  },
+  "spaceSectionPages": {
+    "message": "Oldalak"
+  },
+  "spaceSectionSlides": {
+    "message": "Diák"
+  },
+  "spaceSectionSheets": {
+    "message": "Táblázatok"
+  },
+  "spaceSectionImages": {
+    "message": "Képek"
+  },
+  "spaceSectionSites": {
+    "message": "Webhelyek"
+  },
+  "spaceSectionFavorites": {
+    "message": "Kedvencek"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Táblák"
+  },
+  "spaceSectionFiles": {
+    "message": "Fájlok"
+  },
+  "spaceSectionFolders": {
+    "message": "Mappák"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Műtermékek"
+  },
+  "spaceNoItems": {
+    "message": "Nincs egyező elem"
+  },
+  "sourceLabel": {
+    "message": "Forrás"
+  },
+  "sourceUploaded": {
+    "message": "Feltöltött"
+  },
+  "sourceGenerated": {
+    "message": "Generált"
+  },
+  "hideFolders": {
+    "message": "Mappák elrejtése"
+  },
+  "showFolders": {
+    "message": "Mappák megjelenítése"
+  },
+  "folderChecking": {
+    "message": "Mappák ellenőrzése…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Fizetési gyakoriság"
+  },
+  "oneTimeSupport": {
+    "message": "Egyszeri támogatás"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Fizess egyszer a Stripe-on keresztül kártyával vagy más elérhető módon. Nem jön létre előfizetés."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Az egyszeri Stripe-fizetés nincs beállítva. Fizetés nem indult."
+  },
+  "clearIndexHint": {
+    "message": "Csak a mentett listát töröld. A ChatGPT-fájljaid változatlanok maradnak."
+  },
+  "expandFolder": {
+    "message": "Kibontás"
+  },
+  "collapseFolder": {
+    "message": "Összecsukás"
+  },
+  "expandRecursive": {
+    "message": "Minden almappa kibontása"
+  },
+  "collapseRecursive": {
+    "message": "Minden almappa összecsukása"
+  },
+  "deleteFolder": {
+    "message": "Mappa törlése"
+  },
+  "deleteFolderWarning": {
+    "message": "Ez eltávolítja a mappát a ChatGPT-könyvtáradból. A fájlokat és almappákat is érintheti. A művelet nem vonható vissza."
+  },
+  "emptyFolder": {
+    "message": "Üres mappa"
+  },
+  "folderOperationFailed": {
+    "message": "A mappaművelet sikertelen."
+  },
+  "sourceVerifiedNote": {
+    "message": "Csak a ChatGPT forrásszűrőjével ellenőrzött fájlok jelennek meg. Más gyorsítótárazott fájlok besorolatlanok maradhatnak."
+  },
+  "reconnectExtension": {
+    "message": "A bővítmény frissült. Frissítsd ezt a ChatGPT-lapot az újracsatlakozáshoz."
+  },
+  "folderNotChecked": {
+    "message": "Még nincs ellenőrizve"
+  },
+  "folderContents": {
+    "message": "Elemek a mappában: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Áthelyezve: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Kihagyva: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Nem sikerült frissíteni a kedvencet."
+  },
+  "untitledArtifact": {
+    "message": "Névtelen"
+  },
+  "folderAllReady": {
+    "message": "Minden mappa naprakész"
+  },
+  "supportOneTimePay": {
+    "message": "Egyszeri fizetés · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnosztika"
+  },
+  "diagnosticsDescription": {
+    "message": "Rögzítse a hibát, ellenőrizze és küldje el a megtisztított jelentést. Jóváhagyás előtt nincs feltöltés."
+  },
+  "diagnosticsRecording": {
+    "message": "Rögzítés folyamatban"
+  },
+  "diagnosticsReady": {
+    "message": "A felvétel kész"
+  },
+  "diagnosticsIdle": {
+    "message": "Nincs rögzítés"
+  },
+  "diagnosticsRecord": {
+    "message": "Rögzítés"
+  },
+  "diagnosticsReport": {
+    "message": "Hiba bejelentése"
+  }
+}

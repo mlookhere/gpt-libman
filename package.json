@@ -1,0 +1,24 @@
+{
+  "name": "gpt-space-manager",
+  "version": "3.2.12",
+  "private": true,
+  "description": "Unified ChatGPT Spaces and Project Sources manager with indexed file organization and native artifact actions.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && webpack --config webpack.config.mjs --mode production && node scripts/copy-static.mjs && node scripts/build-diagnostics-relay.mjs && npm run validate:dist",
+    "dev": "node scripts/copy-static.mjs && webpack --config webpack.config.mjs --mode development --watch",
+    "clean": "node scripts/clean.mjs",
+    "validate:dist": "node scripts/validate-build.mjs",
+    "build:compact": "npm run typecheck && node scripts/build-bundles.mjs && node scripts/compact-bundles.mjs && node scripts/copy-static.mjs && node scripts/build-diagnostics-relay.mjs && npm run validate:dist"
+  },
+  "devDependencies": {
+    "ts-loader": "^9.6.2",
+    "typescript": "^5.9.3",
+    "webpack": "^5.109.2",
+    "webpack-cli": "^7.2.1",
+    "minimizer-webpack-plugin": "^5.6.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

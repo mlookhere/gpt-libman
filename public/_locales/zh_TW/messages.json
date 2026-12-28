@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "透過持久索引、搜尋、篩選、批次選取與並行刪除，更快速地管理 ChatGPT 資料庫。"
+  },
+  "actionTitle": {
+    "message": "切換 GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "資料庫"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "已建立索引的 ChatGPT 資料庫"
+  },
+  "searchIndexedFiles": {
+    "message": "搜尋已建立索引的檔案"
+  },
+  "clearSearch": {
+    "message": "清除搜尋"
+  },
+  "newButton": {
+    "message": "新增"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "viewButton": {
+    "message": "檢視"
+  },
+  "detailsButton": {
+    "message": "詳細資料"
+  },
+  "noIndexYet": {
+    "message": "尚無索引"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "只需建立一次索引，即可在本機瀏覽所有檔案。"
+  },
+  "clearIndexButton": {
+    "message": "清除索引"
+  },
+  "fullSyncButton": {
+    "message": "完整同步"
+  },
+  "indexLibraryButton": {
+    "message": "建立資料庫索引"
+  },
+  "fileTypeFilters": {
+    "message": "檔案類型篩選器"
+  },
+  "selectVisibleFiles": {
+    "message": "選取可見檔案"
+  },
+  "columnName": {
+    "message": "名稱"
+  },
+  "columnType": {
+    "message": "類型"
+  },
+  "columnModified": {
+    "message": "修改時間"
+  },
+  "columnSize": {
+    "message": "大小"
+  },
+  "clearSelectionButton": {
+    "message": "清除"
+  },
+  "deleteButton": {
+    "message": "刪除"
+  },
+  "libraryAccessLoading": {
+    "message": "資料庫存取權仍在載入。請稍後再試；如果持續無法使用，請重新載入頁面。"
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "無法儲存索引批次。"
+  },
+  "addedNewFile": {
+    "message": "已新增 $P1$ 個檔案。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "已新增 $P1$ 個檔案。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "找不到新檔案。"
+  },
+  "fullSyncComplete": {
+    "message": "完整同步完成 · 已快取 $P1$ 個檔案。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "同步已停止。"
+  },
+  "syncCouldNotContinue": {
+    "message": "無法繼續同步。"
+  },
+  "localIndexCleared": {
+    "message": "本機索引已清除。"
+  },
+  "deleteFailed": {
+    "message": "刪除失敗。"
+  },
+  "fileRemoved": {
+    "message": "已移除 $P1$ 個檔案。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "已移除 $P1$ 個檔案。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "要刪除 $P1$ 個檔案嗎？",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "要刪除 $P1$ 個檔案嗎？",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "已選取 $P1$ 個。刪除的檔案會從此資料庫移除。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "另外 $P1$ 個",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "取消"
+  },
+  "deleteCount": {
+    "message": "刪除 $P1$ 個",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "完成 · $P1$ 個失敗",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "正在刪除 $P1$ 個檔案",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "正在刪除 $P1$ 個檔案",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "總計 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "已完成 $P1$/$P2$ · $P3$ 個進行中",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "已完成"
+  },
+  "statusDeleted": {
+    "message": "已刪除"
+  },
+  "statusAlreadyGone": {
+    "message": "已不存在"
+  },
+  "statusFailed": {
+    "message": "失敗"
+  },
+  "doneButton": {
+    "message": "完成"
+  },
+  "hideButton": {
+    "message": "隱藏"
+  },
+  "closeButton": {
+    "message": "關閉"
+  },
+  "preparingRequests": {
+    "message": "正在準備要求…"
+  },
+  "attemptNumber": {
+    "message": "第 $P1$ 次嘗試",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "並行刪除"
+  },
+  "parallelDeletesDescription": {
+    "message": "可同時執行的檔案刪除要求數量。"
+  },
+  "retries": {
+    "message": "重試"
+  },
+  "retriesDescription": {
+    "message": "針對暫時性的網路、速率限制與伺服器錯誤重試。"
+  },
+  "rowsPerPage": {
+    "message": "每頁列數"
+  },
+  "rowsPerPageDescription": {
+    "message": "只控制本機表格呈現；完整索引會保留在快取中。"
+  },
+  "syncAutomatically": {
+    "message": "自動同步"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "立即顯示已儲存的索引，並在開啟資料庫時檢查最新頁面中的新檔案。"
+  },
+  "saveButton": {
+    "message": "儲存"
+  },
+  "couldNotSaveSettings": {
+    "message": "無法儲存設定。"
+  },
+  "settingsSaved": {
+    "message": "設定已儲存。"
+  },
+  "checkingForNewFiles": {
+    "message": "正在檢查新檔案"
+  },
+  "syncingFullLibrary": {
+    "message": "正在同步完整資料庫"
+  },
+  "serverStatus": {
+    "message": "伺服器 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "網路中斷"
+  },
+  "indexRetryMeta": {
+    "message": "第 $P1$ 頁 · $P2$ · 重試 $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "第 $P1$ 頁 · $P2$ 個新檔案 · 已快取 $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "第 $P1$ 頁 · 已快取 $P2$ · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "停止"
+  },
+  "filesCached": {
+    "message": "已快取 $P1$ 個檔案",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "同步中斷"
+  },
+  "quickSync": {
+    "message": "快速同步"
+  },
+  "fullSync": {
+    "message": "完整同步"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ 在自動重試後停止。已儲存的索引仍可使用。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "自動重試後仍無法建立資料庫索引。請再試一次。"
+  },
+  "retrySyncButton": {
+    "message": "重試同步"
+  },
+  "continueFullSyncButton": {
+    "message": "繼續完整同步"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · 同步於 $P2$ · 完整同步 $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · 同步於 $P2$ · 完整同步尚未完成",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "立即同步"
+  },
+  "completeIndexButton": {
+    "message": "完成索引"
+  },
+  "noIndexDescription": {
+    "message": "只需建立一次索引。之後會立即顯示已儲存的清單，而快速同步只會檢查新檔案。"
+  },
+  "filterAll": {
+    "message": "全部"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "圖片"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "文件"
+  },
+  "filterSpreadsheets": {
+    "message": "試算表"
+  },
+  "filterPresentations": {
+    "message": "簡報"
+  },
+  "filterArchives": {
+    "message": "封存檔"
+  },
+  "filterCode": {
+    "message": "程式碼"
+  },
+  "filterAudio": {
+    "message": "音訊"
+  },
+  "filterVideo": {
+    "message": "影片"
+  },
+  "filterOther": {
+    "message": "其他"
+  },
+  "noMatchingFiles": {
+    "message": "沒有相符的檔案"
+  },
+  "indexYourLibrary": {
+    "message": "建立資料庫索引"
+  },
+  "tryAnotherSearch": {
+    "message": "請嘗試其他搜尋條件或檔案類型。"
+  },
+  "indexExplanation": {
+    "message": "索引會透過游標 API 讀取完整資料庫，並將中繼資料保存在本機以便快速篩選。"
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$，共 $P3$ 個",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "上一頁"
+  },
+  "pagerPage": {
+    "message": "第 $P1$ 頁，共 $P2$ 頁",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "下一頁"
+  },
+  "fileSelected": {
+    "message": "已選取 $P1$ 個檔案",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "已選取 $P1$ 個檔案",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "刪除完成 · $P1$ 個失敗",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ 個完成 · $P2$ 個進行中",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "圖片"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "文件"
+  },
+  "typeSheet": {
+    "message": "試算表"
+  },
+  "typeSlides": {
+    "message": "投影片"
+  },
+  "typeArchive": {
+    "message": "封存檔"
+  },
+  "typeCode": {
+    "message": "程式碼"
+  },
+  "typeAudio": {
+    "message": "音訊"
+  },
+  "typeVideo": {
+    "message": "影片"
+  },
+  "fileGeneric": {
+    "message": "檔案"
+  },
+  "uploadControlNotFound": {
+    "message": "找不到上傳控制項。請重新載入資料庫頁面。"
+  },
+  "justNow": {
+    "message": "剛剛"
+  },
+  "deleteStateStarting": {
+    "message": "正在開始"
+  },
+  "deleteStateDeleting": {
+    "message": "正在刪除"
+  },
+  "deleteStateMoving": {
+    "message": "正在移至垃圾桶"
+  },
+  "deleteStateFinalizing": {
+    "message": "正在完成"
+  },
+  "deleteStateRetrying": {
+    "message": "正在重試"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "資料庫存取尚未準備好。請重新載入一次資料庫頁面，然後再試。"
+  },
+  "phLibraryResponseChanged": {
+    "message": "資料庫回應格式已變更，因此無法讀取。"
+  },
+  "phIndexRequestFailed": {
+    "message": "資料庫索引要求失敗（$P1$）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "偵測到的資料庫要求已不再有效。"
+  },
+  "phNoFilesSelected": {
+    "message": "未選取任何檔案。"
+  },
+  "phLibraryAccessNotReady": {
+    "message": "資料庫存取尚未準備好。請重新載入資料庫頁面並重試。"
+  },
+  "phCancelled": {
+    "message": "已取消"
+  },
+  "phRetryLimitReached": {
+    "message": "已達重試上限。"
+  },
+  "phLibraryAccessExpired": {
+    "message": "資料庫存取已過期。請重新載入頁面並重試。"
+  },
+  "phDeleteFailedStatus": {
+    "message": "刪除失敗（$P1$）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "刪除確認串流提早結束。"
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "「$P1$」需要重新整理索引。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "「$P1$」缺少檔案中繼資料。請重新整理索引。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "「$P1$」缺少資料夾中繼資料。請重新整理索引。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "選取的檔案沒有檔名。"
+  },
+  "previewLoading": {
+    "message": "正在載入預覽…"
+  },
+  "previewUnavailable": {
+    "message": "無法預覽"
+  },
+  "previewUnavailableDescription": {
+    "message": "此檔案類型無法在這裡預覽，但你仍可以下載它。"
+  },
+  "downloadButton": {
+    "message": "下載"
+  },
+  "phFileRequestFailed": {
+    "message": "檔案要求失敗（$P1$）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "支持"
+  },
+  "supportTitle": {
+    "message": "支持 GPT Space Manager 的開發"
+  },
+  "supportDescription": {
+    "message": "如果 GPT Space Manager 為你節省了時間，你可以自願支持持續開發與未來改進。"
+  },
+  "monthlySupport": {
+    "message": "每月支持"
+  },
+  "monthlySupportDescription": {
+    "message": "信用卡支持由 Stripe 在新分頁中處理。"
+  },
+  "subscribeMonthly": {
+    "message": "訂閱 · $P1$/月",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "自訂"
+  },
+  "chooseCustomAmount": {
+    "message": "選擇自訂金額"
+  },
+  "orDivider": {
+    "message": "或"
+  },
+  "cryptoSupport": {
+    "message": "一次性加密貨幣支持"
+  },
+  "cryptoSupportDescription": {
+    "message": "選擇網路，然後複製地址。"
+  },
+  "networkLabel": {
+    "message": "網路"
+  },
+  "copyAddress": {
+    "message": "複製地址"
+  },
+  "copied": {
+    "message": "已複製"
+  },
+  "couldNotCopy": {
+    "message": "無法複製"
+  },
+  "dontShowSupportPrompt": {
+    "message": "之後不要再自動顯示"
+  },
+  "supportOptionalNote": {
+    "message": "支持完全自願，不會解鎖任何功能。"
+  },
+  "supportCheckoutFailed": {
+    "message": "無法開啟支持頁面。"
+  },
+  "projectFilesTitle": {
+    "message": "專案檔案"
+  },
+  "projectFilesSubtitle": {
+    "message": "搜尋、篩選、預覽、選取及刪除此專案中的檔案。"
+  },
+  "searchProjectFiles": {
+    "message": "搜尋專案檔案"
+  },
+  "projectFilesLoading": {
+    "message": "正在載入專案檔案…"
+  },
+  "projectFilesNoCache": {
+    "message": "選取要預覽或刪除的檔案。"
+  },
+  "projectFilesLoaded": {
+    "message": "已載入 $P1$ 個專案檔案",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "仍有 $P1$ 個檔案 ID 正在載入 · 刪除這些檔案前請重新整理",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "重新整理"
+  },
+  "projectNoFiles": {
+    "message": "沒有專案檔案"
+  },
+  "projectAccessLoading": {
+    "message": "專案存取權限仍在載入。請稍後再試；若仍無法使用，請重新載入專案頁面。"
+  },
+  "projectFileIdsLoading": {
+    "message": "部分專案檔案 ID 仍在載入。請重新整理後再試。"
+  },
+  "projectUploadControlNotFound": {
+    "message": "找不到專案上傳控制項。請重新載入專案頁面。"
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "已選取 $P1$ 個。刪除的檔案將從此專案中移除。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "專案存取尚未就緒。請重新載入專案頁面並再試一次。"
+  },
+  "phProjectIdMissing": {
+    "message": "無法識別此 ChatGPT 專案。"
+  },
+  "phProjectFileMetadata": {
+    "message": "「$P1$」缺少專案檔案 ID。請重新整理專案檔案。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "空間區段"
+  },
+  "tabSuggested": {
+    "message": "建議"
+  },
+  "tabFavorites": {
+    "message": "最愛"
+  },
+  "tabFolders": {
+    "message": "資料夾"
+  },
+  "tabImages": {
+    "message": "圖片"
+  },
+  "tabAll": {
+    "message": "全部"
+  },
+  "newFolder": {
+    "message": "新增資料夾"
+  },
+  "uploadFiles": {
+    "message": "上傳檔案"
+  },
+  "viewOptions": {
+    "message": "檢視選項"
+  },
+  "listView": {
+    "message": "清單檢視"
+  },
+  "gridView": {
+    "message": "格狀檢視"
+  },
+  "sortBy": {
+    "message": "排序依據"
+  },
+  "sortDirection": {
+    "message": "反向排序"
+  },
+  "parentFolder": {
+    "message": "上層資料夾"
+  },
+  "fileActions": {
+    "message": "檔案操作"
+  },
+  "nativeControlsUnavailable": {
+    "message": "目前檢視不支援此操作。"
+  },
+  "folderFilterLabel": {
+    "message": "資料夾"
+  },
+  "folderAllOption": {
+    "message": "所有資料夾"
+  },
+  "folderRootOption": {
+    "message": "不在資料夾中"
+  },
+  "folderUnknownOption": {
+    "message": "未知資料夾"
+  },
+  "nativeOnlyDelete": {
+    "message": "選取具有完整刪除資訊的檔案。"
+  },
+  "unstarButton": {
+    "message": "取消最愛"
+  },
+  "openButton": {
+    "message": "開啟"
+  },
+  "folderBusy": {
+    "message": "處理中…"
+  },
+  "nativeMoreOptions": {
+    "message": "更多 ChatGPT 操作"
+  },
+  "folderCreated": {
+    "message": "已建立資料夾"
+  },
+  "moveOnlyFiles": {
+    "message": "選取具有有效資料庫 ID 的檔案。此操作無法移動資料夾。"
+  },
+  "moveNoFolders": {
+    "message": "請先建立資料夾或重新整理資料庫。"
+  },
+  "folderName": {
+    "message": "資料夾名稱"
+  },
+  "moveLimit": {
+    "message": "每次最多移動 250 個檔案。"
+  },
+  "starButton": {
+    "message": "加入最愛"
+  },
+  "folderLocation": {
+    "message": "位置"
+  },
+  "moveToFolder": {
+    "message": "移動到資料夾"
+  },
+  "renameFolder": {
+    "message": "重新命名資料夾"
+  },
+  "folderUpdated": {
+    "message": "已更新資料夾"
+  },
+  "folderInvalidName": {
+    "message": "請選擇不含斜線的有效名稱。"
+  },
+  "folderInvalidDestination": {
+    "message": "請選擇此資料夾之外的其他資料夾。"
+  },
+  "spaceTitle": {
+    "message": "空間"
+  },
+  "spaceSubtitle": {
+    "message": "在同一處管理您的檔案和作品"
+  },
+  "spaceSearch": {
+    "message": "搜尋檔案和作品"
+  },
+  "spaceSections": {
+    "message": "空間區段"
+  },
+  "spaceCreateArtifact": {
+    "message": "建立作品"
+  },
+  "spaceNativeUnavailable": {
+    "message": "目前檢視不支援此操作。"
+  },
+  "spaceMoreActions": {
+    "message": "更多 ChatGPT 操作"
+  },
+  "spaceScopeNote": {
+    "message": "檔案快取於本機。開啟作品即可管理。"
+  },
+  "spaceSectionAll": {
+    "message": "全部"
+  },
+  "spaceSectionSuggested": {
+    "message": "建議"
+  },
+  "spaceSectionPages": {
+    "message": "頁面"
+  },
+  "spaceSectionSlides": {
+    "message": "投影片"
+  },
+  "spaceSectionSheets": {
+    "message": "試算表"
+  },
+  "spaceSectionImages": {
+    "message": "圖片"
+  },
+  "spaceSectionSites": {
+    "message": "網站"
+  },
+  "spaceSectionFavorites": {
+    "message": "最愛"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "白板"
+  },
+  "spaceSectionFiles": {
+    "message": "檔案"
+  },
+  "spaceSectionFolders": {
+    "message": "資料夾"
+  },
+  "spaceSectionArtifacts": {
+    "message": "作品"
+  },
+  "spaceNoItems": {
+    "message": "沒有相符的項目"
+  },
+  "sourceLabel": {
+    "message": "來源"
+  },
+  "sourceUploaded": {
+    "message": "已上傳"
+  },
+  "sourceGenerated": {
+    "message": "已產生"
+  },
+  "hideFolders": {
+    "message": "隱藏資料夾"
+  },
+  "showFolders": {
+    "message": "顯示資料夾"
+  },
+  "folderChecking": {
+    "message": "正在檢查資料夾…"
+  },
+  "supportPaymentFrequency": {
+    "message": "付款頻率"
+  },
+  "oneTimeSupport": {
+    "message": "單次支持"
+  },
+  "oneTimeSupportDescription": {
+    "message": "透過 Stripe 使用信用卡或其他可用方式付款一次。不會建立訂閱。"
+  },
+  "supportOneTimeNotReady": {
+    "message": "尚未設定 Stripe 單次付款。未啟動任何付款。"
+  },
+  "clearIndexHint": {
+    "message": "僅清除已儲存的清單。您的 ChatGPT 檔案不會變更。"
+  },
+  "expandFolder": {
+    "message": "展開"
+  },
+  "collapseFolder": {
+    "message": "收合"
+  },
+  "expandRecursive": {
+    "message": "展開所有子資料夾"
+  },
+  "collapseRecursive": {
+    "message": "收合所有子資料夾"
+  },
+  "deleteFolder": {
+    "message": "刪除資料夾"
+  },
+  "deleteFolderWarning": {
+    "message": "此操作會從您的 ChatGPT 資料庫中刪除資料夾。檔案和子資料夾也可能受到影響。此操作無法復原。"
+  },
+  "emptyFolder": {
+    "message": "空資料夾"
+  },
+  "folderOperationFailed": {
+    "message": "資料夾操作失敗。"
+  },
+  "sourceVerifiedNote": {
+    "message": "僅顯示經 ChatGPT 來源篩選器驗證的檔案。其他快取檔案可能尚未分類。"
+  },
+  "reconnectExtension": {
+    "message": "擴充功能已更新。請重新整理此 ChatGPT 分頁以重新連線。"
+  },
+  "folderNotChecked": {
+    "message": "尚未檢查"
+  },
+  "folderContents": {
+    "message": "資料夾內的項目：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "已移動：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "已略過：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "無法更新最愛。"
+  },
+  "untitledArtifact": {
+    "message": "無標題"
+  },
+  "folderAllReady": {
+    "message": "所有資料夾均已更新"
+  },
+  "supportOneTimePay": {
+    "message": "付款一次 · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "診斷"
+  },
+  "diagnosticsDescription": {
+    "message": "記錄問題，檢查並提交已移除敏感資訊的報告。確認前不會上傳。"
+  },
+  "diagnosticsRecording": {
+    "message": "正在記錄"
+  },
+  "diagnosticsReady": {
+    "message": "記錄已就緒"
+  },
+  "diagnosticsIdle": {
+    "message": "未記錄"
+  },
+  "diagnosticsRecord": {
+    "message": "記錄"
+  },
+  "diagnosticsReport": {
+    "message": "回報問題"
+  }
+}

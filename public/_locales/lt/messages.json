@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Tvarkykite „ChatGPT“ biblioteką greičiau naudodami nuolatinį indeksavimą, paiešką, filtrus, masinį pasirinkimą ir lygiagretų trynimą."
+  },
+  "actionTitle": {
+    "message": "Perjungti GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Biblioteka"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Indeksuota „ChatGPT“ biblioteka"
+  },
+  "searchIndexedFiles": {
+    "message": "Ieškoti indeksuotų failų"
+  },
+  "clearSearch": {
+    "message": "Išvalyti paiešką"
+  },
+  "newButton": {
+    "message": "Naujas"
+  },
+  "settingsTitle": {
+    "message": "Nustatymai"
+  },
+  "viewButton": {
+    "message": "Peržiūrėti"
+  },
+  "detailsButton": {
+    "message": "Išsami informacija"
+  },
+  "noIndexYet": {
+    "message": "Indekso dar nėra"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indeksuokite vieną kartą, kad galėtumėte vietoje naršyti visus failus."
+  },
+  "clearIndexButton": {
+    "message": "Išvalyti indeksą"
+  },
+  "fullSyncButton": {
+    "message": "Visas sinchronizavimas"
+  },
+  "indexLibraryButton": {
+    "message": "Indeksuoti biblioteką"
+  },
+  "fileTypeFilters": {
+    "message": "Failų tipų filtrai"
+  },
+  "selectVisibleFiles": {
+    "message": "Pasirinkti matomus failus"
+  },
+  "columnName": {
+    "message": "Pavadinimas"
+  },
+  "columnType": {
+    "message": "Tipas"
+  },
+  "columnModified": {
+    "message": "Pakeista"
+  },
+  "columnSize": {
+    "message": "Dydis"
+  },
+  "clearSelectionButton": {
+    "message": "Išvalyti"
+  },
+  "deleteButton": {
+    "message": "Ištrinti"
+  },
+  "libraryAccessLoading": {
+    "message": "Prieiga prie bibliotekos vis dar įkeliama. Netrukus bandykite dar kartą; jei ji lieka nepasiekiama, įkelkite puslapį iš naujo."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Nepavyko išsaugoti indekso paketo."
+  },
+  "addedNewFile": {
+    "message": "Pridėtas $P1$ naujas failas.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Pridėta $P1$ naujų failų.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Naujų failų nerasta."
+  },
+  "fullSyncComplete": {
+    "message": "Visas sinchronizavimas baigtas · talpykloje $P1$ failų.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Sinchronizavimas sustabdytas."
+  },
+  "syncCouldNotContinue": {
+    "message": "Sinchronizavimo tęsti nepavyko."
+  },
+  "localIndexCleared": {
+    "message": "Vietinis indeksas išvalytas."
+  },
+  "deleteFailed": {
+    "message": "Ištrinti nepavyko."
+  },
+  "fileRemoved": {
+    "message": "Pašalintas $P1$ failas.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "Pašalinta $P1$ failų.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Ištrinti $P1$ failą?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Ištrinti $P1$ failų?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "Pasirinkta: $P1$. Ištrinti failai pašalinami iš šios bibliotekos.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ daugiau",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Atšaukti"
+  },
+  "deleteCount": {
+    "message": "Ištrinti $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Baigta, nepavyko: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Trinamas $P1$ failas",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Trinama $P1$ failų",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "Iš viso $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "Baigta $P1$ iš $P2$ · aktyvūs: $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "baigta"
+  },
+  "statusDeleted": {
+    "message": "ištrinta"
+  },
+  "statusAlreadyGone": {
+    "message": "jau nebėra"
+  },
+  "statusFailed": {
+    "message": "nepavyko"
+  },
+  "doneButton": {
+    "message": "Atlikta"
+  },
+  "hideButton": {
+    "message": "Slėpti"
+  },
+  "closeButton": {
+    "message": "Uždaryti"
+  },
+  "preparingRequests": {
+    "message": "Ruošiamos užklausos…"
+  },
+  "attemptNumber": {
+    "message": "bandymas $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Lygiagretūs trynimai"
+  },
+  "parallelDeletesDescription": {
+    "message": "Kiek failų trynimo užklausų gali veikti vienu metu."
+  },
+  "retries": {
+    "message": "Pakartotiniai bandymai"
+  },
+  "retriesDescription": {
+    "message": "Pakartokite dėl laikinų tinklo, dažnio ribojimo ir serverio klaidų."
+  },
+  "rowsPerPage": {
+    "message": "Eilučių puslapyje"
+  },
+  "rowsPerPageDescription": {
+    "message": "Valdo tik vietinį lentelės atvaizdavimą; visas indeksas lieka talpykloje."
+  },
+  "syncAutomatically": {
+    "message": "Sinchronizuoti automatiškai"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Iškart parodykite išsaugotą indeksą, tada atidarius biblioteką patikrinkite naujausius puslapius dėl naujų failų."
+  },
+  "saveButton": {
+    "message": "Išsaugoti"
+  },
+  "couldNotSaveSettings": {
+    "message": "Nepavyko išsaugoti nustatymų."
+  },
+  "settingsSaved": {
+    "message": "Nustatymai išsaugoti."
+  },
+  "checkingForNewFiles": {
+    "message": "Tikrinami nauji failai"
+  },
+  "syncingFullLibrary": {
+    "message": "Sinchronizuojama visa biblioteka"
+  },
+  "serverStatus": {
+    "message": "serveris $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "tinklo sutrikimas"
+  },
+  "indexRetryMeta": {
+    "message": "Puslapis $P1$ · $P2$ · kartojama $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Puslapis $P1$ · $P2$ nauji · $P3$ talpykloje",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Puslapis $P1$ · $P2$ talpykloje · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Sustabdyti"
+  },
+  "filesCached": {
+    "message": "Talpykloje $P1$ failų",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Sinchronizavimas nutrūko"
+  },
+  "quickSync": {
+    "message": "Greitas sinchronizavimas"
+  },
+  "fullSync": {
+    "message": "Visas sinchronizavimas"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ sustojo po automatinių pakartojimų. Išsaugotas indeksas vis dar pasiekiamas.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Po automatinių pakartojimų bibliotekos indeksuoti nepavyko. Bandykite dar kartą."
+  },
+  "retrySyncButton": {
+    "message": "Kartoti sinchronizavimą"
+  },
+  "continueFullSyncButton": {
+    "message": "Tęsti visą sinchronizavimą"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · sinchronizuota $P2$ · visas sinchronizavimas $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · sinchronizuota $P2$ · visas sinchronizavimas nebaigtas",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Sinchronizuoti dabar"
+  },
+  "completeIndexButton": {
+    "message": "Užbaigti indeksą"
+  },
+  "noIndexDescription": {
+    "message": "Indeksuokite vieną kartą. Tada išsaugotas sąrašas pasirodo iškart, o greitas sinchronizavimas tikrina tik naujus failus."
+  },
+  "filterAll": {
+    "message": "Visi"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Vaizdai"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "Dokumentai"
+  },
+  "filterSpreadsheets": {
+    "message": "Skaičiuoklės"
+  },
+  "filterPresentations": {
+    "message": "Pateiktys"
+  },
+  "filterArchives": {
+    "message": "Archyvai"
+  },
+  "filterCode": {
+    "message": "Kodas"
+  },
+  "filterAudio": {
+    "message": "Garsas"
+  },
+  "filterVideo": {
+    "message": "Vaizdo įrašai"
+  },
+  "filterOther": {
+    "message": "Kita"
+  },
+  "noMatchingFiles": {
+    "message": "Atitinkančių failų nėra"
+  },
+  "indexYourLibrary": {
+    "message": "Indeksuokite savo biblioteką"
+  },
+  "tryAnotherSearch": {
+    "message": "Išbandykite kitą paiešką ar failo tipą."
+  },
+  "indexExplanation": {
+    "message": "Indeksas nuskaito visą biblioteką per žymeklio API ir saugo metaduomenis vietoje, kad būtų galima greitai filtruoti."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ iš $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Ankstesnis"
+  },
+  "pagerPage": {
+    "message": "Puslapis $P1$ iš $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Kitas"
+  },
+  "fileSelected": {
+    "message": "Pasirinktas $P1$ failas",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "Pasirinkta $P1$ failų",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Trynimas baigtas · $P1$ nepavyko",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ baigta · $P2$ aktyvūs",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Vaizdas"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Dokumentas"
+  },
+  "typeSheet": {
+    "message": "Lapas"
+  },
+  "typeSlides": {
+    "message": "Skaidrės"
+  },
+  "typeArchive": {
+    "message": "Archyvas"
+  },
+  "typeCode": {
+    "message": "Kodas"
+  },
+  "typeAudio": {
+    "message": "Garsas"
+  },
+  "typeVideo": {
+    "message": "Vaizdo įrašas"
+  },
+  "fileGeneric": {
+    "message": "Failas"
+  },
+  "uploadControlNotFound": {
+    "message": "Įkėlimo valdiklis nerastas. Įkelkite bibliotekos puslapį iš naujo."
+  },
+  "justNow": {
+    "message": "ką tik"
+  },
+  "deleteStateStarting": {
+    "message": "Pradedama"
+  },
+  "deleteStateDeleting": {
+    "message": "Trinama"
+  },
+  "deleteStateMoving": {
+    "message": "Perkeliama į šiukšlinę"
+  },
+  "deleteStateFinalizing": {
+    "message": "Baigiama"
+  },
+  "deleteStateRetrying": {
+    "message": "Bandoma dar kartą"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Prieiga prie bibliotekos dar neparuošta. Vieną kartą įkelkite bibliotekos puslapį iš naujo ir bandykite dar kartą."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Bibliotekos atsakymo formatas pasikeitė ir jo nepavyko perskaityti."
+  },
+  "phIndexRequestFailed": {
+    "message": "Bibliotekos indekso užklausa nepavyko ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Stebėta bibliotekos užklausa nebegalioja."
+  },
+  "phNoFilesSelected": {
+    "message": "Failai nepasirinkti."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Prieiga prie bibliotekos neparuošta. Įkelkite bibliotekos puslapį iš naujo ir bandykite dar kartą."
+  },
+  "phCancelled": {
+    "message": "Atšaukta"
+  },
+  "phRetryLimitReached": {
+    "message": "Pasiektas pakartojimų limitas."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Prieiga prie bibliotekos nebegalioja. Įkelkite puslapį iš naujo ir bandykite dar kartą."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Ištrinti nepavyko ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Trynimo patvirtinimo srautas baigėsi per anksti."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "„$P1$“ reikia atnaujinto indekso.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "„$P1$“ trūksta failo metaduomenų. Atnaujinkite indeksą.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "„$P1$“ trūksta aplanko metaduomenų. Atnaujinkite indeksą.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Pasirinktas failas neturi failo pavadinimo."
+  },
+  "previewLoading": {
+    "message": "Įkeliama peržiūra…"
+  },
+  "previewUnavailable": {
+    "message": "Peržiūra nepasiekiama"
+  },
+  "previewUnavailableDescription": {
+    "message": "Šio tipo failo čia peržiūrėti negalima. Vis tiek galite jį atsisiųsti."
+  },
+  "downloadButton": {
+    "message": "Atsisiųsti"
+  },
+  "phFileRequestFailed": {
+    "message": "Failo užklausa nepavyko ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Paremti"
+  },
+  "supportTitle": {
+    "message": "Paremkite GPT Space Manager kūrimą"
+  },
+  "supportDescription": {
+    "message": "Jei GPT Space Manager taupo jūsų laiką, galite savanoriškai paremti tolesnį kūrimą ir būsimus patobulinimus."
+  },
+  "monthlySupport": {
+    "message": "Mėnesinė parama"
+  },
+  "monthlySupportDescription": {
+    "message": "Parama kortele apdorojama per Stripe naujame skirtuke."
+  },
+  "subscribeMonthly": {
+    "message": "Prenumeruoti · $P1$/mėn.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Pasirinktinė"
+  },
+  "chooseCustomAmount": {
+    "message": "Pasirinkti norimą sumą"
+  },
+  "orDivider": {
+    "message": "arba"
+  },
+  "cryptoSupport": {
+    "message": "Vienkartinė parama kriptovaliuta"
+  },
+  "cryptoSupportDescription": {
+    "message": "Pasirinkite tinklą, tada nukopijuokite adresą."
+  },
+  "networkLabel": {
+    "message": "Tinklas"
+  },
+  "copyAddress": {
+    "message": "Kopijuoti adresą"
+  },
+  "copied": {
+    "message": "Nukopijuota"
+  },
+  "couldNotCopy": {
+    "message": "Nepavyko nukopijuoti"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Daugiau nerodyti automatiškai"
+  },
+  "supportOptionalNote": {
+    "message": "Parama neprivaloma ir neatrakina funkcijų."
+  },
+  "supportCheckoutFailed": {
+    "message": "Nepavyko atidaryti paramos puslapio."
+  },
+  "projectFilesTitle": {
+    "message": "Projekto failai"
+  },
+  "projectFilesSubtitle": {
+    "message": "Ieškokite, filtruokite, peržiūrėkite, pasirinkite ir trinkite šio projekto failus."
+  },
+  "searchProjectFiles": {
+    "message": "Ieškoti projekto failų"
+  },
+  "projectFilesLoading": {
+    "message": "Įkeliami projekto failai…"
+  },
+  "projectFilesNoCache": {
+    "message": "Pasirinkite failus peržiūrai arba trynimui."
+  },
+  "projectFilesLoaded": {
+    "message": "Įkelta projekto failų: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ failų identifikatorių vis dar įkeliami · atnaujinkite prieš trindami šiuos failus",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Atnaujinti"
+  },
+  "projectNoFiles": {
+    "message": "Projekto failų nėra"
+  },
+  "projectAccessLoading": {
+    "message": "Prieiga prie projekto vis dar įkeliama. Netrukus bandykite dar kartą; jei ji vis dar nepasiekiama, iš naujo įkelkite projekto puslapį."
+  },
+  "projectFileIdsLoading": {
+    "message": "Kai kurie projekto failų identifikatoriai vis dar įkeliami. Atnaujinkite ir bandykite dar kartą."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Projekto įkėlimo valdiklis nerastas. Iš naujo įkelkite projekto puslapį."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "Pasirinkta: $P1$. Ištrinti failai pašalinami iš šio projekto.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Prieiga prie projekto dar neparuošta. Iš naujo įkelkite projekto puslapį ir bandykite dar kartą."
+  },
+  "phProjectIdMissing": {
+    "message": "Nepavyko nustatyti šio ChatGPT projekto."
+  },
+  "phProjectFileMetadata": {
+    "message": "Failui „$P1$“ trūksta projekto failo identifikatoriaus. Atnaujinkite projekto failus.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Erdvės skyriai"
+  },
+  "tabSuggested": {
+    "message": "Siūlomi"
+  },
+  "tabFavorites": {
+    "message": "Mėgstamiausi"
+  },
+  "tabFolders": {
+    "message": "Aplankai"
+  },
+  "tabImages": {
+    "message": "Vaizdai"
+  },
+  "tabAll": {
+    "message": "Visi"
+  },
+  "newFolder": {
+    "message": "Naujas aplankas"
+  },
+  "uploadFiles": {
+    "message": "Įkelti failus"
+  },
+  "viewOptions": {
+    "message": "Rodinio parinktys"
+  },
+  "listView": {
+    "message": "Sąrašo rodinys"
+  },
+  "gridView": {
+    "message": "Tinklelio rodinys"
+  },
+  "sortBy": {
+    "message": "Rikiuoti pagal"
+  },
+  "sortDirection": {
+    "message": "Atvirkštinė tvarka"
+  },
+  "parentFolder": {
+    "message": "Pirminis aplankas"
+  },
+  "fileActions": {
+    "message": "Failo veiksmai"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Šis veiksmas dabartiniame rodinyje nepasiekiamas."
+  },
+  "folderFilterLabel": {
+    "message": "Aplankas"
+  },
+  "folderAllOption": {
+    "message": "Visi aplankai"
+  },
+  "folderRootOption": {
+    "message": "Ne aplanke"
+  },
+  "folderUnknownOption": {
+    "message": "Nežinomas aplankas"
+  },
+  "nativeOnlyDelete": {
+    "message": "Pasirinkite failus su visais šalinimui reikalingais duomenimis."
+  },
+  "unstarButton": {
+    "message": "Pašalinti iš mėgstamiausių"
+  },
+  "openButton": {
+    "message": "Atverti"
+  },
+  "folderBusy": {
+    "message": "Apdorojama…"
+  },
+  "nativeMoreOptions": {
+    "message": "Daugiau „ChatGPT“ veiksmų"
+  },
+  "folderCreated": {
+    "message": "Aplankas sukurtas"
+  },
+  "moveOnlyFiles": {
+    "message": "Pasirinkite failus su tinkamais bibliotekos ID. Šiuo veiksmu aplankų perkelti negalima."
+  },
+  "moveNoFolders": {
+    "message": "Pirmiausia sukurkite aplanką arba atnaujinkite biblioteką."
+  },
+  "folderName": {
+    "message": "Aplanko pavadinimas"
+  },
+  "moveLimit": {
+    "message": "Vienu metu perkelkite iki 250 failų."
+  },
+  "starButton": {
+    "message": "Pridėti prie mėgstamiausių"
+  },
+  "folderLocation": {
+    "message": "Vieta"
+  },
+  "moveToFolder": {
+    "message": "Perkelti į aplanką"
+  },
+  "renameFolder": {
+    "message": "Pervadinti aplanką"
+  },
+  "folderUpdated": {
+    "message": "Aplankas atnaujintas"
+  },
+  "folderInvalidName": {
+    "message": "Pasirinkite tinkamą pavadinimą be pasvirųjų brūkšnių."
+  },
+  "folderInvalidDestination": {
+    "message": "Pasirinkite kitą aplanką už šio aplanko ribų."
+  },
+  "spaceTitle": {
+    "message": "Erdvės"
+  },
+  "spaceSubtitle": {
+    "message": "Jūsų failai ir artefaktai vienoje vietoje"
+  },
+  "spaceSearch": {
+    "message": "Ieškoti failų ir artefaktų"
+  },
+  "spaceSections": {
+    "message": "Erdvės skyriai"
+  },
+  "spaceCreateArtifact": {
+    "message": "Sukurti artefaktą"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Šis veiksmas dabartiniame rodinyje nepasiekiamas."
+  },
+  "spaceMoreActions": {
+    "message": "Daugiau „ChatGPT“ veiksmų"
+  },
+  "spaceScopeNote": {
+    "message": "Failai saugomi vietinėje talpykloje. Atverkite artefaktus, kad juos tvarkytumėte."
+  },
+  "spaceSectionAll": {
+    "message": "Visi"
+  },
+  "spaceSectionSuggested": {
+    "message": "Siūlomi"
+  },
+  "spaceSectionPages": {
+    "message": "Puslapiai"
+  },
+  "spaceSectionSlides": {
+    "message": "Skaidrės"
+  },
+  "spaceSectionSheets": {
+    "message": "Skaičiuoklės"
+  },
+  "spaceSectionImages": {
+    "message": "Vaizdai"
+  },
+  "spaceSectionSites": {
+    "message": "Svetainės"
+  },
+  "spaceSectionFavorites": {
+    "message": "Mėgstamiausi"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Lentos"
+  },
+  "spaceSectionFiles": {
+    "message": "Failai"
+  },
+  "spaceSectionFolders": {
+    "message": "Aplankai"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artefaktai"
+  },
+  "spaceNoItems": {
+    "message": "Nėra atitinkančių elementų"
+  },
+  "sourceLabel": {
+    "message": "Šaltinis"
+  },
+  "sourceUploaded": {
+    "message": "Įkelti"
+  },
+  "sourceGenerated": {
+    "message": "Sugeneruoti"
+  },
+  "hideFolders": {
+    "message": "Slėpti aplankus"
+  },
+  "showFolders": {
+    "message": "Rodyti aplankus"
+  },
+  "folderChecking": {
+    "message": "Tikrinami aplankai…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Mokėjimų dažnis"
+  },
+  "oneTimeSupport": {
+    "message": "Vienkartinė parama"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Sumokėkite vieną kartą per „Stripe“ kortele ar kitu prieinamu būdu. Prenumerata nesukuriama."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Vienkartinis mokėjimas per „Stripe“ nesukonfigūruotas. Mokėjimas nepradėtas."
+  },
+  "clearIndexHint": {
+    "message": "Išvalykite tik išsaugotą sąrašą. Jūsų „ChatGPT“ failai nepasikeis."
+  },
+  "expandFolder": {
+    "message": "Išskleisti"
+  },
+  "collapseFolder": {
+    "message": "Suskleisti"
+  },
+  "expandRecursive": {
+    "message": "Išskleisti visus poaplankius"
+  },
+  "collapseRecursive": {
+    "message": "Suskleisti visus poaplankius"
+  },
+  "deleteFolder": {
+    "message": "Pašalinti aplanką"
+  },
+  "deleteFolderWarning": {
+    "message": "Tai pašalins aplanką iš jūsų „ChatGPT“ bibliotekos. Gali būti paveikti ir failai bei poaplankiai. Šio veiksmo atšaukti negalima."
+  },
+  "emptyFolder": {
+    "message": "Tuščias aplankas"
+  },
+  "folderOperationFailed": {
+    "message": "Aplanko veiksmas nepavyko."
+  },
+  "sourceVerifiedNote": {
+    "message": "Rodomi tik failai, patvirtinti „ChatGPT“ šaltinio filtru. Kiti talpykloje esantys failai gali likti nesuklasifikuoti."
+  },
+  "reconnectExtension": {
+    "message": "Plėtinys atnaujintas. Įkelkite šį „ChatGPT“ skirtuką iš naujo, kad prisijungtumėte."
+  },
+  "folderNotChecked": {
+    "message": "Dar nepatikrinta"
+  },
+  "folderContents": {
+    "message": "Elementai aplanke: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Perkelta: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Praleista: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Nepavyko atnaujinti mėgstamo elemento."
+  },
+  "untitledArtifact": {
+    "message": "Be pavadinimo"
+  },
+  "folderAllReady": {
+    "message": "Visi aplankai atnaujinti"
+  },
+  "supportOneTimePay": {
+    "message": "Mokėti vieną kartą · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnostika"
+  },
+  "diagnosticsDescription": {
+    "message": "Įrašykite problemą, peržiūrėkite išvalytą ataskaitą ir pateikite ją. Iki patvirtinimo niekas neįkeliama."
+  },
+  "diagnosticsRecording": {
+    "message": "Įrašoma"
+  },
+  "diagnosticsReady": {
+    "message": "Įrašas parengtas"
+  },
+  "diagnosticsIdle": {
+    "message": "Neįrašoma"
+  },
+  "diagnosticsRecord": {
+    "message": "Įrašyti"
+  },
+  "diagnosticsReport": {
+    "message": "Pranešti apie problemą"
+  }
+}

@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Beheer je ChatGPT-bibliotheek sneller met blijvende indexering, zoeken, filters, bulkselectie en gelijktijdig verwijderen."
+  },
+  "actionTitle": {
+    "message": "GPT Space Manager in-/uitschakelen"
+  },
+  "libraryTitle": {
+    "message": "Bibliotheek"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Geïndexeerde ChatGPT-bibliotheek"
+  },
+  "searchIndexedFiles": {
+    "message": "Geïndexeerde bestanden zoeken"
+  },
+  "clearSearch": {
+    "message": "Zoekopdracht wissen"
+  },
+  "newButton": {
+    "message": "Nieuw"
+  },
+  "settingsTitle": {
+    "message": "Instellingen"
+  },
+  "viewButton": {
+    "message": "Bekijken"
+  },
+  "detailsButton": {
+    "message": "Details"
+  },
+  "noIndexYet": {
+    "message": "Nog geen index"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indexeer één keer om elk bestand lokaal te bekijken."
+  },
+  "clearIndexButton": {
+    "message": "Index wissen"
+  },
+  "fullSyncButton": {
+    "message": "Volledig synchroniseren"
+  },
+  "indexLibraryButton": {
+    "message": "Bibliotheek indexeren"
+  },
+  "fileTypeFilters": {
+    "message": "Bestandstypefilters"
+  },
+  "selectVisibleFiles": {
+    "message": "Zichtbare bestanden selecteren"
+  },
+  "columnName": {
+    "message": "Naam"
+  },
+  "columnType": {
+    "message": "Type"
+  },
+  "columnModified": {
+    "message": "Gewijzigd"
+  },
+  "columnSize": {
+    "message": "Grootte"
+  },
+  "clearSelectionButton": {
+    "message": "Wissen"
+  },
+  "deleteButton": {
+    "message": "Verwijderen"
+  },
+  "libraryAccessLoading": {
+    "message": "Bibliotheektoegang wordt nog geladen. Probeer het zo opnieuw; laad de pagina opnieuw als deze niet beschikbaar blijft."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Indexbatch kon niet worden opgeslagen."
+  },
+  "addedNewFile": {
+    "message": "$P1$ nieuw bestand toegevoegd.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "$P1$ nieuwe bestanden toegevoegd.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Geen nieuwe bestanden gevonden."
+  },
+  "fullSyncComplete": {
+    "message": "Volledige synchronisatie voltooid · $P1$ bestanden gecachet.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Synchronisatie gestopt."
+  },
+  "syncCouldNotContinue": {
+    "message": "Synchronisatie kon niet doorgaan."
+  },
+  "localIndexCleared": {
+    "message": "Lokale index gewist."
+  },
+  "deleteFailed": {
+    "message": "Verwijderen mislukt."
+  },
+  "fileRemoved": {
+    "message": "$P1$ bestand verwijderd.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ bestanden verwijderd.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "$P1$ bestand verwijderen?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "$P1$ bestanden verwijderen?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ geselecteerd. Verwijderde bestanden worden uit deze bibliotheek verwijderd.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ meer",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Annuleren"
+  },
+  "deleteCount": {
+    "message": "$P1$ verwijderen",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Voltooid met $P1$ mislukt",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "$P1$ bestand verwijderen",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "$P1$ bestanden verwijderen",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "$P1$ totaal",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ van $P2$ voltooid · $P3$ actief",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "voltooid"
+  },
+  "statusDeleted": {
+    "message": "verwijderd"
+  },
+  "statusAlreadyGone": {
+    "message": "al weg"
+  },
+  "statusFailed": {
+    "message": "mislukt"
+  },
+  "doneButton": {
+    "message": "Gereed"
+  },
+  "hideButton": {
+    "message": "Verbergen"
+  },
+  "closeButton": {
+    "message": "Sluiten"
+  },
+  "preparingRequests": {
+    "message": "Verzoeken voorbereiden…"
+  },
+  "attemptNumber": {
+    "message": "poging $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Parallel verwijderen"
+  },
+  "parallelDeletesDescription": {
+    "message": "Hoeveel verzoeken voor het verwijderen van bestanden tegelijk kunnen worden uitgevoerd."
+  },
+  "retries": {
+    "message": "Nieuwe pogingen"
+  },
+  "retriesDescription": {
+    "message": "Tijdelijke netwerk-, snelheidslimiet- en serverfouten opnieuw proberen."
+  },
+  "rowsPerPage": {
+    "message": "Rijen per pagina"
+  },
+  "rowsPerPageDescription": {
+    "message": "Regelt alleen lokale tabelweergave; de volledige index blijft gecachet."
+  },
+  "syncAutomatically": {
+    "message": "Automatisch synchroniseren"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Toon de opgeslagen index onmiddellijk en controleer daarna de nieuwste bibliotheekpagina’s op nieuwe bestanden wanneer de bibliotheek wordt geopend."
+  },
+  "saveButton": {
+    "message": "Opslaan"
+  },
+  "couldNotSaveSettings": {
+    "message": "Instellingen konden niet worden opgeslagen."
+  },
+  "settingsSaved": {
+    "message": "Instellingen opgeslagen."
+  },
+  "checkingForNewFiles": {
+    "message": "Controleren op nieuwe bestanden"
+  },
+  "syncingFullLibrary": {
+    "message": "Volledige bibliotheek synchroniseren"
+  },
+  "serverStatus": {
+    "message": "server $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "netwerkonderbreking"
+  },
+  "indexRetryMeta": {
+    "message": "Pagina $P1$ · $P2$ · poging $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Pagina $P1$ · $P2$ nieuw · $P3$ gecachet",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Pagina $P1$ · $P2$ gecachet · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Stoppen"
+  },
+  "filesCached": {
+    "message": "$P1$ bestanden gecachet",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Synchronisatie onderbroken"
+  },
+  "quickSync": {
+    "message": "Snelle synchronisatie"
+  },
+  "fullSync": {
+    "message": "Volledige synchronisatie"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ gestopt na automatische nieuwe pogingen. Je opgeslagen index blijft beschikbaar.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "De bibliotheek kon na automatische nieuwe pogingen niet worden geïndexeerd. Probeer het opnieuw."
+  },
+  "retrySyncButton": {
+    "message": "Synchronisatie opnieuw proberen"
+  },
+  "continueFullSyncButton": {
+    "message": "Volledige synchronisatie voortzetten"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · gesynchroniseerd $P2$ · volledige synchronisatie $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · gesynchroniseerd $P2$ · volledige synchronisatie niet voltooid",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Nu synchroniseren"
+  },
+  "completeIndexButton": {
+    "message": "Index voltooien"
+  },
+  "noIndexDescription": {
+    "message": "Indexeer één keer. Daarna verschijnt de opgeslagen lijst direct en controleert snelle synchronisatie alleen op nieuwe bestanden."
+  },
+  "filterAll": {
+    "message": "Alle"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Afbeeldingen"
+  },
+  "filterPdfs": {
+    "message": "PDF’s"
+  },
+  "filterDocuments": {
+    "message": "Documenten"
+  },
+  "filterSpreadsheets": {
+    "message": "Spreadsheets"
+  },
+  "filterPresentations": {
+    "message": "Presentaties"
+  },
+  "filterArchives": {
+    "message": "Archieven"
+  },
+  "filterCode": {
+    "message": "Code"
+  },
+  "filterAudio": {
+    "message": "Audio"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Overig"
+  },
+  "noMatchingFiles": {
+    "message": "Geen overeenkomende bestanden"
+  },
+  "indexYourLibrary": {
+    "message": "Indexeer je bibliotheek"
+  },
+  "tryAnotherSearch": {
+    "message": "Probeer een andere zoekopdracht of een ander bestandstype."
+  },
+  "indexExplanation": {
+    "message": "De index leest de volledige bibliotheek via de cursor-API en bewaart de metadata lokaal voor snel filteren."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ van $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Vorige"
+  },
+  "pagerPage": {
+    "message": "Pagina $P1$ van $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Volgende"
+  },
+  "fileSelected": {
+    "message": "$P1$ bestand geselecteerd",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ bestanden geselecteerd",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Verwijderen voltooid · $P1$ mislukt",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ voltooid · $P2$ actief",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Afbeelding"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Document"
+  },
+  "typeSheet": {
+    "message": "Spreadsheet"
+  },
+  "typeSlides": {
+    "message": "Dia’s"
+  },
+  "typeArchive": {
+    "message": "Archief"
+  },
+  "typeCode": {
+    "message": "Code"
+  },
+  "typeAudio": {
+    "message": "Audio"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "Bestand"
+  },
+  "uploadControlNotFound": {
+    "message": "Uploadknop niet gevonden. Laad de bibliotheekpagina opnieuw."
+  },
+  "justNow": {
+    "message": "zojuist"
+  },
+  "deleteStateStarting": {
+    "message": "Starten"
+  },
+  "deleteStateDeleting": {
+    "message": "Verwijderen"
+  },
+  "deleteStateMoving": {
+    "message": "Naar prullenbak verplaatsen"
+  },
+  "deleteStateFinalizing": {
+    "message": "Afronden"
+  },
+  "deleteStateRetrying": {
+    "message": "Opnieuw proberen"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Bibliotheektoegang is nog niet gereed. Laad de bibliotheekpagina één keer opnieuw en probeer het opnieuw."
+  },
+  "phLibraryResponseChanged": {
+    "message": "De antwoordindeling van de bibliotheek is gewijzigd en kon niet worden gelezen."
+  },
+  "phIndexRequestFailed": {
+    "message": "Indexverzoek voor bibliotheek mislukt ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Het waargenomen bibliotheekverzoek is niet meer geldig."
+  },
+  "phNoFilesSelected": {
+    "message": "Er zijn geen bestanden geselecteerd."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Bibliotheektoegang is niet gereed. Laad de bibliotheekpagina opnieuw en probeer het opnieuw."
+  },
+  "phCancelled": {
+    "message": "Geannuleerd"
+  },
+  "phRetryLimitReached": {
+    "message": "Limiet voor nieuwe pogingen bereikt."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Bibliotheektoegang is verlopen. Laad de pagina opnieuw en probeer het opnieuw."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Verwijderen mislukt ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "De bevestigingsstream voor verwijderen is voortijdig beëindigd."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "‘$P1$’ heeft een vernieuwde index nodig.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "Bij ‘$P1$’ ontbreken bestandsmetadata. Vernieuw de index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "Bij ‘$P1$’ ontbreken mapmetadata. Vernieuw de index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Een geselecteerd bestand heeft geen bestandsnaam."
+  },
+  "previewLoading": {
+    "message": "Voorbeeld laden…"
+  },
+  "previewUnavailable": {
+    "message": "Voorbeeld niet beschikbaar"
+  },
+  "previewUnavailableDescription": {
+    "message": "Dit bestandstype kan hier niet worden bekeken. Je kunt het bestand wel downloaden."
+  },
+  "downloadButton": {
+    "message": "Downloaden"
+  },
+  "phFileRequestFailed": {
+    "message": "Bestandsaanvraag mislukt ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Steunen"
+  },
+  "supportTitle": {
+    "message": "Steun de ontwikkeling van GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Als GPT Space Manager je tijd bespaart, kun je vrijwillig verdere ontwikkeling en toekomstige verbeteringen steunen."
+  },
+  "monthlySupport": {
+    "message": "Maandelijkse steun"
+  },
+  "monthlySupportDescription": {
+    "message": "Kaartbetalingen worden via Stripe in een nieuw tabblad verwerkt."
+  },
+  "subscribeMonthly": {
+    "message": "Abonneren · $P1$/maand",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Aangepast"
+  },
+  "chooseCustomAmount": {
+    "message": "Kies een aangepast bedrag"
+  },
+  "orDivider": {
+    "message": "of"
+  },
+  "cryptoSupport": {
+    "message": "Eenmalige cryptosteun"
+  },
+  "cryptoSupportDescription": {
+    "message": "Kies een netwerk en kopieer daarna het adres."
+  },
+  "networkLabel": {
+    "message": "Netwerk"
+  },
+  "copyAddress": {
+    "message": "Adres kopiëren"
+  },
+  "copied": {
+    "message": "Gekopieerd"
+  },
+  "couldNotCopy": {
+    "message": "Kopiëren mislukt"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Niet meer automatisch weergeven"
+  },
+  "supportOptionalNote": {
+    "message": "Steun is vrijwillig en ontgrendelt geen functies."
+  },
+  "supportCheckoutFailed": {
+    "message": "De steunpagina kon niet worden geopend."
+  },
+  "projectFilesTitle": {
+    "message": "Projectbestanden"
+  },
+  "projectFilesSubtitle": {
+    "message": "Zoek, filter, bekijk, selecteer en verwijder bestanden uit dit project."
+  },
+  "searchProjectFiles": {
+    "message": "Projectbestanden zoeken"
+  },
+  "projectFilesLoading": {
+    "message": "Projectbestanden laden…"
+  },
+  "projectFilesNoCache": {
+    "message": "Selecteer bestanden om ze te bekijken of te verwijderen."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ projectbestanden geladen",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ bestands-ID's worden nog geladen · vernieuw voordat je deze bestanden verwijdert",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Vernieuwen"
+  },
+  "projectNoFiles": {
+    "message": "Geen projectbestanden"
+  },
+  "projectAccessLoading": {
+    "message": "Projecttoegang wordt nog geladen. Probeer het zo opnieuw; laad de projectpagina opnieuw als deze niet beschikbaar blijft."
+  },
+  "projectFileIdsLoading": {
+    "message": "Sommige projectbestands-ID's worden nog geladen. Vernieuw en probeer opnieuw."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Het uploadbesturingselement van het project is niet gevonden. Laad de projectpagina opnieuw."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ geselecteerd. Verwijderde bestanden worden uit dit project verwijderd.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Projecttoegang is nog niet gereed. Laad de projectpagina opnieuw en probeer opnieuw."
+  },
+  "phProjectIdMissing": {
+    "message": "Dit ChatGPT-project kon niet worden geïdentificeerd."
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” mist de projectbestands-ID. Vernieuw de projectbestanden.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Ruimtesecties"
+  },
+  "tabSuggested": {
+    "message": "Voorgesteld"
+  },
+  "tabFavorites": {
+    "message": "Favorieten"
+  },
+  "tabFolders": {
+    "message": "Mappen"
+  },
+  "tabImages": {
+    "message": "Afbeeldingen"
+  },
+  "tabAll": {
+    "message": "Alle"
+  },
+  "newFolder": {
+    "message": "Nieuwe map"
+  },
+  "uploadFiles": {
+    "message": "Bestanden uploaden"
+  },
+  "viewOptions": {
+    "message": "Weergaveopties"
+  },
+  "listView": {
+    "message": "Lijstweergave"
+  },
+  "gridView": {
+    "message": "Rasterweergave"
+  },
+  "sortBy": {
+    "message": "Sorteren op"
+  },
+  "sortDirection": {
+    "message": "Sortering omkeren"
+  },
+  "parentFolder": {
+    "message": "Bovenliggende map"
+  },
+  "fileActions": {
+    "message": "Bestandsacties"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Deze actie is niet beschikbaar in de huidige weergave."
+  },
+  "folderFilterLabel": {
+    "message": "Map"
+  },
+  "folderAllOption": {
+    "message": "Alle mappen"
+  },
+  "folderRootOption": {
+    "message": "Buiten mappen"
+  },
+  "folderUnknownOption": {
+    "message": "Onbekende map"
+  },
+  "nativeOnlyDelete": {
+    "message": "Selecteer bestanden met volledige verwijdergegevens."
+  },
+  "unstarButton": {
+    "message": "Verwijderen uit favorieten"
+  },
+  "openButton": {
+    "message": "Openen"
+  },
+  "folderBusy": {
+    "message": "Bezig…"
+  },
+  "nativeMoreOptions": {
+    "message": "Meer ChatGPT-acties"
+  },
+  "folderCreated": {
+    "message": "Map gemaakt"
+  },
+  "moveOnlyFiles": {
+    "message": "Selecteer bestanden met geldige bibliotheek-ID’s. Met deze actie kunnen geen mappen worden verplaatst."
+  },
+  "moveNoFolders": {
+    "message": "Maak eerst een map aan of vernieuw de bibliotheek."
+  },
+  "folderName": {
+    "message": "Mapnaam"
+  },
+  "moveLimit": {
+    "message": "Verplaats maximaal 250 bestanden tegelijk."
+  },
+  "starButton": {
+    "message": "Toevoegen aan favorieten"
+  },
+  "folderLocation": {
+    "message": "Locatie"
+  },
+  "moveToFolder": {
+    "message": "Verplaatsen naar map"
+  },
+  "renameFolder": {
+    "message": "Map hernoemen"
+  },
+  "folderUpdated": {
+    "message": "Map bijgewerkt"
+  },
+  "folderInvalidName": {
+    "message": "Kies een geldige naam zonder schuine strepen."
+  },
+  "folderInvalidDestination": {
+    "message": "Kies een andere map buiten deze map."
+  },
+  "spaceTitle": {
+    "message": "Ruimtes"
+  },
+  "spaceSubtitle": {
+    "message": "Je bestanden en artefacten op één plek"
+  },
+  "spaceSearch": {
+    "message": "Zoek bestanden en artefacten"
+  },
+  "spaceSections": {
+    "message": "Ruimtesecties"
+  },
+  "spaceCreateArtifact": {
+    "message": "Artefact maken"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Deze actie is niet beschikbaar in de huidige weergave."
+  },
+  "spaceMoreActions": {
+    "message": "Meer ChatGPT-acties"
+  },
+  "spaceScopeNote": {
+    "message": "Bestanden worden lokaal in de cache opgeslagen. Open artefacten om ze te beheren."
+  },
+  "spaceSectionAll": {
+    "message": "Alle"
+  },
+  "spaceSectionSuggested": {
+    "message": "Voorgesteld"
+  },
+  "spaceSectionPages": {
+    "message": "Pagina’s"
+  },
+  "spaceSectionSlides": {
+    "message": "Dia’s"
+  },
+  "spaceSectionSheets": {
+    "message": "Spreadsheets"
+  },
+  "spaceSectionImages": {
+    "message": "Afbeeldingen"
+  },
+  "spaceSectionSites": {
+    "message": "Sites"
+  },
+  "spaceSectionFavorites": {
+    "message": "Favorieten"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Whiteboards"
+  },
+  "spaceSectionFiles": {
+    "message": "Bestanden"
+  },
+  "spaceSectionFolders": {
+    "message": "Mappen"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artefacten"
+  },
+  "spaceNoItems": {
+    "message": "Geen overeenkomende items"
+  },
+  "sourceLabel": {
+    "message": "Bron"
+  },
+  "sourceUploaded": {
+    "message": "Geüpload"
+  },
+  "sourceGenerated": {
+    "message": "Gegenereerd"
+  },
+  "hideFolders": {
+    "message": "Mappen verbergen"
+  },
+  "showFolders": {
+    "message": "Mappen weergeven"
+  },
+  "folderChecking": {
+    "message": "Mappen controleren…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Betalingsfrequentie"
+  },
+  "oneTimeSupport": {
+    "message": "Eenmalige steun"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Betaal één keer via Stripe met een kaart of een andere beschikbare betaalmethode. Er wordt geen abonnement aangemaakt."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Eenmalige betaling via Stripe is niet ingesteld. Er is geen betaling gestart."
+  },
+  "clearIndexHint": {
+    "message": "Wis alleen de opgeslagen lijst. Je ChatGPT-bestanden blijven ongewijzigd."
+  },
+  "expandFolder": {
+    "message": "Uitvouwen"
+  },
+  "collapseFolder": {
+    "message": "Invouwen"
+  },
+  "expandRecursive": {
+    "message": "Alle submappen uitvouwen"
+  },
+  "collapseRecursive": {
+    "message": "Alle submappen invouwen"
+  },
+  "deleteFolder": {
+    "message": "Map verwijderen"
+  },
+  "deleteFolderWarning": {
+    "message": "Hiermee verwijder je de map uit je ChatGPT-bibliotheek. Bestanden en submappen kunnen ook worden getroffen. Deze actie kan niet ongedaan worden gemaakt."
+  },
+  "emptyFolder": {
+    "message": "Lege map"
+  },
+  "folderOperationFailed": {
+    "message": "Mapbewerking mislukt."
+  },
+  "sourceVerifiedNote": {
+    "message": "Alleen bestanden die door het bronfilter van ChatGPT zijn bevestigd, worden getoond. Andere bestanden in de cache kunnen ongeclassificeerd blijven."
+  },
+  "reconnectExtension": {
+    "message": "De extensie is bijgewerkt. Vernieuw dit ChatGPT-tabblad om opnieuw verbinding te maken."
+  },
+  "folderNotChecked": {
+    "message": "Nog niet gecontroleerd"
+  },
+  "folderContents": {
+    "message": "Items in de map: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Verplaatst: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Overgeslagen: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Favoriet kon niet worden bijgewerkt."
+  },
+  "untitledArtifact": {
+    "message": "Naamloos"
+  },
+  "folderAllReady": {
+    "message": "Alle mappen zijn bijgewerkt"
+  },
+  "supportOneTimePay": {
+    "message": "Eenmalig betalen · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnostiek"
+  },
+  "diagnosticsDescription": {
+    "message": "Neem het probleem op, controleer en verstuur het opgeschoonde rapport. Er wordt niets geüpload vóór bevestiging."
+  },
+  "diagnosticsRecording": {
+    "message": "Opname bezig"
+  },
+  "diagnosticsReady": {
+    "message": "Opname gereed"
+  },
+  "diagnosticsIdle": {
+    "message": "Geen opname"
+  },
+  "diagnosticsRecord": {
+    "message": "Opnemen"
+  },
+  "diagnosticsReport": {
+    "message": "Probleem melden"
+  }
+}

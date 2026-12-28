@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "በቋሚ ኢንዴክስ፣ ፍለጋ፣ ማጣሪያዎች፣ በብዛት ምርጫ እና በተመሳሳይ ጊዜ ማጥፋት የChatGPT ላይብረሪን በፍጥነት ያስተዳድሩ።"
+  },
+  "actionTitle": {
+    "message": "GPT Space Manager አብራ/አጥፋ"
+  },
+  "libraryTitle": {
+    "message": "ላይብረሪ"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "ኢንዴክስ የተደረገ ChatGPT ላይብረሪ"
+  },
+  "searchIndexedFiles": {
+    "message": "ኢንዴክስ የተደረጉ ፋይሎችን ፈልግ"
+  },
+  "clearSearch": {
+    "message": "ፍለጋን አጽዳ"
+  },
+  "newButton": {
+    "message": "አዲስ"
+  },
+  "settingsTitle": {
+    "message": "ቅንብሮች"
+  },
+  "viewButton": {
+    "message": "አሳይ"
+  },
+  "detailsButton": {
+    "message": "ዝርዝሮች"
+  },
+  "noIndexYet": {
+    "message": "እስካሁን ኢንዴክስ የለም"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "ሁሉንም ፋይሎች በአካባቢው ለማሰስ አንድ ጊዜ ኢንዴክስ ያድርጉ።"
+  },
+  "clearIndexButton": {
+    "message": "ኢንዴክስን አጽዳ"
+  },
+  "fullSyncButton": {
+    "message": "ሙሉ ማመሳሰል"
+  },
+  "indexLibraryButton": {
+    "message": "ላይብረሪን ኢንዴክስ አድርግ"
+  },
+  "fileTypeFilters": {
+    "message": "የፋይል ዓይነት ማጣሪያዎች"
+  },
+  "selectVisibleFiles": {
+    "message": "የሚታዩ ፋይሎችን ምረጥ"
+  },
+  "columnName": {
+    "message": "ስም"
+  },
+  "columnType": {
+    "message": "ዓይነት"
+  },
+  "columnModified": {
+    "message": "የተሻሻለ"
+  },
+  "columnSize": {
+    "message": "መጠን"
+  },
+  "clearSelectionButton": {
+    "message": "አጽዳ"
+  },
+  "deleteButton": {
+    "message": "ሰርዝ"
+  },
+  "libraryAccessLoading": {
+    "message": "የላይብረሪ መዳረሻ አሁንም እየተጫነ ነው። ከጥቂት ጊዜ በኋላ እንደገና ይሞክሩ፤ የማይገኝ ሆኖ ከቆየ ገጹን ዳግም ይጫኑ።"
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "የኢንዴክስ ባች ማስቀመጥ አልተቻለም።"
+  },
+  "addedNewFile": {
+    "message": "$P1$ አዲስ ፋይል ታክሏል።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "$P1$ አዲስ ፋይሎች ታክለዋል።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "አዲስ ፋይል አልተገኘም።"
+  },
+  "fullSyncComplete": {
+    "message": "ሙሉ ማመሳሰል ተጠናቋል · $P1$ ፋይሎች በካሽ ተቀምጠዋል።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "ማመሳሰል ቆሟል።"
+  },
+  "syncCouldNotContinue": {
+    "message": "ማመሳሰል መቀጠል አልተቻለም።"
+  },
+  "localIndexCleared": {
+    "message": "የአካባቢ ኢንዴክስ ጸድቷል።"
+  },
+  "deleteFailed": {
+    "message": "መሰረዝ አልተሳካም።"
+  },
+  "fileRemoved": {
+    "message": "$P1$ ፋይል ተወግዷል።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ ፋይሎች ተወግደዋል።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "$P1$ ፋይል ይሰረዝ?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "$P1$ ፋይሎች ይሰረዙ?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ ተመርጧል። የተሰረዙ ፋይሎች ከዚህ ላይብረሪ ይወገዳሉ።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ ተጨማሪ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "ሰርዝ"
+  },
+  "deleteCount": {
+    "message": "$P1$ ሰርዝ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "ተጠናቋል · $P1$ አልተሳካም",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "$P1$ ፋይል እየተሰረዘ ነው",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "$P1$ ፋይሎች እየተሰረዙ ናቸው",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "ጠቅላላ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "ከ$P2$ $P1$ ተጠናቋል · $P3$ ንቁ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "ተጠናቋል"
+  },
+  "statusDeleted": {
+    "message": "ተሰርዟል"
+  },
+  "statusAlreadyGone": {
+    "message": "ቀድሞውኑ የለም"
+  },
+  "statusFailed": {
+    "message": "አልተሳካም"
+  },
+  "doneButton": {
+    "message": "ተጠናቋል"
+  },
+  "hideButton": {
+    "message": "ደብቅ"
+  },
+  "closeButton": {
+    "message": "ዝጋ"
+  },
+  "preparingRequests": {
+    "message": "ጥያቄዎች እየተዘጋጁ ናቸው…"
+  },
+  "attemptNumber": {
+    "message": "ሙከራ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "በትይዩ ማጥፋት"
+  },
+  "parallelDeletesDescription": {
+    "message": "በአንድ ጊዜ ሊሰሩ የሚችሉ የፋይል ማጥፋት ጥያቄዎች ብዛት።"
+  },
+  "retries": {
+    "message": "ድጋሚ ሙከራዎች"
+  },
+  "retriesDescription": {
+    "message": "ጊዜያዊ የኔትወርክ፣ የፍጥነት ገደብ እና የሰርቨር ስህተቶችን ድጋሚ ሞክር።"
+  },
+  "rowsPerPage": {
+    "message": "በአንድ ገጽ ያሉ ረድፎች"
+  },
+  "rowsPerPageDescription": {
+    "message": "የአካባቢ ሰንጠረዥ ማሳያን ብቻ ይቆጣጠራል፤ ሙሉ ኢንዴክሱ በካሽ ይቆያል።"
+  },
+  "syncAutomatically": {
+    "message": "በራስ-ሰር አመሳስል"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "የተቀመጠውን ኢንዴክስ ወዲያውኑ አሳይ፣ ከዚያም ላይብረሪው ሲከፈት አዲስ ፋይሎች ካሉ አዳዲስ ገጾችን ፈትሽ።"
+  },
+  "saveButton": {
+    "message": "አስቀምጥ"
+  },
+  "couldNotSaveSettings": {
+    "message": "ቅንብሮችን ማስቀመጥ አልተቻለም።"
+  },
+  "settingsSaved": {
+    "message": "ቅንብሮች ተቀምጠዋል።"
+  },
+  "checkingForNewFiles": {
+    "message": "አዲስ ፋይሎችን በመፈተሽ ላይ"
+  },
+  "syncingFullLibrary": {
+    "message": "ሙሉ ላይብረሪን በማመሳሰል ላይ"
+  },
+  "serverStatus": {
+    "message": "ሰርቨር $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "የኔትወርክ መቋረጥ"
+  },
+  "indexRetryMeta": {
+    "message": "ገጽ $P1$ · $P2$ · ድጋሚ ሙከራ $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "ገጽ $P1$ · $P2$ አዲስ · $P3$ በካሽ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "ገጽ $P1$ · $P2$ በካሽ · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "አቁም"
+  },
+  "filesCached": {
+    "message": "$P1$ ፋይሎች በካሽ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "ማመሳሰል ተቋርጧል"
+  },
+  "quickSync": {
+    "message": "ፈጣን ማመሳሰል"
+  },
+  "fullSync": {
+    "message": "ሙሉ ማመሳሰል"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ ከራስ-ሰር ድጋሚ ሙከራዎች በኋላ ቆሟል። የተቀመጠው ኢንዴክስ አሁንም ይገኛል።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "ከራስ-ሰር ድጋሚ ሙከራዎች በኋላ ላይብረሪውን ኢንዴክስ ማድረግ አልተቻለም። ድጋሚ ይሞክሩ።"
+  },
+  "retrySyncButton": {
+    "message": "ማመሳሰልን ድጋሚ ሞክር"
+  },
+  "continueFullSyncButton": {
+    "message": "ሙሉ ማመሳሰልን ቀጥል"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · ተመሳስሏል $P2$ · ሙሉ ማመሳሰል $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · ተመሳስሏል $P2$ · ሙሉ ማመሳሰል አልተጠናቀቀም",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "አሁን አመሳስል"
+  },
+  "completeIndexButton": {
+    "message": "ኢንዴክስን አጠናቅቅ"
+  },
+  "noIndexDescription": {
+    "message": "አንድ ጊዜ ኢንዴክስ ያድርጉ። ከዚያ በኋላ የተቀመጠው ዝርዝር ወዲያውኑ ይታያል እና ፈጣን ማመሳሰል አዲስ ፋይሎችን ብቻ ይፈትሻል።"
+  },
+  "filterAll": {
+    "message": "ሁሉም"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "ምስሎች"
+  },
+  "filterPdfs": {
+    "message": "PDFዎች"
+  },
+  "filterDocuments": {
+    "message": "ሰነዶች"
+  },
+  "filterSpreadsheets": {
+    "message": "ስፕሬድሺቶች"
+  },
+  "filterPresentations": {
+    "message": "ማቅረቢያዎች"
+  },
+  "filterArchives": {
+    "message": "ማህደሮች"
+  },
+  "filterCode": {
+    "message": "ኮድ"
+  },
+  "filterAudio": {
+    "message": "ድምጽ"
+  },
+  "filterVideo": {
+    "message": "ቪዲዮ"
+  },
+  "filterOther": {
+    "message": "ሌላ"
+  },
+  "noMatchingFiles": {
+    "message": "የሚዛመዱ ፋይሎች የሉም"
+  },
+  "indexYourLibrary": {
+    "message": "ላይብረሪዎን ኢንዴክስ ያድርጉ"
+  },
+  "tryAnotherSearch": {
+    "message": "ሌላ ፍለጋ ወይም የፋይል ዓይነት ይሞክሩ።"
+  },
+  "indexExplanation": {
+    "message": "ኢንዴክሱ ሙሉ ላይብረሪውን በcursor API ያነባል እና ለፈጣን ማጣሪያ ሜታዳታውን በአካባቢው ይይዛል።"
+  },
+  "pagerRange": {
+    "message": "ከ$P3$ $P1$–$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "ቀዳሚ"
+  },
+  "pagerPage": {
+    "message": "ገጽ $P1$ ከ $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "ቀጣይ"
+  },
+  "fileSelected": {
+    "message": "$P1$ ፋይል ተመርጧል",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ ፋይሎች ተመርጠዋል",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "መሰረዝ ተጠናቋል · $P1$ አልተሳካም",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ ተጠናቋል · $P2$ ንቁ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "ምስል"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "ሰነድ"
+  },
+  "typeSheet": {
+    "message": "ስፕሬድሺት"
+  },
+  "typeSlides": {
+    "message": "ስላይዶች"
+  },
+  "typeArchive": {
+    "message": "ማህደር"
+  },
+  "typeCode": {
+    "message": "ኮድ"
+  },
+  "typeAudio": {
+    "message": "ድምጽ"
+  },
+  "typeVideo": {
+    "message": "ቪዲዮ"
+  },
+  "fileGeneric": {
+    "message": "ፋይል"
+  },
+  "uploadControlNotFound": {
+    "message": "የመጫኛ መቆጣጠሪያ አልተገኘም። የላይብረሪ ገጹን ዳግም ይጫኑ።"
+  },
+  "justNow": {
+    "message": "አሁን"
+  },
+  "deleteStateStarting": {
+    "message": "በመጀመር ላይ"
+  },
+  "deleteStateDeleting": {
+    "message": "በመሰረዝ ላይ"
+  },
+  "deleteStateMoving": {
+    "message": "ወደ ቆሻሻ በማንቀሳቀስ ላይ"
+  },
+  "deleteStateFinalizing": {
+    "message": "በማጠናቀቅ ላይ"
+  },
+  "deleteStateRetrying": {
+    "message": "ድጋሚ በመሞከር ላይ"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "የላይብረሪ መዳረሻ ገና ዝግጁ አይደለም። የላይብረሪ ገጹን አንድ ጊዜ ዳግም ጫን ከዚያም ድጋሚ ሞክር።"
+  },
+  "phLibraryResponseChanged": {
+    "message": "የላይብረሪ ምላሽ ቅርጸት ተቀይሯል እና ሊነበብ አልቻለም።"
+  },
+  "phIndexRequestFailed": {
+    "message": "የላይብረሪ ኢንዴክስ ጥያቄ አልተሳካም ($P1$)።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "የታየው የላይብረሪ ጥያቄ ከአሁን በኋላ ትክክለኛ አይደለም።"
+  },
+  "phNoFilesSelected": {
+    "message": "ምንም ፋይሎች አልተመረጡም።"
+  },
+  "phLibraryAccessNotReady": {
+    "message": "የላይብረሪ መዳረሻ ዝግጁ አይደለም። የላይብረሪ ገጹን ዳግም ጫን እና ድጋሚ ሞክር።"
+  },
+  "phCancelled": {
+    "message": "ተሰርዟል"
+  },
+  "phRetryLimitReached": {
+    "message": "የድጋሚ ሙከራ ገደብ ደርሷል።"
+  },
+  "phLibraryAccessExpired": {
+    "message": "የላይብረሪ መዳረሻ ጊዜው አልፏል። ገጹን ዳግም ጫን እና ድጋሚ ሞክር።"
+  },
+  "phDeleteFailedStatus": {
+    "message": "መሰረዝ አልተሳካም ($P1$)።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "የመሰረዝ ማረጋገጫ ፍሰት ቀደም ብሎ ተጠናቋል።"
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” የታደሰ ኢንዴክስ ያስፈልገዋል።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$” የፋይል ሜታዳታ የለውም። ኢንዴክሱን አድስ።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$” የፎልደር ሜታዳታ የለውም። ኢንዴክሱን አድስ።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "የተመረጠው ፋይል የፋይል ስም የለውም።"
+  },
+  "previewLoading": {
+    "message": "ቅድመ እይታ በመጫን ላይ…"
+  },
+  "previewUnavailable": {
+    "message": "ቅድመ እይታ አይገኝም"
+  },
+  "previewUnavailableDescription": {
+    "message": "ይህን የፋይል አይነት እዚህ ቅድመ እይታ ማየት አይቻልም። አሁንም ማውረድ ይችላሉ።"
+  },
+  "downloadButton": {
+    "message": "አውርድ"
+  },
+  "phFileRequestFailed": {
+    "message": "የፋይል ጥያቄ አልተሳካም ($P1$)።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "ድጋፍ"
+  },
+  "supportTitle": {
+    "message": "የGPT Space Manager ልማትን ይደግፉ"
+  },
+  "supportDescription": {
+    "message": "GPT Space Manager ጊዜዎን ካስቆጠበልዎት፣ ቀጣይ ልማትን እና የወደፊት ማሻሻያዎችን በፈቃድ መደገፍ ይችላሉ።"
+  },
+  "monthlySupport": {
+    "message": "ወርሃዊ ድጋፍ"
+  },
+  "monthlySupportDescription": {
+    "message": "የካርድ ድጋፍ በStripe በአዲስ ትር ይከናወናል።"
+  },
+  "subscribeMonthly": {
+    "message": "ይመዝገቡ · $P1$/ወር",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "ብጁ"
+  },
+  "chooseCustomAmount": {
+    "message": "ብጁ መጠን ይምረጡ"
+  },
+  "orDivider": {
+    "message": "ወይም"
+  },
+  "cryptoSupport": {
+    "message": "የአንድ ጊዜ ክሪፕቶ ድጋፍ"
+  },
+  "cryptoSupportDescription": {
+    "message": "ኔትወርክ ይምረጡ፣ ከዚያ አድራሻውን ይቅዱ።"
+  },
+  "networkLabel": {
+    "message": "ኔትወርክ"
+  },
+  "copyAddress": {
+    "message": "አድራሻ ቅዳ"
+  },
+  "copied": {
+    "message": "ተቀድቷል"
+  },
+  "couldNotCopy": {
+    "message": "መቅዳት አልተቻለም"
+  },
+  "dontShowSupportPrompt": {
+    "message": "ይህን እንደገና በራስ-ሰር አታሳይ"
+  },
+  "supportOptionalNote": {
+    "message": "ድጋፍ አማራጭ ነው እና ባህሪያትን አይከፍትም።"
+  },
+  "supportCheckoutFailed": {
+    "message": "የድጋፍ ገጹን መክፈት አልተቻለም።"
+  },
+  "projectFilesTitle": {
+    "message": "የፕሮጀክት ፋይሎች"
+  },
+  "projectFilesSubtitle": {
+    "message": "የዚህን ፕሮጀክት ፋይሎች ይፈልጉ፣ ያጣሩ፣ ቅድመ እይታ ያድርጉ፣ ይምረጡ እና ይሰርዙ።"
+  },
+  "searchProjectFiles": {
+    "message": "የፕሮጀክት ፋይሎችን ፈልግ"
+  },
+  "projectFilesLoading": {
+    "message": "የፕሮጀክት ፋይሎች እየተጫኑ ነው…"
+  },
+  "projectFilesNoCache": {
+    "message": "ለቅድመ እይታ ወይም ለመሰረዝ ፋይሎችን ይምረጡ።"
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ የፕሮጀክት ፋይሎች ተጭነዋል",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ የፋይል መለያዎች እየተጫኑ ናቸው · እነዚህን ፋይሎች ከመሰረዝዎ በፊት ያድሱ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "አድስ"
+  },
+  "projectNoFiles": {
+    "message": "የፕሮጀክት ፋይሎች የሉም"
+  },
+  "projectAccessLoading": {
+    "message": "የፕሮጀክት መዳረሻ እየተጫነ ነው። ከጥቂት ጊዜ በኋላ እንደገና ይሞክሩ፤ ካልተገኘ የፕሮጀክት ገጹን እንደገና ይጫኑ።"
+  },
+  "projectFileIdsLoading": {
+    "message": "አንዳንድ የፕሮጀክት ፋይል መለያዎች እየተጫኑ ናቸው። ያድሱ እና እንደገና ይሞክሩ።"
+  },
+  "projectUploadControlNotFound": {
+    "message": "የፕሮጀክት መስቀያ መቆጣጠሪያ አልተገኘም። የፕሮጀክት ገጹን እንደገና ይጫኑ።"
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ ተመርጠዋል። የተሰረዙ ፋይሎች ከዚህ ፕሮጀክት ይወገዳሉ።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "የፕሮጀክት መዳረሻ ዝግጁ አይደለም። የፕሮጀክት ገጹን እንደገና ይጫኑ እና ይሞክሩ።"
+  },
+  "phProjectIdMissing": {
+    "message": "ይህን ChatGPT ፕሮጀክት መለየት አልተቻለም።"
+  },
+  "phProjectFileMetadata": {
+    "message": "«$P1$» የፕሮጀክት ፋይል መለያ የለውም። የፕሮጀክት ፋይሎችን ያድሱ።",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "የቦታ ክፍሎች"
+  },
+  "tabSuggested": {
+    "message": "የተጠቆሙ"
+  },
+  "tabFavorites": {
+    "message": "ተወዳጆች"
+  },
+  "tabFolders": {
+    "message": "አቃፊዎች"
+  },
+  "tabImages": {
+    "message": "ምስሎች"
+  },
+  "tabAll": {
+    "message": "ሁሉም"
+  },
+  "newFolder": {
+    "message": "አዲስ አቃፊ"
+  },
+  "uploadFiles": {
+    "message": "ፋይሎችን ስቀል"
+  },
+  "viewOptions": {
+    "message": "የእይታ አማራጮች"
+  },
+  "listView": {
+    "message": "የዝርዝር እይታ"
+  },
+  "gridView": {
+    "message": "የፍርግርግ እይታ"
+  },
+  "sortBy": {
+    "message": "ደርድር በ"
+  },
+  "sortDirection": {
+    "message": "ቅደም ተከተልን ገልብጥ"
+  },
+  "parentFolder": {
+    "message": "ወላጅ አቃፊ"
+  },
+  "fileActions": {
+    "message": "የፋይል ተግባራት"
+  },
+  "nativeControlsUnavailable": {
+    "message": "ይህ ተግባር በአሁኑ እይታ አይገኝም።"
+  },
+  "folderFilterLabel": {
+    "message": "አቃፊ"
+  },
+  "folderAllOption": {
+    "message": "ሁሉም አቃፊዎች"
+  },
+  "folderRootOption": {
+    "message": "በአቃፊ ውስጥ አይደለም"
+  },
+  "folderUnknownOption": {
+    "message": "ያልታወቀ አቃፊ"
+  },
+  "nativeOnlyDelete": {
+    "message": "ለመሰረዝ የተሟላ መረጃ ያላቸውን ፋይሎች ይምረጡ።"
+  },
+  "unstarButton": {
+    "message": "ከተወዳጆች አስወግድ"
+  },
+  "openButton": {
+    "message": "ክፈት"
+  },
+  "folderBusy": {
+    "message": "በመስራት ላይ…"
+  },
+  "nativeMoreOptions": {
+    "message": "ተጨማሪ የChatGPT ተግባራት"
+  },
+  "folderCreated": {
+    "message": "አቃፊ ተፈጥሯል"
+  },
+  "moveOnlyFiles": {
+    "message": "ትክክለኛ የላይብረሪ መለያ ያላቸውን ፋይሎች ይምረጡ። በዚህ ድርጊት አቃፊዎችን ማዛወር አይቻልም።"
+  },
+  "moveNoFolders": {
+    "message": "መጀመሪያ አቃፊ ይፍጠሩ ወይም ላይብረሪውን ያድሱ።"
+  },
+  "folderName": {
+    "message": "የአቃፊ ስም"
+  },
+  "moveLimit": {
+    "message": "በአንድ ጊዜ እስከ 250 ፋይሎችን ያዛውሩ።"
+  },
+  "starButton": {
+    "message": "ወደ ተወዳጆች አክል"
+  },
+  "folderLocation": {
+    "message": "ቦታ"
+  },
+  "moveToFolder": {
+    "message": "ወደ አቃፊ አዛውር"
+  },
+  "renameFolder": {
+    "message": "የአቃፊ ስም ቀይር"
+  },
+  "folderUpdated": {
+    "message": "አቃፊ ተዘምኗል"
+  },
+  "folderInvalidName": {
+    "message": "የሰረዝ ምልክት የሌለበት ትክክለኛ ስም ይምረጡ።"
+  },
+  "folderInvalidDestination": {
+    "message": "ከዚህ አቃፊ ውጭ ሌላ አቃፊ ይምረጡ።"
+  },
+  "spaceTitle": {
+    "message": "ቦታዎች"
+  },
+  "spaceSubtitle": {
+    "message": "ፋይሎችዎና ንጥሎችዎ በአንድ ቦታ"
+  },
+  "spaceSearch": {
+    "message": "ፋይሎችንና ንጥሎችን ይፈልጉ"
+  },
+  "spaceSections": {
+    "message": "የቦታ ክፍሎች"
+  },
+  "spaceCreateArtifact": {
+    "message": "ንጥል ፍጠር"
+  },
+  "spaceNativeUnavailable": {
+    "message": "ይህ ተግባር በአሁኑ እይታ አይገኝም።"
+  },
+  "spaceMoreActions": {
+    "message": "ተጨማሪ የChatGPT ተግባራት"
+  },
+  "spaceScopeNote": {
+    "message": "ፋይሎች በአካባቢው ይቀመጣሉ። ንጥሎችን ለማስተዳደር ይክፈቱ።"
+  },
+  "spaceSectionAll": {
+    "message": "ሁሉም"
+  },
+  "spaceSectionSuggested": {
+    "message": "የተጠቆሙ"
+  },
+  "spaceSectionPages": {
+    "message": "ገጾች"
+  },
+  "spaceSectionSlides": {
+    "message": "ስላይዶች"
+  },
+  "spaceSectionSheets": {
+    "message": "ስፕሬድሺቶች"
+  },
+  "spaceSectionImages": {
+    "message": "ምስሎች"
+  },
+  "spaceSectionSites": {
+    "message": "ጣቢያዎች"
+  },
+  "spaceSectionFavorites": {
+    "message": "ተወዳጆች"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "ነጭ ሰሌዳዎች"
+  },
+  "spaceSectionFiles": {
+    "message": "ፋይሎች"
+  },
+  "spaceSectionFolders": {
+    "message": "አቃፊዎች"
+  },
+  "spaceSectionArtifacts": {
+    "message": "ንጥሎች"
+  },
+  "spaceNoItems": {
+    "message": "ተዛማጅ ንጥሎች የሉም"
+  },
+  "sourceLabel": {
+    "message": "ምንጭ"
+  },
+  "sourceUploaded": {
+    "message": "የተሰቀሉ"
+  },
+  "sourceGenerated": {
+    "message": "የተፈጠሩ"
+  },
+  "hideFolders": {
+    "message": "አቃፊዎችን ደብቅ"
+  },
+  "showFolders": {
+    "message": "አቃፊዎችን አሳይ"
+  },
+  "folderChecking": {
+    "message": "አቃፊዎችን በመፈተሽ ላይ…"
+  },
+  "supportPaymentFrequency": {
+    "message": "የክፍያ ድግግሞሽ"
+  },
+  "oneTimeSupport": {
+    "message": "የአንድ ጊዜ ድጋፍ"
+  },
+  "oneTimeSupportDescription": {
+    "message": "በStripe በካርድ ወይም በሌላ የሚገኝ ዘዴ አንድ ጊዜ ይክፈሉ። ደንበኝነት አይፈጠርም።"
+  },
+  "supportOneTimeNotReady": {
+    "message": "የStripe የአንድ ጊዜ ክፍያ አልተዋቀረም። ክፍያ አልተጀመረም።"
+  },
+  "clearIndexHint": {
+    "message": "የተቀመጠውን ዝርዝር ብቻ ያጽዱ። የChatGPT ፋይሎችዎ አይቀየሩም።"
+  },
+  "expandFolder": {
+    "message": "ዘርጋ"
+  },
+  "collapseFolder": {
+    "message": "ሰብስብ"
+  },
+  "expandRecursive": {
+    "message": "ሁሉንም ንዑስ አቃፊዎች ዘርጋ"
+  },
+  "collapseRecursive": {
+    "message": "ሁሉንም ንዑስ አቃፊዎች ሰብስብ"
+  },
+  "deleteFolder": {
+    "message": "አቃፊ ሰርዝ"
+  },
+  "deleteFolderWarning": {
+    "message": "አቃፊው ከChatGPT ላይብረሪዎ ይወገዳል። ፋይሎችና ንዑስ አቃፊዎችም ሊጎዱ ይችላሉ። ድርጊቱን መመለስ አይቻልም።"
+  },
+  "emptyFolder": {
+    "message": "ባዶ አቃፊ"
+  },
+  "folderOperationFailed": {
+    "message": "የአቃፊው ድርጊት አልተሳካም።"
+  },
+  "sourceVerifiedNote": {
+    "message": "በChatGPT የምንጭ ማጣሪያ የተረጋገጡ ፋይሎች ብቻ ይታያሉ። ሌሎች ፋይሎች ላይመደቡ ይችላሉ።"
+  },
+  "reconnectExtension": {
+    "message": "ቅጥያው ታድሷል። ለመገናኘት የChatGPT ትርን ያድሱ።"
+  },
+  "folderNotChecked": {
+    "message": "ገና አልተፈተሸም"
+  },
+  "folderContents": {
+    "message": "በውስጡ ያሉ ንጥሎች፦ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "ተዛውረዋል፦ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "ተዘለዋል፦ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "ተወዳጅ ማዘመን አልተቻለም።"
+  },
+  "untitledArtifact": {
+    "message": "ርዕስ የሌለው"
+  },
+  "folderAllReady": {
+    "message": "ሁሉም አቃፊዎች ተዘምነዋል"
+  },
+  "supportOneTimePay": {
+    "message": "አንድ ጊዜ ይክፈሉ · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "ምርመራ"
+  },
+  "diagnosticsDescription": {
+    "message": "ችግሩን ይቅረጹ፣ የተጣራውን ሪፖርት ይገምግሙ እና ይላኩ። ከማረጋገጫ በፊት አይሰቀልም።"
+  },
+  "diagnosticsRecording": {
+    "message": "በመቅረጽ ላይ"
+  },
+  "diagnosticsReady": {
+    "message": "ቀረጻው ዝግጁ ነው"
+  },
+  "diagnosticsIdle": {
+    "message": "ቀረጻ የለም"
+  },
+  "diagnosticsRecord": {
+    "message": "ቅረጽ"
+  },
+  "diagnosticsReport": {
+    "message": "ችግር ሪፖርት አድርግ"
+  }
+}

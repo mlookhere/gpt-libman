@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Manage ChatGPT Spaces, files, artifacts, and Project Sources in one unified explorer."
+  },
+  "actionTitle": {
+    "message": "Toggle GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Library"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Your ChatGPT files"
+  },
+  "searchIndexedFiles": {
+    "message": "Search your files"
+  },
+  "clearSearch": {
+    "message": "Clear search"
+  },
+  "newButton": {
+    "message": "New"
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "viewButton": {
+    "message": "View"
+  },
+  "detailsButton": {
+    "message": "Details"
+  },
+  "noIndexYet": {
+    "message": "No files loaded yet"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Find your files to browse and organise them here."
+  },
+  "clearIndexButton": {
+    "message": "Clear saved list"
+  },
+  "fullSyncButton": {
+    "message": "Refresh all files"
+  },
+  "indexLibraryButton": {
+    "message": "Find my files"
+  },
+  "fileTypeFilters": {
+    "message": "File type filters"
+  },
+  "selectVisibleFiles": {
+    "message": "Select visible files"
+  },
+  "columnName": {
+    "message": "Name"
+  },
+  "columnType": {
+    "message": "Type"
+  },
+  "columnModified": {
+    "message": "Modified"
+  },
+  "columnSize": {
+    "message": "Size"
+  },
+  "clearSelectionButton": {
+    "message": "Clear"
+  },
+  "deleteButton": {
+    "message": "Delete"
+  },
+  "libraryAccessLoading": {
+    "message": "Library access is still loading. Try again in a moment; reload the page if it stays unavailable."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Could not save index batch."
+  },
+  "addedNewFile": {
+    "message": "Added $P1$ new file.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Added $P1$ new files.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "No new files found."
+  },
+  "fullSyncComplete": {
+    "message": "All set · $P1$ files ready.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Sync stopped."
+  },
+  "syncCouldNotContinue": {
+    "message": "Sync could not continue."
+  },
+  "localIndexCleared": {
+    "message": "Saved list cleared. Your ChatGPT files are unchanged."
+  },
+  "deleteFailed": {
+    "message": "Delete failed."
+  },
+  "fileRemoved": {
+    "message": "$P1$ file removed.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ files removed.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Delete $P1$ file?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Delete $P1$ files?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ selected. Deleted files are removed from this Library.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ more",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Cancel"
+  },
+  "deleteCount": {
+    "message": "Delete $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Finished with $P1$ failed",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Deleting $P1$ file",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Deleting $P1$ files",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "$P1$ total",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ of $P2$ finished · $P3$ active",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "finished"
+  },
+  "statusDeleted": {
+    "message": "deleted"
+  },
+  "statusAlreadyGone": {
+    "message": "already gone"
+  },
+  "statusFailed": {
+    "message": "failed"
+  },
+  "doneButton": {
+    "message": "Done"
+  },
+  "hideButton": {
+    "message": "Hide"
+  },
+  "closeButton": {
+    "message": "Close"
+  },
+  "preparingRequests": {
+    "message": "Preparing requests…"
+  },
+  "attemptNumber": {
+    "message": "attempt $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Parallel deletes"
+  },
+  "parallelDeletesDescription": {
+    "message": "How many file delete requests can run at once."
+  },
+  "retries": {
+    "message": "Retries"
+  },
+  "retriesDescription": {
+    "message": "Retry temporary network, rate-limit, and server errors."
+  },
+  "rowsPerPage": {
+    "message": "Rows per page"
+  },
+  "rowsPerPageDescription": {
+    "message": "Controls local table rendering only; the full index stays cached."
+  },
+  "syncAutomatically": {
+    "message": "Sync automatically"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Show the saved index immediately, then check newest Library pages for new files when Library opens."
+  },
+  "saveButton": {
+    "message": "Save"
+  },
+  "couldNotSaveSettings": {
+    "message": "Could not save settings."
+  },
+  "settingsSaved": {
+    "message": "Settings saved."
+  },
+  "checkingForNewFiles": {
+    "message": "Looking for new files…"
+  },
+  "syncingFullLibrary": {
+    "message": "Finding all your files…"
+  },
+  "serverStatus": {
+    "message": "server $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "network interruption"
+  },
+  "indexRetryMeta": {
+    "message": "Page $P1$ · $P2$ · retry $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Page $P1$ · $P2$ new · $P3$ cached",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Page $P1$ · $P2$ cached · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Stop"
+  },
+  "filesCached": {
+    "message": "$P1$ files ready",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "File update interrupted"
+  },
+  "quickSync": {
+    "message": "Quick sync"
+  },
+  "fullSync": {
+    "message": "Full sync"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "Couldn’t finish $P1$. Your saved files are still available.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Couldn’t finish loading your files. Try again."
+  },
+  "retrySyncButton": {
+    "message": "Try again"
+  },
+  "continueFullSyncButton": {
+    "message": "Keep loading"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · synced $P2$ · full sync $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · last checked $P2$ · more files may be available",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Check for updates"
+  },
+  "completeIndexButton": {
+    "message": "Finish loading files"
+  },
+  "noIndexDescription": {
+    "message": "Find your files once, then they’ll be ready to browse whenever you return."
+  },
+  "filterAll": {
+    "message": "All"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Images"
+  },
+  "filterPdfs": {
+    "message": "PDFs"
+  },
+  "filterDocuments": {
+    "message": "Documents"
+  },
+  "filterSpreadsheets": {
+    "message": "Spreadsheets"
+  },
+  "filterPresentations": {
+    "message": "Presentations"
+  },
+  "filterArchives": {
+    "message": "Archives"
+  },
+  "filterCode": {
+    "message": "Code"
+  },
+  "filterAudio": {
+    "message": "Audio"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Other"
+  },
+  "noMatchingFiles": {
+    "message": "No matching files"
+  },
+  "indexYourLibrary": {
+    "message": "Index your Library"
+  },
+  "tryAnotherSearch": {
+    "message": "Try another search or file type."
+  },
+  "indexExplanation": {
+    "message": "Your files will appear here as soon as they’re found."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ of $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Previous"
+  },
+  "pagerPage": {
+    "message": "Page $P1$ of $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Next"
+  },
+  "fileSelected": {
+    "message": "$P1$ file selected",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ files selected",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Delete finished · $P1$ failed",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ finished · $P2$ active",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Image"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Document"
+  },
+  "typeSheet": {
+    "message": "Sheet"
+  },
+  "typeSlides": {
+    "message": "Slides"
+  },
+  "typeArchive": {
+    "message": "Archive"
+  },
+  "typeCode": {
+    "message": "Code"
+  },
+  "typeAudio": {
+    "message": "Audio"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "File"
+  },
+  "uploadControlNotFound": {
+    "message": "Upload control was not found. Reload the Library page."
+  },
+  "justNow": {
+    "message": "just now"
+  },
+  "deleteStateStarting": {
+    "message": "Starting"
+  },
+  "deleteStateDeleting": {
+    "message": "Deleting"
+  },
+  "deleteStateMoving": {
+    "message": "Moving to trash"
+  },
+  "deleteStateFinalizing": {
+    "message": "Finalizing"
+  },
+  "deleteStateRetrying": {
+    "message": "Retrying"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Library access is not ready yet. Reload the Library page once, then retry."
+  },
+  "phLibraryResponseChanged": {
+    "message": "The Library response format changed and could not be read."
+  },
+  "phIndexRequestFailed": {
+    "message": "Library index request failed ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "The observed Library request is no longer valid."
+  },
+  "phNoFilesSelected": {
+    "message": "No files were selected."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Library access is not ready. Reload the Library page and retry."
+  },
+  "phCancelled": {
+    "message": "Cancelled"
+  },
+  "phRetryLimitReached": {
+    "message": "Retry limit reached."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Library access expired. Reload the page and retry."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Delete failed ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Delete confirmation stream ended early."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” needs a refreshed index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$” is missing file metadata. Refresh the index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$” is missing folder metadata. Refresh the index.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "A selected file has no filename."
+  },
+  "previewLoading": {
+    "message": "Loading preview…"
+  },
+  "previewUnavailable": {
+    "message": "Preview unavailable"
+  },
+  "previewUnavailableDescription": {
+    "message": "This file type can’t be previewed here. You can still download it."
+  },
+  "downloadButton": {
+    "message": "Download"
+  },
+  "phFileRequestFailed": {
+    "message": "File request failed ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Support"
+  },
+  "supportTitle": {
+    "message": "Support GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "If GPT Space Manager saves you time, you can optionally support continued development and future improvements."
+  },
+  "monthlySupport": {
+    "message": "Monthly support"
+  },
+  "monthlySupportDescription": {
+    "message": "Card support is handled by Stripe in a new tab."
+  },
+  "subscribeMonthly": {
+    "message": "Subscribe · $P1$/month",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Custom"
+  },
+  "chooseCustomAmount": {
+    "message": "Choose custom amount"
+  },
+  "orDivider": {
+    "message": "or"
+  },
+  "cryptoSupport": {
+    "message": "One-time crypto support"
+  },
+  "cryptoSupportDescription": {
+    "message": "Choose a network, then copy the address."
+  },
+  "networkLabel": {
+    "message": "Network"
+  },
+  "copyAddress": {
+    "message": "Copy address"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "couldNotCopy": {
+    "message": "Couldn’t copy"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Don’t show this automatically again"
+  },
+  "supportOptionalNote": {
+    "message": "Support is optional and does not unlock features."
+  },
+  "supportCheckoutFailed": {
+    "message": "Could not open the support page."
+  },
+  "projectFilesTitle": {
+    "message": "Project files"
+  },
+  "projectFilesSubtitle": {
+    "message": "Search, filter, preview, select, and delete files from this project."
+  },
+  "searchProjectFiles": {
+    "message": "Search project files"
+  },
+  "projectFilesLoading": {
+    "message": "Loading project files…"
+  },
+  "projectFilesNoCache": {
+    "message": "Select files to preview or delete."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ project files loaded",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ file identifiers are still loading · refresh before deleting those files",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Refresh"
+  },
+  "projectNoFiles": {
+    "message": "No project files"
+  },
+  "projectAccessLoading": {
+    "message": "Project access is still loading. Try again in a moment; reload the project page if it stays unavailable."
+  },
+  "projectFileIdsLoading": {
+    "message": "Some project file identifiers are still loading. Refresh and try again."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Project upload control was not found. Reload the project page."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ selected. Deleted files are removed from this project.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Project access is not ready. Reload the project page and retry."
+  },
+  "phProjectIdMissing": {
+    "message": "Could not identify this ChatGPT project."
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” is missing its project file identifier. Refresh the project files.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Space sections"
+  },
+  "tabSuggested": {
+    "message": "Suggested"
+  },
+  "tabFavorites": {
+    "message": "Favourites"
+  },
+  "tabFolders": {
+    "message": "Folders"
+  },
+  "tabImages": {
+    "message": "Images"
+  },
+  "tabAll": {
+    "message": "All"
+  },
+  "newFolder": {
+    "message": "New folder"
+  },
+  "uploadFiles": {
+    "message": "Upload files"
+  },
+  "viewOptions": {
+    "message": "View options"
+  },
+  "listView": {
+    "message": "List view"
+  },
+  "gridView": {
+    "message": "Grid view"
+  },
+  "sortBy": {
+    "message": "Sort by"
+  },
+  "sortDirection": {
+    "message": "Reverse sort"
+  },
+  "parentFolder": {
+    "message": "Parent folder"
+  },
+  "fileActions": {
+    "message": "File actions"
+  },
+  "nativeControlsUnavailable": {
+    "message": "This action is unavailable in the current view."
+  },
+  "folderFilterLabel": {
+    "message": "Folder"
+  },
+  "folderAllOption": {
+    "message": "All folders"
+  },
+  "folderRootOption": {
+    "message": "Not in a folder"
+  },
+  "folderUnknownOption": {
+    "message": "Unknown folder"
+  },
+  "nativeOnlyDelete": {
+    "message": "Select files with complete delete metadata."
+  },
+  "unstarButton": {
+    "message": "Unstar"
+  },
+  "openButton": {
+    "message": "Open"
+  },
+  "folderBusy": {
+    "message": "Working…"
+  },
+  "nativeMoreOptions": {
+    "message": "More ChatGPT actions"
+  },
+  "folderCreated": {
+    "message": "Folder created"
+  },
+  "moveOnlyFiles": {
+    "message": "Select files with valid Library IDs. Folders cannot be moved with this action."
+  },
+  "moveNoFolders": {
+    "message": "Create a folder first or refresh the Library."
+  },
+  "folderName": {
+    "message": "Folder name"
+  },
+  "moveLimit": {
+    "message": "Move up to 250 files at a time."
+  },
+  "starButton": {
+    "message": "Star"
+  },
+  "folderLocation": {
+    "message": "Location"
+  },
+  "moveToFolder": {
+    "message": "Move to folder"
+  },
+  "renameFolder": {
+    "message": "Rename folder"
+  },
+  "folderUpdated": {
+    "message": "Folder updated"
+  },
+  "folderInvalidName": {
+    "message": "Choose a valid name without slashes."
+  },
+  "folderInvalidDestination": {
+    "message": "Choose a different folder outside this folder."
+  },
+  "spaceTitle": {
+    "message": "Spaces"
+  },
+  "spaceSubtitle": {
+    "message": "Your files and artifacts in one place"
+  },
+  "spaceSearch": {
+    "message": "Search files and artifacts"
+  },
+  "spaceSections": {
+    "message": "Space sections"
+  },
+  "spaceCreateArtifact": {
+    "message": "Create artifact"
+  },
+  "spaceNativeUnavailable": {
+    "message": "This action is unavailable in the current view."
+  },
+  "spaceMoreActions": {
+    "message": "More ChatGPT actions"
+  },
+  "spaceScopeNote": {
+    "message": "Files are cached locally. Open artifacts to manage them."
+  },
+  "spaceSectionAll": {
+    "message": "All"
+  },
+  "spaceSectionSuggested": {
+    "message": "Suggested"
+  },
+  "spaceSectionPages": {
+    "message": "Pages"
+  },
+  "spaceSectionSlides": {
+    "message": "Slides"
+  },
+  "spaceSectionSheets": {
+    "message": "Spreadsheets"
+  },
+  "spaceSectionImages": {
+    "message": "Images"
+  },
+  "spaceSectionSites": {
+    "message": "Sites"
+  },
+  "spaceSectionFavorites": {
+    "message": "Favourites"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Whiteboards"
+  },
+  "spaceSectionFiles": {
+    "message": "Files"
+  },
+  "spaceSectionFolders": {
+    "message": "Folders"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artifacts"
+  },
+  "spaceNoItems": {
+    "message": "No matching items"
+  },
+  "sourceLabel": {
+    "message": "Source"
+  },
+  "sourceUploaded": {
+    "message": "Uploaded"
+  },
+  "sourceGenerated": {
+    "message": "Generated"
+  },
+  "hideFolders": {
+    "message": "Hide folders"
+  },
+  "showFolders": {
+    "message": "Show folders"
+  },
+  "folderChecking": {
+    "message": "Checking folders…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Payment frequency"
+  },
+  "oneTimeSupport": {
+    "message": "One-time support"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Pay once via Stripe by card or another available method. No subscription is created."
+  },
+  "supportOneTimeNotReady": {
+    "message": "One-time Stripe checkout is not configured. No payment was started."
+  },
+  "clearIndexHint": {
+    "message": "Clear only the saved list. Your ChatGPT files stay untouched."
+  },
+  "expandFolder": {
+    "message": "Expand"
+  },
+  "collapseFolder": {
+    "message": "Collapse"
+  },
+  "expandRecursive": {
+    "message": "Expand recursively"
+  },
+  "collapseRecursive": {
+    "message": "Collapse recursively"
+  },
+  "deleteFolder": {
+    "message": "Delete folder"
+  },
+  "deleteFolderWarning": {
+    "message": "This removes the folder from your ChatGPT Library. Files and nested folders may also be affected. This action cannot be undone."
+  },
+  "emptyFolder": {
+    "message": "Empty folder"
+  },
+  "folderOperationFailed": {
+    "message": "Folder operation failed."
+  },
+  "sourceVerifiedNote": {
+    "message": "Only files verified by ChatGPT's source filter are shown. Other cached files may be unclassified."
+  },
+  "reconnectExtension": {
+    "message": "The extension was updated. Refresh this ChatGPT tab to reconnect."
+  },
+  "folderNotChecked": {
+    "message": "Not checked yet"
+  },
+  "folderContents": {
+    "message": "Items inside: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Moved: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Skipped: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Could not update the favourite."
+  },
+  "untitledArtifact": {
+    "message": "Untitled"
+  },
+  "folderAllReady": {
+    "message": "All folders are up to date"
+  },
+  "supportOneTimePay": {
+    "message": "Pay once · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnostics"
+  },
+  "diagnosticsDescription": {
+    "message": "Record an issue, then review and submit the redacted report. No automatic upload before confirmation."
+  },
+  "diagnosticsRecording": {
+    "message": "Recording"
+  },
+  "diagnosticsReady": {
+    "message": "Recording ready"
+  },
+  "diagnosticsIdle": {
+    "message": "Not recording"
+  },
+  "diagnosticsRecord": {
+    "message": "Record"
+  },
+  "diagnosticsReport": {
+    "message": "Report issue"
+  }
+}

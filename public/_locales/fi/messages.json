@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Hallitse ChatGPT-kirjastoa nopeammin pysyvän indeksoinnin, haun, suodattimien, joukkovalinnan ja samanaikaisen poistamisen avulla."
+  },
+  "actionTitle": {
+    "message": "Ota GPT Space Manager käyttöön tai pois käytöstä"
+  },
+  "libraryTitle": {
+    "message": "Kirjasto"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Indeksoitu ChatGPT-kirjasto"
+  },
+  "searchIndexedFiles": {
+    "message": "Hae indeksoiduista tiedostoista"
+  },
+  "clearSearch": {
+    "message": "Tyhjennä haku"
+  },
+  "newButton": {
+    "message": "Uusi"
+  },
+  "settingsTitle": {
+    "message": "Asetukset"
+  },
+  "viewButton": {
+    "message": "Näytä"
+  },
+  "detailsButton": {
+    "message": "Tiedot"
+  },
+  "noIndexYet": {
+    "message": "Ei indeksiä vielä"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indeksoi kerran, jotta voit selata kaikkia tiedostoja paikallisesti."
+  },
+  "clearIndexButton": {
+    "message": "Tyhjennä indeksi"
+  },
+  "fullSyncButton": {
+    "message": "Täysi synkronointi"
+  },
+  "indexLibraryButton": {
+    "message": "Indeksoi kirjasto"
+  },
+  "fileTypeFilters": {
+    "message": "Tiedostotyyppisuodattimet"
+  },
+  "selectVisibleFiles": {
+    "message": "Valitse näkyvät tiedostot"
+  },
+  "columnName": {
+    "message": "Nimi"
+  },
+  "columnType": {
+    "message": "Tyyppi"
+  },
+  "columnModified": {
+    "message": "Muokattu"
+  },
+  "columnSize": {
+    "message": "Koko"
+  },
+  "clearSelectionButton": {
+    "message": "Tyhjennä"
+  },
+  "deleteButton": {
+    "message": "Poista"
+  },
+  "libraryAccessLoading": {
+    "message": "Kirjaston käyttöoikeus latautuu vielä. Yritä hetken kuluttua uudelleen; lataa sivu uudelleen, jos se pysyy poissa käytöstä."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Indeksierää ei voitu tallentaa."
+  },
+  "addedNewFile": {
+    "message": "Lisättiin $P1$ uusi tiedosto.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Lisättiin $P1$ uutta tiedostoa.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Uusia tiedostoja ei löytynyt."
+  },
+  "fullSyncComplete": {
+    "message": "Täysi synkronointi valmis · $P1$ tiedostoa välimuistissa.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Synkronointi pysäytetty."
+  },
+  "syncCouldNotContinue": {
+    "message": "Synkronointia ei voitu jatkaa."
+  },
+  "localIndexCleared": {
+    "message": "Paikallinen indeksi tyhjennetty."
+  },
+  "deleteFailed": {
+    "message": "Poistaminen epäonnistui."
+  },
+  "fileRemoved": {
+    "message": "$P1$ tiedosto poistettu.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ tiedostoa poistettu.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Poistetaanko $P1$ tiedosto?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Poistetaanko $P1$ tiedostoa?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ valittu. Poistetut tiedostot poistetaan tästä kirjastosta.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ lisää",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Peruuta"
+  },
+  "deleteCount": {
+    "message": "Poista $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Valmis, epäonnistui: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Poistetaan $P1$ tiedosto",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Poistetaan $P1$ tiedostoa",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "yhteensä $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$/$P2$ valmista · $P3$ aktiivista",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "valmis"
+  },
+  "statusDeleted": {
+    "message": "poistettu"
+  },
+  "statusAlreadyGone": {
+    "message": "jo poissa"
+  },
+  "statusFailed": {
+    "message": "epäonnistui"
+  },
+  "doneButton": {
+    "message": "Valmis"
+  },
+  "hideButton": {
+    "message": "Piilota"
+  },
+  "closeButton": {
+    "message": "Sulje"
+  },
+  "preparingRequests": {
+    "message": "Valmistellaan pyyntöjä…"
+  },
+  "attemptNumber": {
+    "message": "yritys $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Rinnakkaiset poistot"
+  },
+  "parallelDeletesDescription": {
+    "message": "Kuinka monta tiedoston poistopyyntöä voidaan suorittaa samanaikaisesti."
+  },
+  "retries": {
+    "message": "Uudelleenyritykset"
+  },
+  "retriesDescription": {
+    "message": "Yritä uudelleen tilapäisten verkko-, nopeusrajoitus- ja palvelinvirheiden jälkeen."
+  },
+  "rowsPerPage": {
+    "message": "Rivejä sivulla"
+  },
+  "rowsPerPageDescription": {
+    "message": "Ohjaa vain taulukon paikallista piirtoa; koko indeksi säilyy välimuistissa."
+  },
+  "syncAutomatically": {
+    "message": "Synkronoi automaattisesti"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Näytä tallennettu indeksi heti ja tarkista sitten kirjaston uusimmilta sivuilta uudet tiedostot, kun kirjasto avataan."
+  },
+  "saveButton": {
+    "message": "Tallenna"
+  },
+  "couldNotSaveSettings": {
+    "message": "Asetuksia ei voitu tallentaa."
+  },
+  "settingsSaved": {
+    "message": "Asetukset tallennettu."
+  },
+  "checkingForNewFiles": {
+    "message": "Tarkistetaan uusia tiedostoja"
+  },
+  "syncingFullLibrary": {
+    "message": "Synkronoidaan koko kirjasto"
+  },
+  "serverStatus": {
+    "message": "palvelin $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "verkkokatkos"
+  },
+  "indexRetryMeta": {
+    "message": "Sivu $P1$ · $P2$ · yritys $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Sivu $P1$ · $P2$ uutta · $P3$ välimuistissa",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Sivu $P1$ · $P2$ välimuistissa · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Pysäytä"
+  },
+  "filesCached": {
+    "message": "$P1$ tiedostoa välimuistissa",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Synkronointi keskeytyi"
+  },
+  "quickSync": {
+    "message": "Pikasynkronointi"
+  },
+  "fullSync": {
+    "message": "Täysi synkronointi"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ pysäytettiin automaattisten uudelleenyritysten jälkeen. Tallennettu indeksi on edelleen käytettävissä.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Kirjastoa ei voitu indeksoida automaattisten uudelleenyritysten jälkeen. Yritä uudelleen."
+  },
+  "retrySyncButton": {
+    "message": "Yritä synkronointia uudelleen"
+  },
+  "continueFullSyncButton": {
+    "message": "Jatka täyttä synkronointia"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · synkronoitu $P2$ · täysi synkronointi $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · synkronoitu $P2$ · täysi synkronointi ei valmis",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Synkronoi nyt"
+  },
+  "completeIndexButton": {
+    "message": "Viimeistele indeksi"
+  },
+  "noIndexDescription": {
+    "message": "Indeksoi kerran. Sen jälkeen tallennettu luettelo näkyy heti ja pikasynkronointi tarkistaa vain uudet tiedostot."
+  },
+  "filterAll": {
+    "message": "Kaikki"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Kuvat"
+  },
+  "filterPdfs": {
+    "message": "PDF:t"
+  },
+  "filterDocuments": {
+    "message": "Asiakirjat"
+  },
+  "filterSpreadsheets": {
+    "message": "Laskentataulukot"
+  },
+  "filterPresentations": {
+    "message": "Esitykset"
+  },
+  "filterArchives": {
+    "message": "Arkistot"
+  },
+  "filterCode": {
+    "message": "Koodi"
+  },
+  "filterAudio": {
+    "message": "Ääni"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Muut"
+  },
+  "noMatchingFiles": {
+    "message": "Ei vastaavia tiedostoja"
+  },
+  "indexYourLibrary": {
+    "message": "Indeksoi kirjasto"
+  },
+  "tryAnotherSearch": {
+    "message": "Kokeile toista hakua tai tiedostotyyppiä."
+  },
+  "indexExplanation": {
+    "message": "Indeksi lukee koko kirjaston cursor-rajapinnan kautta ja säilyttää metatiedot paikallisesti nopeaa suodatusta varten."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$/$P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Edellinen"
+  },
+  "pagerPage": {
+    "message": "Sivu $P1$/$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Seuraava"
+  },
+  "fileSelected": {
+    "message": "$P1$ tiedosto valittu",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ tiedostoa valittu",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Poisto valmis · $P1$ epäonnistui",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ valmista · $P2$ aktiivista",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Kuva"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Asiakirja"
+  },
+  "typeSheet": {
+    "message": "Taulukko"
+  },
+  "typeSlides": {
+    "message": "Diat"
+  },
+  "typeArchive": {
+    "message": "Arkisto"
+  },
+  "typeCode": {
+    "message": "Koodi"
+  },
+  "typeAudio": {
+    "message": "Ääni"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "Tiedosto"
+  },
+  "uploadControlNotFound": {
+    "message": "Latausohjainta ei löytynyt. Lataa kirjastosivu uudelleen."
+  },
+  "justNow": {
+    "message": "juuri nyt"
+  },
+  "deleteStateStarting": {
+    "message": "Aloitetaan"
+  },
+  "deleteStateDeleting": {
+    "message": "Poistetaan"
+  },
+  "deleteStateMoving": {
+    "message": "Siirretään roskakoriin"
+  },
+  "deleteStateFinalizing": {
+    "message": "Viimeistellään"
+  },
+  "deleteStateRetrying": {
+    "message": "Yritetään uudelleen"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Kirjaston käyttöoikeus ei ole vielä valmis. Lataa kirjastosivu kerran uudelleen ja yritä uudelleen."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Kirjaston vastausmuoto muuttui eikä sitä voitu lukea."
+  },
+  "phIndexRequestFailed": {
+    "message": "Kirjaston indeksipyyntö epäonnistui ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Havaittu kirjastopyyntö ei ole enää kelvollinen."
+  },
+  "phNoFilesSelected": {
+    "message": "Tiedostoja ei valittu."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Kirjaston käyttöoikeus ei ole valmis. Lataa kirjastosivu uudelleen ja yritä uudelleen."
+  },
+  "phCancelled": {
+    "message": "Peruutettu"
+  },
+  "phRetryLimitReached": {
+    "message": "Uudelleenyritysten raja saavutettu."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Kirjaston käyttöoikeus vanheni. Lataa sivu uudelleen ja yritä uudelleen."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Poistaminen epäonnistui ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Poiston vahvistusvirta päättyi liian aikaisin."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” tarvitsee päivitetyn indeksin.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "Tiedoston “$P1$” metatiedot puuttuvat. Päivitä indeksi.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "Tiedoston “$P1$” kansiometatiedot puuttuvat. Päivitä indeksi.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Valitulla tiedostolla ei ole tiedostonimeä."
+  },
+  "previewLoading": {
+    "message": "Ladataan esikatselua…"
+  },
+  "previewUnavailable": {
+    "message": "Esikatselu ei ole käytettävissä"
+  },
+  "previewUnavailableDescription": {
+    "message": "Tätä tiedostotyyppiä ei voi esikatsella tässä. Voit silti ladata tiedoston."
+  },
+  "downloadButton": {
+    "message": "Lataa"
+  },
+  "phFileRequestFailed": {
+    "message": "Tiedostopyyntö epäonnistui ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Tue"
+  },
+  "supportTitle": {
+    "message": "Tue GPT Space Managerin kehitystä"
+  },
+  "supportDescription": {
+    "message": "Jos GPT Space Manager säästää aikaasi, voit halutessasi tukea jatkuvaa kehitystä ja tulevia parannuksia."
+  },
+  "monthlySupport": {
+    "message": "Kuukausittainen tuki"
+  },
+  "monthlySupportDescription": {
+    "message": "Korttimaksu käsitellään Stripen kautta uudella välilehdellä."
+  },
+  "subscribeMonthly": {
+    "message": "Tilaa · $P1$/kk",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Mukautettu"
+  },
+  "chooseCustomAmount": {
+    "message": "Valitse mukautettu summa"
+  },
+  "orDivider": {
+    "message": "tai"
+  },
+  "cryptoSupport": {
+    "message": "Kertaluonteinen kryptotuki"
+  },
+  "cryptoSupportDescription": {
+    "message": "Valitse verkko ja kopioi osoite."
+  },
+  "networkLabel": {
+    "message": "Verkko"
+  },
+  "copyAddress": {
+    "message": "Kopioi osoite"
+  },
+  "copied": {
+    "message": "Kopioitu"
+  },
+  "couldNotCopy": {
+    "message": "Kopiointi epäonnistui"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Älä näytä tätä enää automaattisesti"
+  },
+  "supportOptionalNote": {
+    "message": "Tuki on vapaaehtoista eikä avaa ominaisuuksia."
+  },
+  "supportCheckoutFailed": {
+    "message": "Tukisivua ei voitu avata."
+  },
+  "projectFilesTitle": {
+    "message": "Projektitiedostot"
+  },
+  "projectFilesSubtitle": {
+    "message": "Hae, suodata, esikatsele, valitse ja poista tämän projektin tiedostoja."
+  },
+  "searchProjectFiles": {
+    "message": "Hae projektitiedostoja"
+  },
+  "projectFilesLoading": {
+    "message": "Ladataan projektitiedostoja…"
+  },
+  "projectFilesNoCache": {
+    "message": "Valitse tiedostoja esikatselua tai poistamista varten."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ projektitiedostoa ladattu",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ tiedostotunnusta latautuu vielä · päivitä ennen näiden tiedostojen poistamista",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Päivitä"
+  },
+  "projectNoFiles": {
+    "message": "Ei projektitiedostoja"
+  },
+  "projectAccessLoading": {
+    "message": "Projektin käyttöoikeus latautuu vielä. Yritä hetken kuluttua uudelleen; lataa projektisivu uudelleen, jos se ei edelleenkään ole käytettävissä."
+  },
+  "projectFileIdsLoading": {
+    "message": "Jotkin projektitiedostojen tunnukset latautuvat vielä. Päivitä ja yritä uudelleen."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Projektin latauspainiketta ei löytynyt. Lataa projektisivu uudelleen."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ valittu. Poistetut tiedostot poistetaan tästä projektista.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Projektin käyttöoikeus ei ole valmis. Lataa projektisivu uudelleen ja yritä uudelleen."
+  },
+  "phProjectIdMissing": {
+    "message": "Tätä ChatGPT-projektia ei voitu tunnistaa."
+  },
+  "phProjectFileMetadata": {
+    "message": "Tiedostolta “$P1$” puuttuu projektitiedoston tunnus. Päivitä projektitiedostot.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Tilan osiot"
+  },
+  "tabSuggested": {
+    "message": "Ehdotetut"
+  },
+  "tabFavorites": {
+    "message": "Suosikit"
+  },
+  "tabFolders": {
+    "message": "Kansiot"
+  },
+  "tabImages": {
+    "message": "Kuvat"
+  },
+  "tabAll": {
+    "message": "Kaikki"
+  },
+  "newFolder": {
+    "message": "Uusi kansio"
+  },
+  "uploadFiles": {
+    "message": "Lataa tiedostoja"
+  },
+  "viewOptions": {
+    "message": "Näkymän asetukset"
+  },
+  "listView": {
+    "message": "Luettelonäkymä"
+  },
+  "gridView": {
+    "message": "Ruudukkonäkymä"
+  },
+  "sortBy": {
+    "message": "Lajitteluperuste"
+  },
+  "sortDirection": {
+    "message": "Käänteinen järjestys"
+  },
+  "parentFolder": {
+    "message": "Yläkansio"
+  },
+  "fileActions": {
+    "message": "Tiedostotoiminnot"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Toiminto ei ole käytettävissä nykyisessä näkymässä."
+  },
+  "folderFilterLabel": {
+    "message": "Kansio"
+  },
+  "folderAllOption": {
+    "message": "Kaikki kansiot"
+  },
+  "folderRootOption": {
+    "message": "Ei kansiossa"
+  },
+  "folderUnknownOption": {
+    "message": "Tuntematon kansio"
+  },
+  "nativeOnlyDelete": {
+    "message": "Valitse tiedostot, joiden poistotiedot ovat täydelliset."
+  },
+  "unstarButton": {
+    "message": "Poista suosikeista"
+  },
+  "openButton": {
+    "message": "Avaa"
+  },
+  "folderBusy": {
+    "message": "Käsitellään…"
+  },
+  "nativeMoreOptions": {
+    "message": "Lisää ChatGPT-toimintoja"
+  },
+  "folderCreated": {
+    "message": "Kansio luotu"
+  },
+  "moveOnlyFiles": {
+    "message": "Valitse tiedostot, joilla on kelvollinen kirjastotunnus. Tällä toiminnolla ei voi siirtää kansioita."
+  },
+  "moveNoFolders": {
+    "message": "Luo ensin kansio tai päivitä kirjasto."
+  },
+  "folderName": {
+    "message": "Kansion nimi"
+  },
+  "moveLimit": {
+    "message": "Siirrä enintään 250 tiedostoa kerralla."
+  },
+  "starButton": {
+    "message": "Lisää suosikkeihin"
+  },
+  "folderLocation": {
+    "message": "Sijainti"
+  },
+  "moveToFolder": {
+    "message": "Siirrä kansioon"
+  },
+  "renameFolder": {
+    "message": "Nimeä kansio uudelleen"
+  },
+  "folderUpdated": {
+    "message": "Kansio päivitetty"
+  },
+  "folderInvalidName": {
+    "message": "Valitse kelvollinen nimi ilman vinoviivoja."
+  },
+  "folderInvalidDestination": {
+    "message": "Valitse toinen kansio tämän kansion ulkopuolelta."
+  },
+  "spaceTitle": {
+    "message": "Tilat"
+  },
+  "spaceSubtitle": {
+    "message": "Tiedostosi ja artefaktisi yhdessä paikassa"
+  },
+  "spaceSearch": {
+    "message": "Hae tiedostoja ja artefakteja"
+  },
+  "spaceSections": {
+    "message": "Tilan osiot"
+  },
+  "spaceCreateArtifact": {
+    "message": "Luo artefakti"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Toiminto ei ole käytettävissä nykyisessä näkymässä."
+  },
+  "spaceMoreActions": {
+    "message": "Lisää ChatGPT-toimintoja"
+  },
+  "spaceScopeNote": {
+    "message": "Tiedostot tallennetaan paikalliseen välimuistiin. Hallitse artefakteja avaamalla ne."
+  },
+  "spaceSectionAll": {
+    "message": "Kaikki"
+  },
+  "spaceSectionSuggested": {
+    "message": "Ehdotetut"
+  },
+  "spaceSectionPages": {
+    "message": "Sivut"
+  },
+  "spaceSectionSlides": {
+    "message": "Diat"
+  },
+  "spaceSectionSheets": {
+    "message": "Laskentataulukot"
+  },
+  "spaceSectionImages": {
+    "message": "Kuvat"
+  },
+  "spaceSectionSites": {
+    "message": "Sivustot"
+  },
+  "spaceSectionFavorites": {
+    "message": "Suosikit"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Luonnostaulut"
+  },
+  "spaceSectionFiles": {
+    "message": "Tiedostot"
+  },
+  "spaceSectionFolders": {
+    "message": "Kansiot"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artefaktit"
+  },
+  "spaceNoItems": {
+    "message": "Ei vastaavia kohteita"
+  },
+  "sourceLabel": {
+    "message": "Lähde"
+  },
+  "sourceUploaded": {
+    "message": "Ladatut"
+  },
+  "sourceGenerated": {
+    "message": "Luodut"
+  },
+  "hideFolders": {
+    "message": "Piilota kansiot"
+  },
+  "showFolders": {
+    "message": "Näytä kansiot"
+  },
+  "folderChecking": {
+    "message": "Tarkistetaan kansioita…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Maksuväli"
+  },
+  "oneTimeSupport": {
+    "message": "Kertaluonteinen tuki"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Maksa kerran Stripen kautta kortilla tai muulla saatavilla olevalla tavalla. Tilausta ei luoda."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Stripen kertamaksua ei ole määritetty. Maksua ei aloitettu."
+  },
+  "clearIndexHint": {
+    "message": "Tyhjennä vain tallennettu luettelo. ChatGPT-tiedostosi säilyvät ennallaan."
+  },
+  "expandFolder": {
+    "message": "Laajenna"
+  },
+  "collapseFolder": {
+    "message": "Pienennä"
+  },
+  "expandRecursive": {
+    "message": "Laajenna kaikki alikansiot"
+  },
+  "collapseRecursive": {
+    "message": "Pienennä kaikki alikansiot"
+  },
+  "deleteFolder": {
+    "message": "Poista kansio"
+  },
+  "deleteFolderWarning": {
+    "message": "Tämä poistaa kansion ChatGPT-kirjastostasi. Myös tiedostot ja alikansiot voivat muuttua tai poistua. Toimintoa ei voi kumota."
+  },
+  "emptyFolder": {
+    "message": "Tyhjä kansio"
+  },
+  "folderOperationFailed": {
+    "message": "Kansiotoiminto epäonnistui."
+  },
+  "sourceVerifiedNote": {
+    "message": "Vain ChatGPT:n lähdesuodattimen vahvistamat tiedostot näytetään. Muut välimuistissa olevat tiedostot voivat olla luokittelemattomia."
+  },
+  "reconnectExtension": {
+    "message": "Laajennus päivitettiin. Lataa tämä ChatGPT-välilehti uudelleen yhteyden palauttamiseksi."
+  },
+  "folderNotChecked": {
+    "message": "Ei vielä tarkistettu"
+  },
+  "folderContents": {
+    "message": "Kansiossa olevia kohteita: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Siirretty: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Ohitettu: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Suosikkia ei voitu päivittää."
+  },
+  "untitledArtifact": {
+    "message": "Nimetön"
+  },
+  "folderAllReady": {
+    "message": "Kaikki kansiot ovat ajan tasalla"
+  },
+  "supportOneTimePay": {
+    "message": "Maksa kerran · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Vianmääritys"
+  },
+  "diagnosticsDescription": {
+    "message": "Tallenna ongelma, tarkista siistitty raportti ja lähetä se. Mitään ei ladata ennen vahvistusta."
+  },
+  "diagnosticsRecording": {
+    "message": "Tallennetaan"
+  },
+  "diagnosticsReady": {
+    "message": "Tallenne valmis"
+  },
+  "diagnosticsIdle": {
+    "message": "Ei tallennusta"
+  },
+  "diagnosticsRecord": {
+    "message": "Tallenna"
+  },
+  "diagnosticsReport": {
+    "message": "Ilmoita ongelmasta"
+  }
+}

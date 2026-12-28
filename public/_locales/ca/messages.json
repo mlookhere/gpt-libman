@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Gestiona la Biblioteca de ChatGPT més ràpidament amb indexació persistent, cerca, filtres, selecció massiva i supressió simultània."
+  },
+  "actionTitle": {
+    "message": "Activa o desactiva GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Biblioteca"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Biblioteca de ChatGPT indexada"
+  },
+  "searchIndexedFiles": {
+    "message": "Cerca fitxers indexats"
+  },
+  "clearSearch": {
+    "message": "Esborra la cerca"
+  },
+  "newButton": {
+    "message": "Nou"
+  },
+  "settingsTitle": {
+    "message": "Configuració"
+  },
+  "viewButton": {
+    "message": "Mostra"
+  },
+  "detailsButton": {
+    "message": "Detalls"
+  },
+  "noIndexYet": {
+    "message": "Encara no hi ha índex"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indexa una vegada per explorar tots els fitxers localment."
+  },
+  "clearIndexButton": {
+    "message": "Esborra l’índex"
+  },
+  "fullSyncButton": {
+    "message": "Sincronització completa"
+  },
+  "indexLibraryButton": {
+    "message": "Indexa la Biblioteca"
+  },
+  "fileTypeFilters": {
+    "message": "Filtres de tipus de fitxer"
+  },
+  "selectVisibleFiles": {
+    "message": "Selecciona els fitxers visibles"
+  },
+  "columnName": {
+    "message": "Nom"
+  },
+  "columnType": {
+    "message": "Tipus"
+  },
+  "columnModified": {
+    "message": "Modificat"
+  },
+  "columnSize": {
+    "message": "Mida"
+  },
+  "clearSelectionButton": {
+    "message": "Neteja"
+  },
+  "deleteButton": {
+    "message": "Suprimeix"
+  },
+  "libraryAccessLoading": {
+    "message": "L’accés a la Biblioteca encara s’està carregant. Torna-ho a provar d’aquí un moment; recarrega la pàgina si continua sense estar disponible."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "No s’ha pogut desar el lot de l’índex."
+  },
+  "addedNewFile": {
+    "message": "S’ha afegit $P1$ fitxer nou.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "S’han afegit $P1$ fitxers nous.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "No s’han trobat fitxers nous."
+  },
+  "fullSyncComplete": {
+    "message": "Sincronització completa finalitzada · $P1$ fitxers a la memòria cau.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Sincronització aturada."
+  },
+  "syncCouldNotContinue": {
+    "message": "La sincronització no ha pogut continuar."
+  },
+  "localIndexCleared": {
+    "message": "Índex local esborrat."
+  },
+  "deleteFailed": {
+    "message": "La supressió ha fallat."
+  },
+  "fileRemoved": {
+    "message": "S’ha eliminat $P1$ fitxer.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "S’han eliminat $P1$ fitxers.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Vols suprimir $P1$ fitxer?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Vols suprimir $P1$ fitxers?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ seleccionat. Els fitxers suprimits s’eliminen d’aquesta Biblioteca.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ més",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Cancel·la"
+  },
+  "deleteCount": {
+    "message": "Suprimeix $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Finalitzat amb $P1$ error(s)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "S’està suprimint $P1$ fitxer",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "S’estan suprimint $P1$ fitxers",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "$P1$ en total",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P1$ de $P2$ finalitzats · $P3$ actius",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "finalitzats"
+  },
+  "statusDeleted": {
+    "message": "suprimits"
+  },
+  "statusAlreadyGone": {
+    "message": "ja no hi són"
+  },
+  "statusFailed": {
+    "message": "fallits"
+  },
+  "doneButton": {
+    "message": "Fet"
+  },
+  "hideButton": {
+    "message": "Amaga"
+  },
+  "closeButton": {
+    "message": "Tanca"
+  },
+  "preparingRequests": {
+    "message": "S’estan preparant les sol·licituds…"
+  },
+  "attemptNumber": {
+    "message": "intent $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Supressions paral·leles"
+  },
+  "parallelDeletesDescription": {
+    "message": "Quantes sol·licituds de supressió de fitxers es poden executar alhora."
+  },
+  "retries": {
+    "message": "Reintents"
+  },
+  "retriesDescription": {
+    "message": "Torna-ho a provar després d’errors temporals de xarxa, límit de velocitat i servidor."
+  },
+  "rowsPerPage": {
+    "message": "Files per pàgina"
+  },
+  "rowsPerPageDescription": {
+    "message": "Només controla la representació local de la taula; l’índex complet continua a la memòria cau."
+  },
+  "syncAutomatically": {
+    "message": "Sincronitza automàticament"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Mostra l’índex desat immediatament i després comprova les pàgines més recents de la Biblioteca per trobar fitxers nous quan s’obre."
+  },
+  "saveButton": {
+    "message": "Desa"
+  },
+  "couldNotSaveSettings": {
+    "message": "No s’ha pogut desar la configuració."
+  },
+  "settingsSaved": {
+    "message": "Configuració desada."
+  },
+  "checkingForNewFiles": {
+    "message": "S’estan cercant fitxers nous"
+  },
+  "syncingFullLibrary": {
+    "message": "S’està sincronitzant tota la Biblioteca"
+  },
+  "serverStatus": {
+    "message": "servidor $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "interrupció de xarxa"
+  },
+  "indexRetryMeta": {
+    "message": "Pàgina $P1$ · $P2$ · reintent $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Pàgina $P1$ · $P2$ nous · $P3$ a la memòria cau",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Pàgina $P1$ · $P2$ a la memòria cau · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Atura"
+  },
+  "filesCached": {
+    "message": "$P1$ fitxers a la memòria cau",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Sincronització interrompuda"
+  },
+  "quickSync": {
+    "message": "Sincronització ràpida"
+  },
+  "fullSync": {
+    "message": "Sincronització completa"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ s’ha aturat després dels reintents automàtics. L’índex desat continua disponible.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "No s’ha pogut indexar la Biblioteca després dels reintents automàtics. Torna-ho a provar."
+  },
+  "retrySyncButton": {
+    "message": "Torna a intentar la sincronització"
+  },
+  "continueFullSyncButton": {
+    "message": "Continua la sincronització completa"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · sincronitzat $P2$ · sincronització completa $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · sincronitzat $P2$ · sincronització completa no finalitzada",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Sincronitza ara"
+  },
+  "completeIndexButton": {
+    "message": "Completa l’índex"
+  },
+  "noIndexDescription": {
+    "message": "Indexa una vegada. Després, la llista desada apareix immediatament i la sincronització ràpida només comprova si hi ha fitxers nous."
+  },
+  "filterAll": {
+    "message": "Tots"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Imatges"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "Documents"
+  },
+  "filterSpreadsheets": {
+    "message": "Fulls de càlcul"
+  },
+  "filterPresentations": {
+    "message": "Presentacions"
+  },
+  "filterArchives": {
+    "message": "Arxius comprimits"
+  },
+  "filterCode": {
+    "message": "Codi"
+  },
+  "filterAudio": {
+    "message": "Àudio"
+  },
+  "filterVideo": {
+    "message": "Vídeo"
+  },
+  "filterOther": {
+    "message": "Altres"
+  },
+  "noMatchingFiles": {
+    "message": "No hi ha fitxers coincidents"
+  },
+  "indexYourLibrary": {
+    "message": "Indexa la Biblioteca"
+  },
+  "tryAnotherSearch": {
+    "message": "Prova una altra cerca o un altre tipus de fitxer."
+  },
+  "indexExplanation": {
+    "message": "L’índex llegeix tota la Biblioteca mitjançant l’API de cursor i conserva les metadades localment per filtrar ràpidament."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ de $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Anterior"
+  },
+  "pagerPage": {
+    "message": "Pàgina $P1$ de $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Següent"
+  },
+  "fileSelected": {
+    "message": "$P1$ fitxer seleccionat",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ fitxers seleccionats",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Supressió finalitzada · $P1$ fallits",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ finalitzats · $P2$ actius",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Imatge"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Document"
+  },
+  "typeSheet": {
+    "message": "Full"
+  },
+  "typeSlides": {
+    "message": "Diapositives"
+  },
+  "typeArchive": {
+    "message": "Arxiu comprimit"
+  },
+  "typeCode": {
+    "message": "Codi"
+  },
+  "typeAudio": {
+    "message": "Àudio"
+  },
+  "typeVideo": {
+    "message": "Vídeo"
+  },
+  "fileGeneric": {
+    "message": "Fitxer"
+  },
+  "uploadControlNotFound": {
+    "message": "No s’ha trobat el control de pujada. Recarrega la pàgina de la Biblioteca."
+  },
+  "justNow": {
+    "message": "ara mateix"
+  },
+  "deleteStateStarting": {
+    "message": "Iniciant"
+  },
+  "deleteStateDeleting": {
+    "message": "Suprimint"
+  },
+  "deleteStateMoving": {
+    "message": "Movent a la paperera"
+  },
+  "deleteStateFinalizing": {
+    "message": "Finalitzant"
+  },
+  "deleteStateRetrying": {
+    "message": "Reintentant"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "L’accés a la Biblioteca encara no està preparat. Recarrega una vegada la pàgina de la Biblioteca i torna-ho a provar."
+  },
+  "phLibraryResponseChanged": {
+    "message": "El format de resposta de la Biblioteca ha canviat i no s’ha pogut llegir."
+  },
+  "phIndexRequestFailed": {
+    "message": "La sol·licitud d’índex de la Biblioteca ha fallat ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "La sol·licitud observada de la Biblioteca ja no és vàlida."
+  },
+  "phNoFilesSelected": {
+    "message": "No s’ha seleccionat cap fitxer."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "L’accés a la Biblioteca no està preparat. Recarrega la pàgina de la Biblioteca i torna-ho a provar."
+  },
+  "phCancelled": {
+    "message": "Cancel·lat"
+  },
+  "phRetryLimitReached": {
+    "message": "S’ha assolit el límit de reintents."
+  },
+  "phLibraryAccessExpired": {
+    "message": "L’accés a la Biblioteca ha caducat. Recarrega la pàgina i torna-ho a provar."
+  },
+  "phDeleteFailedStatus": {
+    "message": "La supressió ha fallat ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "El flux de confirmació de supressió ha acabat abans d’hora."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "«$P1$» necessita un índex actualitzat.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "A «$P1$» li falten metadades de fitxer. Actualitza l’índex.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "A «$P1$» li falten metadades de carpeta. Actualitza l’índex.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Un fitxer seleccionat no té nom de fitxer."
+  },
+  "previewLoading": {
+    "message": "S’està carregant la previsualització…"
+  },
+  "previewUnavailable": {
+    "message": "Previsualització no disponible"
+  },
+  "previewUnavailableDescription": {
+    "message": "Aquest tipus de fitxer no es pot previsualitzar aquí. Encara el pots baixar."
+  },
+  "downloadButton": {
+    "message": "Baixa"
+  },
+  "phFileRequestFailed": {
+    "message": "La sol·licitud del fitxer ha fallat ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Dona suport"
+  },
+  "supportTitle": {
+    "message": "Dona suport al desenvolupament de GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Si GPT Space Manager t’estalvia temps, pots donar suport opcionalment al desenvolupament continu i a futures millores."
+  },
+  "monthlySupport": {
+    "message": "Suport mensual"
+  },
+  "monthlySupportDescription": {
+    "message": "El suport amb targeta es processa amb Stripe en una pestanya nova."
+  },
+  "subscribeMonthly": {
+    "message": "Subscriu-m’hi · $P1$/mes",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Personalitzat"
+  },
+  "chooseCustomAmount": {
+    "message": "Tria un import personalitzat"
+  },
+  "orDivider": {
+    "message": "o"
+  },
+  "cryptoSupport": {
+    "message": "Suport puntual amb criptomoneda"
+  },
+  "cryptoSupportDescription": {
+    "message": "Tria una xarxa i copia l’adreça."
+  },
+  "networkLabel": {
+    "message": "Xarxa"
+  },
+  "copyAddress": {
+    "message": "Copia l’adreça"
+  },
+  "copied": {
+    "message": "Copiat"
+  },
+  "couldNotCopy": {
+    "message": "No s’ha pogut copiar"
+  },
+  "dontShowSupportPrompt": {
+    "message": "No ho tornis a mostrar automàticament"
+  },
+  "supportOptionalNote": {
+    "message": "El suport és opcional i no desbloqueja funcions."
+  },
+  "supportCheckoutFailed": {
+    "message": "No s’ha pogut obrir la pàgina de suport."
+  },
+  "projectFilesTitle": {
+    "message": "Fitxers del projecte"
+  },
+  "projectFilesSubtitle": {
+    "message": "Cerca, filtra, previsualitza, selecciona i elimina fitxers d'aquest projecte."
+  },
+  "searchProjectFiles": {
+    "message": "Cerca fitxers del projecte"
+  },
+  "projectFilesLoading": {
+    "message": "S'estan carregant els fitxers del projecte…"
+  },
+  "projectFilesNoCache": {
+    "message": "Selecciona fitxers per previsualitzar-los o eliminar-los."
+  },
+  "projectFilesLoaded": {
+    "message": "S'han carregat $P1$ fitxers del projecte",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ identificadors de fitxer encara s'estan carregant · actualitza abans d'eliminar aquests fitxers",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Actualitza"
+  },
+  "projectNoFiles": {
+    "message": "No hi ha fitxers del projecte"
+  },
+  "projectAccessLoading": {
+    "message": "L'accés al projecte encara s'està carregant. Torna-ho a provar d'aquí a un moment; recarrega la pàgina del projecte si continua sense estar disponible."
+  },
+  "projectFileIdsLoading": {
+    "message": "Alguns identificadors de fitxers del projecte encara s'estan carregant. Actualitza i torna-ho a provar."
+  },
+  "projectUploadControlNotFound": {
+    "message": "No s'ha trobat el control de càrrega del projecte. Recarrega la pàgina del projecte."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ seleccionats. Els fitxers eliminats se suprimeixen d'aquest projecte.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "L'accés al projecte no està preparat. Recarrega la pàgina del projecte i torna-ho a provar."
+  },
+  "phProjectIdMissing": {
+    "message": "No s'ha pogut identificar aquest projecte de ChatGPT."
+  },
+  "phProjectFileMetadata": {
+    "message": "A «$P1$» li falta l'identificador de fitxer del projecte. Actualitza els fitxers del projecte.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Seccions de l’espai"
+  },
+  "tabSuggested": {
+    "message": "Suggerits"
+  },
+  "tabFavorites": {
+    "message": "Preferits"
+  },
+  "tabFolders": {
+    "message": "Carpetes"
+  },
+  "tabImages": {
+    "message": "Imatges"
+  },
+  "tabAll": {
+    "message": "Tots"
+  },
+  "newFolder": {
+    "message": "Carpeta nova"
+  },
+  "uploadFiles": {
+    "message": "Puja fitxers"
+  },
+  "viewOptions": {
+    "message": "Opcions de vista"
+  },
+  "listView": {
+    "message": "Vista de llista"
+  },
+  "gridView": {
+    "message": "Vista de quadrícula"
+  },
+  "sortBy": {
+    "message": "Ordena per"
+  },
+  "sortDirection": {
+    "message": "Inverteix l’ordre"
+  },
+  "parentFolder": {
+    "message": "Carpeta superior"
+  },
+  "fileActions": {
+    "message": "Accions del fitxer"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Aquesta acció no està disponible en la vista actual."
+  },
+  "folderFilterLabel": {
+    "message": "Carpeta"
+  },
+  "folderAllOption": {
+    "message": "Totes les carpetes"
+  },
+  "folderRootOption": {
+    "message": "Fora de carpetes"
+  },
+  "folderUnknownOption": {
+    "message": "Carpeta desconeguda"
+  },
+  "nativeOnlyDelete": {
+    "message": "Selecciona fitxers amb totes les dades necessàries per suprimir-los."
+  },
+  "unstarButton": {
+    "message": "Treu dels preferits"
+  },
+  "openButton": {
+    "message": "Obre"
+  },
+  "folderBusy": {
+    "message": "En curs…"
+  },
+  "nativeMoreOptions": {
+    "message": "Més accions de ChatGPT"
+  },
+  "folderCreated": {
+    "message": "Carpeta creada"
+  },
+  "moveOnlyFiles": {
+    "message": "Selecciona fitxers amb identificadors de biblioteca vàlids. Aquesta acció no permet moure carpetes."
+  },
+  "moveNoFolders": {
+    "message": "Crea primer una carpeta o actualitza la biblioteca."
+  },
+  "folderName": {
+    "message": "Nom de la carpeta"
+  },
+  "moveLimit": {
+    "message": "Mou fins a 250 fitxers alhora."
+  },
+  "starButton": {
+    "message": "Afegeix als preferits"
+  },
+  "folderLocation": {
+    "message": "Ubicació"
+  },
+  "moveToFolder": {
+    "message": "Mou a una carpeta"
+  },
+  "renameFolder": {
+    "message": "Canvia el nom de la carpeta"
+  },
+  "folderUpdated": {
+    "message": "Carpeta actualitzada"
+  },
+  "folderInvalidName": {
+    "message": "Tria un nom vàlid sense barres inclinades."
+  },
+  "folderInvalidDestination": {
+    "message": "Tria una altra carpeta fora d’aquesta carpeta."
+  },
+  "spaceTitle": {
+    "message": "Espais"
+  },
+  "spaceSubtitle": {
+    "message": "Els teus fitxers i artefactes en un sol lloc"
+  },
+  "spaceSearch": {
+    "message": "Cerca fitxers i artefactes"
+  },
+  "spaceSections": {
+    "message": "Seccions de l’espai"
+  },
+  "spaceCreateArtifact": {
+    "message": "Crea un artefacte"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Aquesta acció no està disponible en la vista actual."
+  },
+  "spaceMoreActions": {
+    "message": "Més accions de ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "Els fitxers es desen a la memòria cau local. Obre els artefactes per gestionar-los."
+  },
+  "spaceSectionAll": {
+    "message": "Tots"
+  },
+  "spaceSectionSuggested": {
+    "message": "Suggerits"
+  },
+  "spaceSectionPages": {
+    "message": "Pàgines"
+  },
+  "spaceSectionSlides": {
+    "message": "Diapositives"
+  },
+  "spaceSectionSheets": {
+    "message": "Fulls de càlcul"
+  },
+  "spaceSectionImages": {
+    "message": "Imatges"
+  },
+  "spaceSectionSites": {
+    "message": "Llocs web"
+  },
+  "spaceSectionFavorites": {
+    "message": "Preferits"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Pissarres blanques"
+  },
+  "spaceSectionFiles": {
+    "message": "Fitxers"
+  },
+  "spaceSectionFolders": {
+    "message": "Carpetes"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artefactes"
+  },
+  "spaceNoItems": {
+    "message": "No hi ha elements coincidents"
+  },
+  "sourceLabel": {
+    "message": "Origen"
+  },
+  "sourceUploaded": {
+    "message": "Pujats"
+  },
+  "sourceGenerated": {
+    "message": "Generats"
+  },
+  "hideFolders": {
+    "message": "Amaga les carpetes"
+  },
+  "showFolders": {
+    "message": "Mostra les carpetes"
+  },
+  "folderChecking": {
+    "message": "S’estan comprovant les carpetes…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Freqüència de pagament"
+  },
+  "oneTimeSupport": {
+    "message": "Suport puntual"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Paga una sola vegada amb Stripe, amb targeta o un altre mètode disponible. No es crea cap subscripció."
+  },
+  "supportOneTimeNotReady": {
+    "message": "El pagament puntual amb Stripe no està configurat. No s’ha iniciat cap pagament."
+  },
+  "clearIndexHint": {
+    "message": "Esborra només la llista desada. Els fitxers de ChatGPT no es modificaran."
+  },
+  "expandFolder": {
+    "message": "Desplega"
+  },
+  "collapseFolder": {
+    "message": "Plega"
+  },
+  "expandRecursive": {
+    "message": "Desplega totes les subcarpetes"
+  },
+  "collapseRecursive": {
+    "message": "Plega totes les subcarpetes"
+  },
+  "deleteFolder": {
+    "message": "Suprimeix la carpeta"
+  },
+  "deleteFolderWarning": {
+    "message": "Això elimina la carpeta de la biblioteca de ChatGPT. També es poden veure afectats els fitxers i les subcarpetes. Aquesta acció no es pot desfer."
+  },
+  "emptyFolder": {
+    "message": "Carpeta buida"
+  },
+  "folderOperationFailed": {
+    "message": "L’operació de carpeta ha fallat."
+  },
+  "sourceVerifiedNote": {
+    "message": "Només es mostren els fitxers verificats pel filtre d’origen de ChatGPT. Altres fitxers de la memòria cau poden quedar sense classificar."
+  },
+  "reconnectExtension": {
+    "message": "L’extensió s’ha actualitzat. Actualitza aquesta pestanya de ChatGPT per tornar a connectar."
+  },
+  "folderNotChecked": {
+    "message": "Encara no s’ha comprovat"
+  },
+  "folderContents": {
+    "message": "Elements dins la carpeta: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Moguts: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Omesos: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "No s’ha pogut actualitzar el preferit."
+  },
+  "untitledArtifact": {
+    "message": "Sense títol"
+  },
+  "folderAllReady": {
+    "message": "Totes les carpetes estan actualitzades"
+  },
+  "supportOneTimePay": {
+    "message": "Paga una vegada · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnòstic"
+  },
+  "diagnosticsDescription": {
+    "message": "Enregistreu el problema i reviseu i envieu l'informe anonimitzat. No es puja abans de confirmar."
+  },
+  "diagnosticsRecording": {
+    "message": "Enregistrant"
+  },
+  "diagnosticsReady": {
+    "message": "Enregistrament a punt"
+  },
+  "diagnosticsIdle": {
+    "message": "Sense enregistrament"
+  },
+  "diagnosticsRecord": {
+    "message": "Enregistra"
+  },
+  "diagnosticsReport": {
+    "message": "Informa d'un problema"
+  }
+}

@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Διαχειριστείτε τη Βιβλιοθήκη ChatGPT πιο γρήγορα με μόνιμη ευρετηρίαση, αναζήτηση, φίλτρα, μαζική επιλογή και ταυτόχρονη διαγραφή."
+  },
+  "actionTitle": {
+    "message": "Εναλλαγή GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Βιβλιοθήκη"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Ευρετηριασμένη Βιβλιοθήκη ChatGPT"
+  },
+  "searchIndexedFiles": {
+    "message": "Αναζήτηση ευρετηριασμένων αρχείων"
+  },
+  "clearSearch": {
+    "message": "Εκκαθάριση αναζήτησης"
+  },
+  "newButton": {
+    "message": "Νέο"
+  },
+  "settingsTitle": {
+    "message": "Ρυθμίσεις"
+  },
+  "viewButton": {
+    "message": "Προβολή"
+  },
+  "detailsButton": {
+    "message": "Λεπτομέρειες"
+  },
+  "noIndexYet": {
+    "message": "Δεν υπάρχει ακόμη ευρετήριο"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Δημιουργήστε το ευρετήριο μία φορά για να περιηγείστε σε όλα τα αρχεία τοπικά."
+  },
+  "clearIndexButton": {
+    "message": "Εκκαθάριση ευρετηρίου"
+  },
+  "fullSyncButton": {
+    "message": "Πλήρης συγχρονισμός"
+  },
+  "indexLibraryButton": {
+    "message": "Ευρετηρίαση Βιβλιοθήκης"
+  },
+  "fileTypeFilters": {
+    "message": "Φίλτρα τύπου αρχείου"
+  },
+  "selectVisibleFiles": {
+    "message": "Επιλογή ορατών αρχείων"
+  },
+  "columnName": {
+    "message": "Όνομα"
+  },
+  "columnType": {
+    "message": "Τύπος"
+  },
+  "columnModified": {
+    "message": "Τροποποιήθηκε"
+  },
+  "columnSize": {
+    "message": "Μέγεθος"
+  },
+  "clearSelectionButton": {
+    "message": "Εκκαθάριση"
+  },
+  "deleteButton": {
+    "message": "Διαγραφή"
+  },
+  "libraryAccessLoading": {
+    "message": "Η πρόσβαση στη Βιβλιοθήκη εξακολουθεί να φορτώνεται. Δοκιμάστε ξανά σε λίγο· αν παραμένει μη διαθέσιμη, επαναφορτώστε τη σελίδα."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Δεν ήταν δυνατή η αποθήκευση της παρτίδας ευρετηρίου."
+  },
+  "addedNewFile": {
+    "message": "Προστέθηκε $P1$ νέο αρχείο.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Προστέθηκαν $P1$ νέα αρχεία.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Δεν βρέθηκαν νέα αρχεία."
+  },
+  "fullSyncComplete": {
+    "message": "Ο πλήρης συγχρονισμός ολοκληρώθηκε · $P1$ αρχεία στην προσωρινή μνήμη.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Ο συγχρονισμός διακόπηκε."
+  },
+  "syncCouldNotContinue": {
+    "message": "Δεν ήταν δυνατή η συνέχιση του συγχρονισμού."
+  },
+  "localIndexCleared": {
+    "message": "Το τοπικό ευρετήριο εκκαθαρίστηκε."
+  },
+  "deleteFailed": {
+    "message": "Η διαγραφή απέτυχε."
+  },
+  "fileRemoved": {
+    "message": "Αφαιρέθηκε $P1$ αρχείο.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "Αφαιρέθηκαν $P1$ αρχεία.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Να διαγραφεί $P1$ αρχείο;",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Να διαγραφούν $P1$ αρχεία;",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "Επιλέχθηκαν $P1$. Τα διαγραμμένα αρχεία αφαιρούνται από αυτή τη Βιβλιοθήκη.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ ακόμη",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Ακύρωση"
+  },
+  "deleteCount": {
+    "message": "Διαγραφή $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Ολοκληρώθηκε με $P1$ αποτυχίες",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Διαγραφή $P1$ αρχείου",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Διαγραφή $P1$ αρχείων",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "$P1$ συνολικά",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "Ολοκληρώθηκαν $P1$ από $P2$ · $P3$ ενεργά",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "ολοκληρώθηκε"
+  },
+  "statusDeleted": {
+    "message": "διαγράφηκε"
+  },
+  "statusAlreadyGone": {
+    "message": "ήδη λείπει"
+  },
+  "statusFailed": {
+    "message": "απέτυχε"
+  },
+  "doneButton": {
+    "message": "Τέλος"
+  },
+  "hideButton": {
+    "message": "Απόκρυψη"
+  },
+  "closeButton": {
+    "message": "Κλείσιμο"
+  },
+  "preparingRequests": {
+    "message": "Προετοιμασία αιτημάτων…"
+  },
+  "attemptNumber": {
+    "message": "προσπάθεια $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Παράλληλες διαγραφές"
+  },
+  "parallelDeletesDescription": {
+    "message": "Πόσα αιτήματα διαγραφής αρχείων μπορούν να εκτελούνται ταυτόχρονα."
+  },
+  "retries": {
+    "message": "Επαναλήψεις"
+  },
+  "retriesDescription": {
+    "message": "Επαναλάβετε προσωρινά σφάλματα δικτύου, ορίου ρυθμού και διακομιστή."
+  },
+  "rowsPerPage": {
+    "message": "Γραμμές ανά σελίδα"
+  },
+  "rowsPerPageDescription": {
+    "message": "Ελέγχει μόνο την τοπική απόδοση του πίνακα· ολόκληρο το ευρετήριο παραμένει στην προσωρινή μνήμη."
+  },
+  "syncAutomatically": {
+    "message": "Αυτόματος συγχρονισμός"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Εμφανίστε αμέσως το αποθηκευμένο ευρετήριο και, όταν ανοίγει η Βιβλιοθήκη, ελέγξτε τις νεότερες σελίδες για νέα αρχεία."
+  },
+  "saveButton": {
+    "message": "Αποθήκευση"
+  },
+  "couldNotSaveSettings": {
+    "message": "Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων."
+  },
+  "settingsSaved": {
+    "message": "Οι ρυθμίσεις αποθηκεύτηκαν."
+  },
+  "checkingForNewFiles": {
+    "message": "Έλεγχος για νέα αρχεία"
+  },
+  "syncingFullLibrary": {
+    "message": "Συγχρονισμός ολόκληρης της Βιβλιοθήκης"
+  },
+  "serverStatus": {
+    "message": "διακομιστής $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "διακοπή δικτύου"
+  },
+  "indexRetryMeta": {
+    "message": "Σελίδα $P1$ · $P2$ · επανάληψη $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Σελίδα $P1$ · $P2$ νέα · $P3$ στην προσωρινή μνήμη",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Σελίδα $P1$ · $P2$ στην προσωρινή μνήμη · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Διακοπή"
+  },
+  "filesCached": {
+    "message": "$P1$ αρχεία στην προσωρινή μνήμη",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Ο συγχρονισμός διακόπηκε"
+  },
+  "quickSync": {
+    "message": "Γρήγορος συγχρονισμός"
+  },
+  "fullSync": {
+    "message": "Πλήρης συγχρονισμός"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "Το $P1$ σταμάτησε μετά από αυτόματες επαναλήψεις. Το αποθηκευμένο ευρετήριο παραμένει διαθέσιμο.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Δεν ήταν δυνατή η ευρετηρίαση της Βιβλιοθήκης μετά από αυτόματες επαναλήψεις. Δοκιμάστε ξανά."
+  },
+  "retrySyncButton": {
+    "message": "Επανάληψη συγχρονισμού"
+  },
+  "continueFullSyncButton": {
+    "message": "Συνέχιση πλήρους συγχρονισμού"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · συγχρονίστηκε $P2$ · πλήρης συγχρονισμός $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · συγχρονίστηκε $P2$ · ο πλήρης συγχρονισμός δεν ολοκληρώθηκε",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Συγχρονισμός τώρα"
+  },
+  "completeIndexButton": {
+    "message": "Ολοκλήρωση ευρετηρίου"
+  },
+  "noIndexDescription": {
+    "message": "Δημιουργήστε το ευρετήριο μία φορά. Έπειτα η αποθηκευμένη λίστα εμφανίζεται αμέσως και ο γρήγορος συγχρονισμός ελέγχει μόνο νέα αρχεία."
+  },
+  "filterAll": {
+    "message": "Όλα"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Εικόνες"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "Έγγραφα"
+  },
+  "filterSpreadsheets": {
+    "message": "Υπολογιστικά φύλλα"
+  },
+  "filterPresentations": {
+    "message": "Παρουσιάσεις"
+  },
+  "filterArchives": {
+    "message": "Αρχεία"
+  },
+  "filterCode": {
+    "message": "Κώδικας"
+  },
+  "filterAudio": {
+    "message": "Ήχος"
+  },
+  "filterVideo": {
+    "message": "Βίντεο"
+  },
+  "filterOther": {
+    "message": "Άλλα"
+  },
+  "noMatchingFiles": {
+    "message": "Δεν υπάρχουν αρχεία που να ταιριάζουν"
+  },
+  "indexYourLibrary": {
+    "message": "Ευρετηριάστε τη Βιβλιοθήκη σας"
+  },
+  "tryAnotherSearch": {
+    "message": "Δοκιμάστε άλλη αναζήτηση ή τύπο αρχείου."
+  },
+  "indexExplanation": {
+    "message": "Το ευρετήριο διαβάζει ολόκληρη τη Βιβλιοθήκη μέσω του API δρομέα και διατηρεί τα μεταδεδομένα τοπικά για γρήγορο φιλτράρισμα."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ από $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Προηγούμενο"
+  },
+  "pagerPage": {
+    "message": "Σελίδα $P1$ από $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Επόμενο"
+  },
+  "fileSelected": {
+    "message": "Επιλέχθηκε $P1$ αρχείο",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "Επιλέχθηκαν $P1$ αρχεία",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Η διαγραφή ολοκληρώθηκε · $P1$ αποτυχίες",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ ολοκληρώθηκαν · $P2$ ενεργά",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Εικόνα"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Έγγραφο"
+  },
+  "typeSheet": {
+    "message": "Φύλλο"
+  },
+  "typeSlides": {
+    "message": "Διαφάνειες"
+  },
+  "typeArchive": {
+    "message": "Αρχείο"
+  },
+  "typeCode": {
+    "message": "Κώδικας"
+  },
+  "typeAudio": {
+    "message": "Ήχος"
+  },
+  "typeVideo": {
+    "message": "Βίντεο"
+  },
+  "fileGeneric": {
+    "message": "Αρχείο"
+  },
+  "uploadControlNotFound": {
+    "message": "Δεν βρέθηκε το στοιχείο ελέγχου μεταφόρτωσης. Επαναφορτώστε τη σελίδα της Βιβλιοθήκης."
+  },
+  "justNow": {
+    "message": "μόλις τώρα"
+  },
+  "deleteStateStarting": {
+    "message": "Έναρξη"
+  },
+  "deleteStateDeleting": {
+    "message": "Διαγραφή"
+  },
+  "deleteStateMoving": {
+    "message": "Μετακίνηση στον κάδο"
+  },
+  "deleteStateFinalizing": {
+    "message": "Ολοκλήρωση"
+  },
+  "deleteStateRetrying": {
+    "message": "Επανάληψη"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Η πρόσβαση στη Βιβλιοθήκη δεν είναι ακόμη έτοιμη. Επαναφορτώστε μία φορά τη σελίδα της Βιβλιοθήκης και δοκιμάστε ξανά."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Η μορφή απόκρισης της Βιβλιοθήκης άλλαξε και δεν ήταν δυνατή η ανάγνωσή της."
+  },
+  "phIndexRequestFailed": {
+    "message": "Το αίτημα ευρετηρίου της Βιβλιοθήκης απέτυχε ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Το αίτημα Βιβλιοθήκης που παρατηρήθηκε δεν είναι πλέον έγκυρο."
+  },
+  "phNoFilesSelected": {
+    "message": "Δεν επιλέχθηκαν αρχεία."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Η πρόσβαση στη Βιβλιοθήκη δεν είναι έτοιμη. Επαναφορτώστε τη σελίδα της Βιβλιοθήκης και δοκιμάστε ξανά."
+  },
+  "phCancelled": {
+    "message": "Ακυρώθηκε"
+  },
+  "phRetryLimitReached": {
+    "message": "Συμπληρώθηκε το όριο επαναλήψεων."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Η πρόσβαση στη Βιβλιοθήκη έληξε. Επαναφορτώστε τη σελίδα και δοκιμάστε ξανά."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Η διαγραφή απέτυχε ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Η ροή επιβεβαίωσης διαγραφής τερματίστηκε νωρίς."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "Το “$P1$” χρειάζεται ανανεωμένο ευρετήριο.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "Λείπουν μεταδεδομένα αρχείου από το “$P1$”. Ανανεώστε το ευρετήριο.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "Λείπουν μεταδεδομένα φακέλου από το “$P1$”. Ανανεώστε το ευρετήριο.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Ένα επιλεγμένο αρχείο δεν έχει όνομα αρχείου."
+  },
+  "previewLoading": {
+    "message": "Φόρτωση προεπισκόπησης…"
+  },
+  "previewUnavailable": {
+    "message": "Η προεπισκόπηση δεν είναι διαθέσιμη"
+  },
+  "previewUnavailableDescription": {
+    "message": "Δεν είναι δυνατή η προεπισκόπηση αυτού του τύπου αρχείου εδώ. Μπορείτε όμως να το κατεβάσετε."
+  },
+  "downloadButton": {
+    "message": "Λήψη"
+  },
+  "phFileRequestFailed": {
+    "message": "Το αίτημα αρχείου απέτυχε ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Υποστήριξη"
+  },
+  "supportTitle": {
+    "message": "Υποστηρίξτε την ανάπτυξη του GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "Αν το GPT Space Manager σας εξοικονομεί χρόνο, μπορείτε προαιρετικά να υποστηρίξετε τη συνεχή ανάπτυξη και τις μελλοντικές βελτιώσεις."
+  },
+  "monthlySupport": {
+    "message": "Μηνιαία υποστήριξη"
+  },
+  "monthlySupportDescription": {
+    "message": "Η υποστήριξη με κάρτα διεκπεραιώνεται από το Stripe σε νέα καρτέλα."
+  },
+  "subscribeMonthly": {
+    "message": "Εγγραφή · $P1$/μήνα",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Προσαρμοσμένο"
+  },
+  "chooseCustomAmount": {
+    "message": "Επιλέξτε προσαρμοσμένο ποσό"
+  },
+  "orDivider": {
+    "message": "ή"
+  },
+  "cryptoSupport": {
+    "message": "Εφάπαξ υποστήριξη με κρυπτονόμισμα"
+  },
+  "cryptoSupportDescription": {
+    "message": "Επιλέξτε δίκτυο και αντιγράψτε τη διεύθυνση."
+  },
+  "networkLabel": {
+    "message": "Δίκτυο"
+  },
+  "copyAddress": {
+    "message": "Αντιγραφή διεύθυνσης"
+  },
+  "copied": {
+    "message": "Αντιγράφηκε"
+  },
+  "couldNotCopy": {
+    "message": "Δεν ήταν δυνατή η αντιγραφή"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Να μην εμφανίζεται ξανά αυτόματα"
+  },
+  "supportOptionalNote": {
+    "message": "Η υποστήριξη είναι προαιρετική και δεν ξεκλειδώνει λειτουργίες."
+  },
+  "supportCheckoutFailed": {
+    "message": "Δεν ήταν δυνατό να ανοίξει η σελίδα υποστήριξης."
+  },
+  "projectFilesTitle": {
+    "message": "Αρχεία έργου"
+  },
+  "projectFilesSubtitle": {
+    "message": "Αναζητήστε, φιλτράρετε, προβάλετε, επιλέξτε και διαγράψτε αρχεία από αυτό το έργο."
+  },
+  "searchProjectFiles": {
+    "message": "Αναζήτηση αρχείων έργου"
+  },
+  "projectFilesLoading": {
+    "message": "Φόρτωση αρχείων έργου…"
+  },
+  "projectFilesNoCache": {
+    "message": "Επιλέξτε αρχεία για προεπισκόπηση ή διαγραφή."
+  },
+  "projectFilesLoaded": {
+    "message": "Φορτώθηκαν $P1$ αρχεία έργου",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ αναγνωριστικά αρχείων εξακολουθούν να φορτώνονται · ανανεώστε πριν διαγράψετε αυτά τα αρχεία",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Ανανέωση"
+  },
+  "projectNoFiles": {
+    "message": "Δεν υπάρχουν αρχεία έργου"
+  },
+  "projectAccessLoading": {
+    "message": "Η πρόσβαση στο έργο εξακολουθεί να φορτώνεται. Δοκιμάστε ξανά σε λίγο· επαναφορτώστε τη σελίδα του έργου αν παραμένει μη διαθέσιμη."
+  },
+  "projectFileIdsLoading": {
+    "message": "Ορισμένα αναγνωριστικά αρχείων έργου εξακολουθούν να φορτώνονται. Ανανεώστε και δοκιμάστε ξανά."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Δεν βρέθηκε το στοιχείο μεταφόρτωσης του έργου. Επαναφορτώστε τη σελίδα του έργου."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "Επιλέχθηκαν $P1$. Τα διαγραμμένα αρχεία αφαιρούνται από αυτό το έργο.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Η πρόσβαση στο έργο δεν είναι έτοιμη. Επαναφορτώστε τη σελίδα του έργου και δοκιμάστε ξανά."
+  },
+  "phProjectIdMissing": {
+    "message": "Δεν ήταν δυνατή η αναγνώριση αυτού του έργου ChatGPT."
+  },
+  "phProjectFileMetadata": {
+    "message": "Λείπει το αναγνωριστικό αρχείου έργου από το «$P1$». Ανανεώστε τα αρχεία του έργου.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Ενότητες χώρου"
+  },
+  "tabSuggested": {
+    "message": "Προτεινόμενα"
+  },
+  "tabFavorites": {
+    "message": "Αγαπημένα"
+  },
+  "tabFolders": {
+    "message": "Φάκελοι"
+  },
+  "tabImages": {
+    "message": "Εικόνες"
+  },
+  "tabAll": {
+    "message": "Όλα"
+  },
+  "newFolder": {
+    "message": "Νέος φάκελος"
+  },
+  "uploadFiles": {
+    "message": "Μεταφόρτωση αρχείων"
+  },
+  "viewOptions": {
+    "message": "Επιλογές προβολής"
+  },
+  "listView": {
+    "message": "Προβολή λίστας"
+  },
+  "gridView": {
+    "message": "Προβολή πλέγματος"
+  },
+  "sortBy": {
+    "message": "Ταξινόμηση κατά"
+  },
+  "sortDirection": {
+    "message": "Αντιστροφή σειράς"
+  },
+  "parentFolder": {
+    "message": "Γονικός φάκελος"
+  },
+  "fileActions": {
+    "message": "Ενέργειες αρχείου"
+  },
+  "nativeControlsUnavailable": {
+    "message": "Αυτή η ενέργεια δεν είναι διαθέσιμη στην τρέχουσα προβολή."
+  },
+  "folderFilterLabel": {
+    "message": "Φάκελος"
+  },
+  "folderAllOption": {
+    "message": "Όλοι οι φάκελοι"
+  },
+  "folderRootOption": {
+    "message": "Εκτός φακέλων"
+  },
+  "folderUnknownOption": {
+    "message": "Άγνωστος φάκελος"
+  },
+  "nativeOnlyDelete": {
+    "message": "Επίλεξε αρχεία με πλήρη στοιχεία διαγραφής."
+  },
+  "unstarButton": {
+    "message": "Αφαίρεση από τα αγαπημένα"
+  },
+  "openButton": {
+    "message": "Άνοιγμα"
+  },
+  "folderBusy": {
+    "message": "Επεξεργασία…"
+  },
+  "nativeMoreOptions": {
+    "message": "Περισσότερες ενέργειες ChatGPT"
+  },
+  "folderCreated": {
+    "message": "Ο φάκελος δημιουργήθηκε"
+  },
+  "moveOnlyFiles": {
+    "message": "Επίλεξε αρχεία με έγκυρα αναγνωριστικά βιβλιοθήκης. Δεν είναι δυνατή η μετακίνηση φακέλων με αυτή την ενέργεια."
+  },
+  "moveNoFolders": {
+    "message": "Δημιούργησε πρώτα έναν φάκελο ή ανανέωσε τη βιβλιοθήκη."
+  },
+  "folderName": {
+    "message": "Όνομα φακέλου"
+  },
+  "moveLimit": {
+    "message": "Μετακίνησε έως 250 αρχεία κάθε φορά."
+  },
+  "starButton": {
+    "message": "Προσθήκη στα αγαπημένα"
+  },
+  "folderLocation": {
+    "message": "Τοποθεσία"
+  },
+  "moveToFolder": {
+    "message": "Μετακίνηση σε φάκελο"
+  },
+  "renameFolder": {
+    "message": "Μετονομασία φακέλου"
+  },
+  "folderUpdated": {
+    "message": "Ο φάκελος ενημερώθηκε"
+  },
+  "folderInvalidName": {
+    "message": "Επίλεξε έγκυρο όνομα χωρίς καθέτους."
+  },
+  "folderInvalidDestination": {
+    "message": "Επίλεξε διαφορετικό φάκελο εκτός αυτού του φακέλου."
+  },
+  "spaceTitle": {
+    "message": "Χώροι"
+  },
+  "spaceSubtitle": {
+    "message": "Τα αρχεία και τα τεχνουργήματά σας σε ένα μέρος"
+  },
+  "spaceSearch": {
+    "message": "Αναζήτηση αρχείων και τεχνουργημάτων"
+  },
+  "spaceSections": {
+    "message": "Ενότητες χώρου"
+  },
+  "spaceCreateArtifact": {
+    "message": "Δημιουργία τεχνουργήματος"
+  },
+  "spaceNativeUnavailable": {
+    "message": "Αυτή η ενέργεια δεν είναι διαθέσιμη στην τρέχουσα προβολή."
+  },
+  "spaceMoreActions": {
+    "message": "Περισσότερες ενέργειες ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "Τα αρχεία αποθηκεύονται τοπικά στην κρυφή μνήμη. Ανοίξτε τα τεχνουργήματα για να τα διαχειριστείτε."
+  },
+  "spaceSectionAll": {
+    "message": "Όλα"
+  },
+  "spaceSectionSuggested": {
+    "message": "Προτεινόμενα"
+  },
+  "spaceSectionPages": {
+    "message": "Σελίδες"
+  },
+  "spaceSectionSlides": {
+    "message": "Διαφάνειες"
+  },
+  "spaceSectionSheets": {
+    "message": "Υπολογιστικά φύλλα"
+  },
+  "spaceSectionImages": {
+    "message": "Εικόνες"
+  },
+  "spaceSectionSites": {
+    "message": "Ιστότοποι"
+  },
+  "spaceSectionFavorites": {
+    "message": "Αγαπημένα"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Λευκοί πίνακες"
+  },
+  "spaceSectionFiles": {
+    "message": "Αρχεία"
+  },
+  "spaceSectionFolders": {
+    "message": "Φάκελοι"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Τεχνουργήματα"
+  },
+  "spaceNoItems": {
+    "message": "Δεν βρέθηκαν αντίστοιχα στοιχεία"
+  },
+  "sourceLabel": {
+    "message": "Προέλευση"
+  },
+  "sourceUploaded": {
+    "message": "Μεταφορτωμένα"
+  },
+  "sourceGenerated": {
+    "message": "Δημιουργημένα"
+  },
+  "hideFolders": {
+    "message": "Απόκρυψη φακέλων"
+  },
+  "showFolders": {
+    "message": "Εμφάνιση φακέλων"
+  },
+  "folderChecking": {
+    "message": "Έλεγχος φακέλων…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Συχνότητα πληρωμής"
+  },
+  "oneTimeSupport": {
+    "message": "Εφάπαξ υποστήριξη"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Πλήρωσε μία φορά μέσω Stripe με κάρτα ή άλλη διαθέσιμη μέθοδο. Δεν δημιουργείται συνδρομή."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Η εφάπαξ πληρωμή μέσω Stripe δεν έχει ρυθμιστεί. Δεν ξεκίνησε πληρωμή."
+  },
+  "clearIndexHint": {
+    "message": "Εκκαθάρισε μόνο την αποθηκευμένη λίστα. Τα αρχεία σου στο ChatGPT παραμένουν αμετάβλητα."
+  },
+  "expandFolder": {
+    "message": "Ανάπτυξη"
+  },
+  "collapseFolder": {
+    "message": "Σύμπτυξη"
+  },
+  "expandRecursive": {
+    "message": "Ανάπτυξη όλων των υποφακέλων"
+  },
+  "collapseRecursive": {
+    "message": "Σύμπτυξη όλων των υποφακέλων"
+  },
+  "deleteFolder": {
+    "message": "Διαγραφή φακέλου"
+  },
+  "deleteFolderWarning": {
+    "message": "Αυτό αφαιρεί τον φάκελο από τη βιβλιοθήκη σου στο ChatGPT. Ενδέχεται να επηρεαστούν και αρχεία και υποφάκελοι. Η ενέργεια δεν αναιρείται."
+  },
+  "emptyFolder": {
+    "message": "Κενός φάκελος"
+  },
+  "folderOperationFailed": {
+    "message": "Η ενέργεια φακέλου απέτυχε."
+  },
+  "sourceVerifiedNote": {
+    "message": "Εμφανίζονται μόνο αρχεία που επαληθεύτηκαν από το φίλτρο προέλευσης του ChatGPT. Άλλα αποθηκευμένα αρχεία ενδέχεται να μην έχουν ταξινομηθεί."
+  },
+  "reconnectExtension": {
+    "message": "Η επέκταση ενημερώθηκε. Ανανέωσε αυτή την καρτέλα του ChatGPT για επανασύνδεση."
+  },
+  "folderNotChecked": {
+    "message": "Δεν έχει ελεγχθεί ακόμη"
+  },
+  "folderContents": {
+    "message": "Στοιχεία στον φάκελο: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Μετακινήθηκαν: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Παραλείφθηκαν: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Δεν ήταν δυνατή η ενημέρωση του αγαπημένου."
+  },
+  "untitledArtifact": {
+    "message": "Χωρίς τίτλο"
+  },
+  "folderAllReady": {
+    "message": "Όλοι οι φάκελοι είναι ενημερωμένοι"
+  },
+  "supportOneTimePay": {
+    "message": "Εφάπαξ πληρωμή · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Διαγνωστικά"
+  },
+  "diagnosticsDescription": {
+    "message": "Καταγράψτε το πρόβλημα, ελέγξτε και υποβάλετε την επεξεργασμένη αναφορά. Δεν γίνεται μεταφόρτωση πριν από την επιβεβαίωση."
+  },
+  "diagnosticsRecording": {
+    "message": "Καταγραφή"
+  },
+  "diagnosticsReady": {
+    "message": "Η καταγραφή είναι έτοιμη"
+  },
+  "diagnosticsIdle": {
+    "message": "Χωρίς καταγραφή"
+  },
+  "diagnosticsRecord": {
+    "message": "Καταγραφή προβλήματος"
+  },
+  "diagnosticsReport": {
+    "message": "Αναφορά προβλήματος"
+  }
+}

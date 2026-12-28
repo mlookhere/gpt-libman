@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "Upravljajte knjižnico ChatGPT hitreje s trajnim indeksiranjem, iskanjem, filtri, množično izbiro in sočasnim brisanjem."
+  },
+  "actionTitle": {
+    "message": "Preklopi GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "Knjižnica"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "Indeksirana knjižnica ChatGPT"
+  },
+  "searchIndexedFiles": {
+    "message": "Išči po indeksiranih datotekah"
+  },
+  "clearSearch": {
+    "message": "Počisti iskanje"
+  },
+  "newButton": {
+    "message": "Novo"
+  },
+  "settingsTitle": {
+    "message": "Nastavitve"
+  },
+  "viewButton": {
+    "message": "Prikaži"
+  },
+  "detailsButton": {
+    "message": "Podrobnosti"
+  },
+  "noIndexYet": {
+    "message": "Indeksa še ni"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "Indeksirajte enkrat, da boste lahko vse datoteke brskali lokalno."
+  },
+  "clearIndexButton": {
+    "message": "Počisti indeks"
+  },
+  "fullSyncButton": {
+    "message": "Popolna sinhronizacija"
+  },
+  "indexLibraryButton": {
+    "message": "Indeksiraj knjižnico"
+  },
+  "fileTypeFilters": {
+    "message": "Filtri vrst datotek"
+  },
+  "selectVisibleFiles": {
+    "message": "Izberi vidne datoteke"
+  },
+  "columnName": {
+    "message": "Ime"
+  },
+  "columnType": {
+    "message": "Vrsta"
+  },
+  "columnModified": {
+    "message": "Spremenjeno"
+  },
+  "columnSize": {
+    "message": "Velikost"
+  },
+  "clearSelectionButton": {
+    "message": "Počisti"
+  },
+  "deleteButton": {
+    "message": "Izbriši"
+  },
+  "libraryAccessLoading": {
+    "message": "Dostop do knjižnice se še nalaga. Poskusite znova čez trenutek; če ostane nedosegljiv, znova naložite stran."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "Paketa indeksa ni bilo mogoče shraniti."
+  },
+  "addedNewFile": {
+    "message": "Dodana je $P1$ nova datoteka.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "Dodanih je $P1$ novih datotek.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "Ni najdenih novih datotek."
+  },
+  "fullSyncComplete": {
+    "message": "Popolna sinhronizacija končana · v predpomnilniku je $P1$ datotek.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "Sinhronizacija ustavljena."
+  },
+  "syncCouldNotContinue": {
+    "message": "Sinhronizacije ni bilo mogoče nadaljevati."
+  },
+  "localIndexCleared": {
+    "message": "Lokalni indeks je počiščen."
+  },
+  "deleteFailed": {
+    "message": "Brisanje ni uspelo."
+  },
+  "fileRemoved": {
+    "message": "Odstranjena je $P1$ datoteka.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "Odstranjenih je $P1$ datotek.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "Izbrišem $P1$ datoteko?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "Izbrišem $P1$ datotek?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "Izbrano: $P1$. Izbrisane datoteke bodo odstranjene iz te knjižnice.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+še $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "Prekliči"
+  },
+  "deleteCount": {
+    "message": "Izbriši $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "Končano · $P1$ neuspešnih",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "Brisanje $P1$ datoteke",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "Brisanje $P1$ datotek",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "skupaj $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "Končanih $P1$ od $P2$ · aktivnih $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "končano"
+  },
+  "statusDeleted": {
+    "message": "izbrisano"
+  },
+  "statusAlreadyGone": {
+    "message": "že manjka"
+  },
+  "statusFailed": {
+    "message": "neuspešno"
+  },
+  "doneButton": {
+    "message": "Končano"
+  },
+  "hideButton": {
+    "message": "Skrij"
+  },
+  "closeButton": {
+    "message": "Zapri"
+  },
+  "preparingRequests": {
+    "message": "Pripravljanje zahtev…"
+  },
+  "attemptNumber": {
+    "message": "poskus $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "Vzporedna brisanja"
+  },
+  "parallelDeletesDescription": {
+    "message": "Koliko zahtev za brisanje datotek se lahko izvaja hkrati."
+  },
+  "retries": {
+    "message": "Ponovni poskusi"
+  },
+  "retriesDescription": {
+    "message": "Ponovi ob začasnih omrežnih, omejitvenih in strežniških napakah."
+  },
+  "rowsPerPage": {
+    "message": "Vrstic na stran"
+  },
+  "rowsPerPageDescription": {
+    "message": "Nadzira samo lokalni prikaz tabele; celoten indeks ostane v predpomnilniku."
+  },
+  "syncAutomatically": {
+    "message": "Samodejno sinhroniziraj"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "Takoj prikaži shranjeni indeks, nato pa ob odprtju knjižnice preveri najnovejše strani za nove datoteke."
+  },
+  "saveButton": {
+    "message": "Shrani"
+  },
+  "couldNotSaveSettings": {
+    "message": "Nastavitev ni bilo mogoče shraniti."
+  },
+  "settingsSaved": {
+    "message": "Nastavitve so shranjene."
+  },
+  "checkingForNewFiles": {
+    "message": "Preverjanje novih datotek"
+  },
+  "syncingFullLibrary": {
+    "message": "Sinhroniziranje celotne knjižnice"
+  },
+  "serverStatus": {
+    "message": "strežnik $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "omrežna prekinitev"
+  },
+  "indexRetryMeta": {
+    "message": "Stran $P1$ · $P2$ · ponovni poskus $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "Stran $P1$ · $P2$ novih · $P3$ v predpomnilniku",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "Stran $P1$ · $P2$ v predpomnilniku · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "Ustavi"
+  },
+  "filesCached": {
+    "message": "$P1$ datotek v predpomnilniku",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "Sinhronizacija je bila prekinjena"
+  },
+  "quickSync": {
+    "message": "Hitra sinhronizacija"
+  },
+  "fullSync": {
+    "message": "Popolna sinhronizacija"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ se je ustavila po samodejnih ponovnih poskusih. Shranjeni indeks je še vedno na voljo.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "Knjižnice po samodejnih ponovnih poskusih ni bilo mogoče indeksirati. Poskusite znova."
+  },
+  "retrySyncButton": {
+    "message": "Ponovi sinhronizacijo"
+  },
+  "continueFullSyncButton": {
+    "message": "Nadaljuj popolno sinhronizacijo"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · sinhronizirano $P2$ · popolna sinhronizacija $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · sinhronizirano $P2$ · popolna sinhronizacija ni končana",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "Sinhroniziraj zdaj"
+  },
+  "completeIndexButton": {
+    "message": "Dokončaj indeks"
+  },
+  "noIndexDescription": {
+    "message": "Indeksirajte enkrat. Nato se shranjeni seznam prikaže takoj, hitra sinhronizacija pa preverja samo nove datoteke."
+  },
+  "filterAll": {
+    "message": "Vse"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "Slike"
+  },
+  "filterPdfs": {
+    "message": "PDF-ji"
+  },
+  "filterDocuments": {
+    "message": "Dokumenti"
+  },
+  "filterSpreadsheets": {
+    "message": "Preglednice"
+  },
+  "filterPresentations": {
+    "message": "Predstavitve"
+  },
+  "filterArchives": {
+    "message": "Arhivi"
+  },
+  "filterCode": {
+    "message": "Koda"
+  },
+  "filterAudio": {
+    "message": "Zvok"
+  },
+  "filterVideo": {
+    "message": "Video"
+  },
+  "filterOther": {
+    "message": "Drugo"
+  },
+  "noMatchingFiles": {
+    "message": "Ni ujemajočih se datotek"
+  },
+  "indexYourLibrary": {
+    "message": "Indeksirajte svojo knjižnico"
+  },
+  "tryAnotherSearch": {
+    "message": "Poskusite drugo iskanje ali vrsto datoteke."
+  },
+  "indexExplanation": {
+    "message": "Indeks prebere celotno knjižnico prek API-ja s kazalcem in metapodatke hrani lokalno za hitro filtriranje."
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ od $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "Prejšnja"
+  },
+  "pagerPage": {
+    "message": "Stran $P1$ od $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "Naslednja"
+  },
+  "fileSelected": {
+    "message": "Izbrana $P1$ datoteka",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "Izbranih $P1$ datotek",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "Brisanje končano · $P1$ neuspešnih",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ končanih · $P2$ aktivnih",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "Slika"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "Dokument"
+  },
+  "typeSheet": {
+    "message": "Preglednica"
+  },
+  "typeSlides": {
+    "message": "Diapozitivi"
+  },
+  "typeArchive": {
+    "message": "Arhiv"
+  },
+  "typeCode": {
+    "message": "Koda"
+  },
+  "typeAudio": {
+    "message": "Zvok"
+  },
+  "typeVideo": {
+    "message": "Video"
+  },
+  "fileGeneric": {
+    "message": "Datoteka"
+  },
+  "uploadControlNotFound": {
+    "message": "Kontrolnika za nalaganje ni bilo mogoče najti. Znova naložite stran knjižnice."
+  },
+  "justNow": {
+    "message": "pravkar"
+  },
+  "deleteStateStarting": {
+    "message": "Začenjanje"
+  },
+  "deleteStateDeleting": {
+    "message": "Brisanje"
+  },
+  "deleteStateMoving": {
+    "message": "Premikanje v koš"
+  },
+  "deleteStateFinalizing": {
+    "message": "Zaključevanje"
+  },
+  "deleteStateRetrying": {
+    "message": "Ponovni poskus"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "Dostop do knjižnice še ni pripravljen. Enkrat znova naložite stran knjižnice in nato poskusite znova."
+  },
+  "phLibraryResponseChanged": {
+    "message": "Oblika odziva knjižnice se je spremenila in je ni bilo mogoče prebrati."
+  },
+  "phIndexRequestFailed": {
+    "message": "Zahteva za indeks knjižnice ni uspela ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "Opazovana zahteva knjižnice ni več veljavna."
+  },
+  "phNoFilesSelected": {
+    "message": "Izbrana ni nobena datoteka."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "Dostop do knjižnice ni pripravljen. Znova naložite stran knjižnice in poskusite znova."
+  },
+  "phCancelled": {
+    "message": "Preklicano"
+  },
+  "phRetryLimitReached": {
+    "message": "Dosežena je omejitev ponovnih poskusov."
+  },
+  "phLibraryAccessExpired": {
+    "message": "Dostop do knjižnice je potekel. Znova naložite stran in poskusite znova."
+  },
+  "phDeleteFailedStatus": {
+    "message": "Brisanje ni uspelo ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "Tok potrditve brisanja se je prezgodaj končal."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "»$P1$« potrebuje osvežen indeks.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "Datoteki »$P1$« manjkajo metapodatki datoteke. Osvežite indeks.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "Datoteki »$P1$« manjkajo metapodatki mape. Osvežite indeks.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "Izbrana datoteka nima imena datoteke."
+  },
+  "previewLoading": {
+    "message": "Nalaganje predogleda…"
+  },
+  "previewUnavailable": {
+    "message": "Predogled ni na voljo"
+  },
+  "previewUnavailableDescription": {
+    "message": "Te vrste datoteke tukaj ni mogoče predogledati. Še vedno jo lahko prenesete."
+  },
+  "downloadButton": {
+    "message": "Prenesi"
+  },
+  "phFileRequestFailed": {
+    "message": "Zahteva za datoteko ni uspela ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "Podpri"
+  },
+  "supportTitle": {
+    "message": "Podprite razvoj GPT Space Managerja"
+  },
+  "supportDescription": {
+    "message": "Če vam GPT Space Manager prihrani čas, lahko prostovoljno podprete nadaljnji razvoj in prihodnje izboljšave."
+  },
+  "monthlySupport": {
+    "message": "Mesečna podpora"
+  },
+  "monthlySupportDescription": {
+    "message": "Podporo s kartico obdeluje Stripe v novem zavihku."
+  },
+  "subscribeMonthly": {
+    "message": "Naroči se · $P1$/mesec",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "Po meri"
+  },
+  "chooseCustomAmount": {
+    "message": "Izberite znesek po meri"
+  },
+  "orDivider": {
+    "message": "ali"
+  },
+  "cryptoSupport": {
+    "message": "Enkratna kripto podpora"
+  },
+  "cryptoSupportDescription": {
+    "message": "Izberite omrežje in nato kopirajte naslov."
+  },
+  "networkLabel": {
+    "message": "Omrežje"
+  },
+  "copyAddress": {
+    "message": "Kopiraj naslov"
+  },
+  "copied": {
+    "message": "Kopirano"
+  },
+  "couldNotCopy": {
+    "message": "Kopiranje ni uspelo"
+  },
+  "dontShowSupportPrompt": {
+    "message": "Tega ne prikazuj več samodejno"
+  },
+  "supportOptionalNote": {
+    "message": "Podpora je prostovoljna in ne odklepa funkcij."
+  },
+  "supportCheckoutFailed": {
+    "message": "Strani za podporo ni bilo mogoče odpreti."
+  },
+  "projectFilesTitle": {
+    "message": "Datoteke projekta"
+  },
+  "projectFilesSubtitle": {
+    "message": "Iščite, filtrirajte, predoglejte, izberite in izbrišite datoteke iz tega projekta."
+  },
+  "searchProjectFiles": {
+    "message": "Išči datoteke projekta"
+  },
+  "projectFilesLoading": {
+    "message": "Nalaganje datotek projekta…"
+  },
+  "projectFilesNoCache": {
+    "message": "Izberite datoteke za predogled ali brisanje."
+  },
+  "projectFilesLoaded": {
+    "message": "Naloženih $P1$ datotek projekta",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ identifikatorjev datotek se še nalaga · osvežite pred brisanjem teh datotek",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "Osveži"
+  },
+  "projectNoFiles": {
+    "message": "Ni datotek projekta"
+  },
+  "projectAccessLoading": {
+    "message": "Dostop do projekta se še nalaga. Poskusite znova čez trenutek; če ostane nedostopen, ponovno naložite stran projekta."
+  },
+  "projectFileIdsLoading": {
+    "message": "Nekateri identifikatorji datotek projekta se še nalagajo. Osvežite in poskusite znova."
+  },
+  "projectUploadControlNotFound": {
+    "message": "Kontrolnika za nalaganje v projekt ni bilo mogoče najti. Ponovno naložite stran projekta."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "Izbranih $P1$. Izbrisane datoteke bodo odstranjene iz tega projekta.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "Dostop do projekta ni pripravljen. Ponovno naložite stran projekta in poskusite znova."
+  },
+  "phProjectIdMissing": {
+    "message": "Tega projekta ChatGPT ni bilo mogoče prepoznati."
+  },
+  "phProjectFileMetadata": {
+    "message": "Datoteki »$P1$« manjka identifikator projektne datoteke. Osvežite datoteke projekta.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "Razdelki prostora"
+  },
+  "tabSuggested": {
+    "message": "Predlagano"
+  },
+  "tabFavorites": {
+    "message": "Priljubljene"
+  },
+  "tabFolders": {
+    "message": "Mape"
+  },
+  "tabImages": {
+    "message": "Slike"
+  },
+  "tabAll": {
+    "message": "Vse"
+  },
+  "newFolder": {
+    "message": "Nova mapa"
+  },
+  "uploadFiles": {
+    "message": "Naloži datoteke"
+  },
+  "viewOptions": {
+    "message": "Možnosti prikaza"
+  },
+  "listView": {
+    "message": "Prikaz seznama"
+  },
+  "gridView": {
+    "message": "Mrežni prikaz"
+  },
+  "sortBy": {
+    "message": "Razvrsti po"
+  },
+  "sortDirection": {
+    "message": "Obrni vrstni red"
+  },
+  "parentFolder": {
+    "message": "Nadrejena mapa"
+  },
+  "fileActions": {
+    "message": "Dejanja datotek"
+  },
+  "nativeControlsUnavailable": {
+    "message": "To dejanje v trenutnem pogledu ni na voljo."
+  },
+  "folderFilterLabel": {
+    "message": "Mapa"
+  },
+  "folderAllOption": {
+    "message": "Vse mape"
+  },
+  "folderRootOption": {
+    "message": "Zunaj map"
+  },
+  "folderUnknownOption": {
+    "message": "Neznana mapa"
+  },
+  "nativeOnlyDelete": {
+    "message": "Izberite datoteke s popolnimi podatki za brisanje."
+  },
+  "unstarButton": {
+    "message": "Odstrani iz priljubljenih"
+  },
+  "openButton": {
+    "message": "Odpri"
+  },
+  "folderBusy": {
+    "message": "Obdelava…"
+  },
+  "nativeMoreOptions": {
+    "message": "Več dejanj ChatGPT"
+  },
+  "folderCreated": {
+    "message": "Mapa ustvarjena"
+  },
+  "moveOnlyFiles": {
+    "message": "Izberite datoteke z veljavnimi ID-ji knjižnice. S tem dejanjem ni mogoče premikati map."
+  },
+  "moveNoFolders": {
+    "message": "Najprej ustvarite mapo ali osvežite knjižnico."
+  },
+  "folderName": {
+    "message": "Ime mape"
+  },
+  "moveLimit": {
+    "message": "Premaknite največ 250 datotek hkrati."
+  },
+  "starButton": {
+    "message": "Dodaj med priljubljene"
+  },
+  "folderLocation": {
+    "message": "Mesto"
+  },
+  "moveToFolder": {
+    "message": "Premakni v mapo"
+  },
+  "renameFolder": {
+    "message": "Preimenuj mapo"
+  },
+  "folderUpdated": {
+    "message": "Mapa posodobljena"
+  },
+  "folderInvalidName": {
+    "message": "Izberite veljavno ime brez poševnic."
+  },
+  "folderInvalidDestination": {
+    "message": "Izberite drugo mapo zunaj te mape."
+  },
+  "spaceTitle": {
+    "message": "Prostori"
+  },
+  "spaceSubtitle": {
+    "message": "Vaše datoteke in artefakti na enem mestu"
+  },
+  "spaceSearch": {
+    "message": "Išči datoteke in artefakte"
+  },
+  "spaceSections": {
+    "message": "Razdelki prostora"
+  },
+  "spaceCreateArtifact": {
+    "message": "Ustvari artefakt"
+  },
+  "spaceNativeUnavailable": {
+    "message": "To dejanje v trenutnem pogledu ni na voljo."
+  },
+  "spaceMoreActions": {
+    "message": "Več dejanj ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "Datoteke se shranijo v lokalni predpomnilnik. Odprite artefakte za upravljanje."
+  },
+  "spaceSectionAll": {
+    "message": "Vse"
+  },
+  "spaceSectionSuggested": {
+    "message": "Predlagano"
+  },
+  "spaceSectionPages": {
+    "message": "Strani"
+  },
+  "spaceSectionSlides": {
+    "message": "Diapozitivi"
+  },
+  "spaceSectionSheets": {
+    "message": "Preglednice"
+  },
+  "spaceSectionImages": {
+    "message": "Slike"
+  },
+  "spaceSectionSites": {
+    "message": "Spletna mesta"
+  },
+  "spaceSectionFavorites": {
+    "message": "Priljubljene"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "Table"
+  },
+  "spaceSectionFiles": {
+    "message": "Datoteke"
+  },
+  "spaceSectionFolders": {
+    "message": "Mape"
+  },
+  "spaceSectionArtifacts": {
+    "message": "Artefakti"
+  },
+  "spaceNoItems": {
+    "message": "Ni ujemajočih se elementov"
+  },
+  "sourceLabel": {
+    "message": "Vir"
+  },
+  "sourceUploaded": {
+    "message": "Naloženo"
+  },
+  "sourceGenerated": {
+    "message": "Ustvarjeno"
+  },
+  "hideFolders": {
+    "message": "Skrij mape"
+  },
+  "showFolders": {
+    "message": "Prikaži mape"
+  },
+  "folderChecking": {
+    "message": "Preverjanje map…"
+  },
+  "supportPaymentFrequency": {
+    "message": "Pogostost plačil"
+  },
+  "oneTimeSupport": {
+    "message": "Enkratna podpora"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Plačajte enkrat prek Stripe s kartico ali drugim razpoložljivim načinom. Naročnina se ne ustvari."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Enkratno plačilo prek Stripe ni nastavljeno. Plačilo se ni začelo."
+  },
+  "clearIndexHint": {
+    "message": "Počistite le shranjeni seznam. Vaše datoteke ChatGPT ostanejo nespremenjene."
+  },
+  "expandFolder": {
+    "message": "Razširi"
+  },
+  "collapseFolder": {
+    "message": "Strni"
+  },
+  "expandRecursive": {
+    "message": "Razširi vse podmape"
+  },
+  "collapseRecursive": {
+    "message": "Strni vse podmape"
+  },
+  "deleteFolder": {
+    "message": "Izbriši mapo"
+  },
+  "deleteFolderWarning": {
+    "message": "S tem odstranite mapo iz knjižnice ChatGPT. To lahko vpliva tudi na datoteke in podmape. Dejanja ni mogoče razveljaviti."
+  },
+  "emptyFolder": {
+    "message": "Prazna mapa"
+  },
+  "folderOperationFailed": {
+    "message": "Dejanje z mapo ni uspelo."
+  },
+  "sourceVerifiedNote": {
+    "message": "Prikazane so samo datoteke, ki jih je potrdil filter vira ChatGPT. Druge predpomnjene datoteke lahko ostanejo nerazvrščene."
+  },
+  "reconnectExtension": {
+    "message": "Razširitev je bila posodobljena. Osvežite ta zavihek ChatGPT za ponovno povezavo."
+  },
+  "folderNotChecked": {
+    "message": "Še ni preverjeno"
+  },
+  "folderContents": {
+    "message": "Elementi v mapi: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "Premaknjeno: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "Preskočeno: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "Priljubljenega elementa ni bilo mogoče posodobiti."
+  },
+  "untitledArtifact": {
+    "message": "Brez naslova"
+  },
+  "folderAllReady": {
+    "message": "Vse mape so posodobljene"
+  },
+  "supportOneTimePay": {
+    "message": "Plačaj enkrat · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "Diagnostika"
+  },
+  "diagnosticsDescription": {
+    "message": "Posnemite težavo, preglejte očiščeno poročilo in ga pošljite. Pred potrditvijo se nič ne naloži."
+  },
+  "diagnosticsRecording": {
+    "message": "Snemanje"
+  },
+  "diagnosticsReady": {
+    "message": "Posnetek je pripravljen"
+  },
+  "diagnosticsIdle": {
+    "message": "Brez snemanja"
+  },
+  "diagnosticsRecord": {
+    "message": "Posnemi"
+  },
+  "diagnosticsReport": {
+    "message": "Prijavi težavo"
+  }
+}

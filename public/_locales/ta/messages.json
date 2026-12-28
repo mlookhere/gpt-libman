@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "நிலையான அட்டவணையிடல், தேடல், வடிகட்டிகள், மொத்தத் தேர்வு மற்றும் ஒரே நேரத்தில் நீக்கம் மூலம் ChatGPT நூலகத்தை வேகமாக நிர்வகிக்கவும்."
+  },
+  "actionTitle": {
+    "message": "GPT Space Manager ஐ மாற்று"
+  },
+  "libraryTitle": {
+    "message": "நூலகம்"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "அட்டவணையிடப்பட்ட ChatGPT நூலகம்"
+  },
+  "searchIndexedFiles": {
+    "message": "அட்டவணையிடப்பட்ட கோப்புகளைத் தேடு"
+  },
+  "clearSearch": {
+    "message": "தேடலை அழி"
+  },
+  "newButton": {
+    "message": "புதியது"
+  },
+  "settingsTitle": {
+    "message": "அமைப்புகள்"
+  },
+  "viewButton": {
+    "message": "காண்க"
+  },
+  "detailsButton": {
+    "message": "விவரங்கள்"
+  },
+  "noIndexYet": {
+    "message": "இன்னும் அட்டவணை இல்லை"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "எல்லா கோப்புகளையும் உள்ளூரில் உலாவ ஒருமுறை அட்டவணையிடவும்."
+  },
+  "clearIndexButton": {
+    "message": "அட்டவணையை அழி"
+  },
+  "fullSyncButton": {
+    "message": "முழு ஒத்திசைவு"
+  },
+  "indexLibraryButton": {
+    "message": "நூலகத்தை அட்டவணையிடு"
+  },
+  "fileTypeFilters": {
+    "message": "கோப்பு வகை வடிகட்டிகள்"
+  },
+  "selectVisibleFiles": {
+    "message": "தெரியும் கோப்புகளைத் தேர்ந்தெடு"
+  },
+  "columnName": {
+    "message": "பெயர்"
+  },
+  "columnType": {
+    "message": "வகை"
+  },
+  "columnModified": {
+    "message": "மாற்றப்பட்டது"
+  },
+  "columnSize": {
+    "message": "அளவு"
+  },
+  "clearSelectionButton": {
+    "message": "அழி"
+  },
+  "deleteButton": {
+    "message": "நீக்கு"
+  },
+  "libraryAccessLoading": {
+    "message": "நூலக அணுகல் இன்னும் ஏற்றப்படுகிறது. சிறிது நேரம் கழித்து மீண்டும் முயற்சிக்கவும்; கிடைக்காமல் இருந்தால் பக்கத்தை மீண்டும் ஏற்றவும்."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "அட்டவணை தொகுதியைச் சேமிக்க முடியவில்லை."
+  },
+  "addedNewFile": {
+    "message": "$P1$ புதிய கோப்பு சேர்க்கப்பட்டது.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "$P1$ புதிய கோப்புகள் சேர்க்கப்பட்டன.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "புதிய கோப்புகள் எதுவும் கிடைக்கவில்லை."
+  },
+  "fullSyncComplete": {
+    "message": "முழு ஒத்திசைவு முடிந்தது · $P1$ கோப்புகள் கேஷ் செய்யப்பட்டன.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "ஒத்திசைவு நிறுத்தப்பட்டது."
+  },
+  "syncCouldNotContinue": {
+    "message": "ஒத்திசைவைத் தொடர முடியவில்லை."
+  },
+  "localIndexCleared": {
+    "message": "உள்ளூர் அட்டவணை அழிக்கப்பட்டது."
+  },
+  "deleteFailed": {
+    "message": "நீக்கம் தோல்வியடைந்தது."
+  },
+  "fileRemoved": {
+    "message": "$P1$ கோப்பு அகற்றப்பட்டது.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ கோப்புகள் அகற்றப்பட்டன.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "$P1$ கோப்பை நீக்கவா?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "$P1$ கோப்புகளை நீக்கவா?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ தேர்ந்தெடுக்கப்பட்டது. நீக்கப்பட்ட கோப்புகள் இந்த நூலகத்திலிருந்து அகற்றப்படும்.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "மேலும் $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "ரத்து"
+  },
+  "deleteCount": {
+    "message": "$P1$ நீக்கு",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "முடிந்தது · $P1$ தோல்வி",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "$P1$ கோப்பு நீக்கப்படுகிறது",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "$P1$ கோப்புகள் நீக்கப்படுகின்றன",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "மொத்தம் $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P2$ இல் $P1$ முடிந்தது · $P3$ செயலில்",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "முடிந்தது"
+  },
+  "statusDeleted": {
+    "message": "நீக்கப்பட்டது"
+  },
+  "statusAlreadyGone": {
+    "message": "ஏற்கனவே இல்லை"
+  },
+  "statusFailed": {
+    "message": "தோல்வி"
+  },
+  "doneButton": {
+    "message": "முடிந்தது"
+  },
+  "hideButton": {
+    "message": "மறை"
+  },
+  "closeButton": {
+    "message": "மூடு"
+  },
+  "preparingRequests": {
+    "message": "கோரிக்கைகள் தயாராகின்றன…"
+  },
+  "attemptNumber": {
+    "message": "முயற்சி $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "இணை நீக்கங்கள்"
+  },
+  "parallelDeletesDescription": {
+    "message": "ஒரே நேரத்தில் இயங்கக்கூடிய கோப்பு நீக்கக் கோரிக்கைகளின் எண்ணிக்கை."
+  },
+  "retries": {
+    "message": "மீண்டும் முயற்சிகள்"
+  },
+  "retriesDescription": {
+    "message": "தற்காலிக பிணைய, விகித வரம்பு மற்றும் சேவையகப் பிழைகளில் மீண்டும் முயற்சிக்கவும்."
+  },
+  "rowsPerPage": {
+    "message": "ஒரு பக்கத்திற்கான வரிகள்"
+  },
+  "rowsPerPageDescription": {
+    "message": "உள்ளூர் அட்டவணை காட்சியை மட்டுமே கட்டுப்படுத்துகிறது; முழு அட்டவணை கேஷில் இருக்கும்."
+  },
+  "syncAutomatically": {
+    "message": "தானாக ஒத்திசை"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "சேமித்த அட்டவணையை உடனே காட்டி, நூலகம் திறக்கும்போது புதிய கோப்புகளுக்காக சமீபத்திய பக்கங்களைச் சரிபார்க்கவும்."
+  },
+  "saveButton": {
+    "message": "சேமி"
+  },
+  "couldNotSaveSettings": {
+    "message": "அமைப்புகளைச் சேமிக்க முடியவில்லை."
+  },
+  "settingsSaved": {
+    "message": "அமைப்புகள் சேமிக்கப்பட்டன."
+  },
+  "checkingForNewFiles": {
+    "message": "புதிய கோப்புகள் சரிபார்க்கப்படுகின்றன"
+  },
+  "syncingFullLibrary": {
+    "message": "முழு நூலகம் ஒத்திசைக்கப்படுகிறது"
+  },
+  "serverStatus": {
+    "message": "சேவையகம் $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "பிணையத் தடங்கல்"
+  },
+  "indexRetryMeta": {
+    "message": "பக்கம் $P1$ · $P2$ · மீண்டும் முயற்சி $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "பக்கம் $P1$ · $P2$ புதியவை · $P3$ கேஷ்",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "பக்கம் $P1$ · $P2$ கேஷ் · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "நிறுத்து"
+  },
+  "filesCached": {
+    "message": "$P1$ கோப்புகள் கேஷ் செய்யப்பட்டன",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "ஒத்திசைவு தடைப்பட்டது"
+  },
+  "quickSync": {
+    "message": "விரைவு ஒத்திசைவு"
+  },
+  "fullSync": {
+    "message": "முழு ஒத்திசைவு"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "தானியங்கு மீண்டும் முயற்சிகளுக்குப் பிறகு $P1$ நிறுத்தப்பட்டது. சேமித்த அட்டவணை இன்னும் கிடைக்கிறது.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "தானியங்கு மீண்டும் முயற்சிகளுக்குப் பிறகும் நூலகத்தை அட்டவணையிட முடியவில்லை. மீண்டும் முயற்சிக்கவும்."
+  },
+  "retrySyncButton": {
+    "message": "ஒத்திசைவை மீண்டும் முயற்சி செய்"
+  },
+  "continueFullSyncButton": {
+    "message": "முழு ஒத்திசைவைத் தொடரு"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · ஒத்திசைவு $P2$ · முழு ஒத்திசைவு $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · ஒத்திசைவு $P2$ · முழு ஒத்திசைவு நிறைவடையவில்லை",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "இப்போது ஒத்திசை"
+  },
+  "completeIndexButton": {
+    "message": "அட்டவணையை முடி"
+  },
+  "noIndexDescription": {
+    "message": "ஒருமுறை அட்டவணையிடவும். பின்னர் சேமித்த பட்டியல் உடனே தோன்றும்; விரைவு ஒத்திசைவு புதிய கோப்புகளை மட்டும் சரிபார்க்கும்."
+  },
+  "filterAll": {
+    "message": "அனைத்தும்"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "படங்கள்"
+  },
+  "filterPdfs": {
+    "message": "PDFகள்"
+  },
+  "filterDocuments": {
+    "message": "ஆவணங்கள்"
+  },
+  "filterSpreadsheets": {
+    "message": "விரிதாள்கள்"
+  },
+  "filterPresentations": {
+    "message": "விளக்கக்காட்சிகள்"
+  },
+  "filterArchives": {
+    "message": "காப்பகங்கள்"
+  },
+  "filterCode": {
+    "message": "குறியீடு"
+  },
+  "filterAudio": {
+    "message": "ஒலி"
+  },
+  "filterVideo": {
+    "message": "வீடியோ"
+  },
+  "filterOther": {
+    "message": "மற்றவை"
+  },
+  "noMatchingFiles": {
+    "message": "பொருந்தும் கோப்புகள் இல்லை"
+  },
+  "indexYourLibrary": {
+    "message": "உங்கள் நூலகத்தை அட்டவணையிடு"
+  },
+  "tryAnotherSearch": {
+    "message": "வேறு தேடல் அல்லது கோப்பு வகையை முயற்சிக்கவும்."
+  },
+  "indexExplanation": {
+    "message": "அட்டவணை கர்சர் API மூலம் முழு நூலகத்தையும் வாசித்து, விரைவான வடிகட்டலுக்காக மெட்டாடேட்டாவை உள்ளூரில் வைத்திருக்கும்."
+  },
+  "pagerRange": {
+    "message": "$P3$ இல் $P1$–$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "முந்தையது"
+  },
+  "pagerPage": {
+    "message": "$P2$ இல் பக்கம் $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "அடுத்தது"
+  },
+  "fileSelected": {
+    "message": "$P1$ கோப்பு தேர்ந்தெடுக்கப்பட்டது",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ கோப்புகள் தேர்ந்தெடுக்கப்பட்டன",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "நீக்கம் முடிந்தது · $P1$ தோல்வி",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ முடிந்தது · $P2$ செயலில்",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "படம்"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "ஆவணம்"
+  },
+  "typeSheet": {
+    "message": "விரிதாள்"
+  },
+  "typeSlides": {
+    "message": "ஸ்லைடுகள்"
+  },
+  "typeArchive": {
+    "message": "காப்பகம்"
+  },
+  "typeCode": {
+    "message": "குறியீடு"
+  },
+  "typeAudio": {
+    "message": "ஒலி"
+  },
+  "typeVideo": {
+    "message": "வீடியோ"
+  },
+  "fileGeneric": {
+    "message": "கோப்பு"
+  },
+  "uploadControlNotFound": {
+    "message": "பதிவேற்றக் கட்டுப்பாடு கிடைக்கவில்லை. நூலகப் பக்கத்தை மீண்டும் ஏற்றவும்."
+  },
+  "justNow": {
+    "message": "இப்போதுதான்"
+  },
+  "deleteStateStarting": {
+    "message": "தொடங்குகிறது"
+  },
+  "deleteStateDeleting": {
+    "message": "நீக்கப்படுகிறது"
+  },
+  "deleteStateMoving": {
+    "message": "குப்பைக்கு நகர்த்தப்படுகிறது"
+  },
+  "deleteStateFinalizing": {
+    "message": "இறுதிப்படுத்தப்படுகிறது"
+  },
+  "deleteStateRetrying": {
+    "message": "மீண்டும் முயற்சிக்கிறது"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "நூலக அணுகல் இன்னும் தயாராகவில்லை. நூலகப் பக்கத்தை ஒருமுறை மீண்டும் ஏற்றி, பின்னர் மீண்டும் முயற்சிக்கவும்."
+  },
+  "phLibraryResponseChanged": {
+    "message": "நூலகப் பதிலின் வடிவம் மாறியுள்ளது; அதை வாசிக்க முடியவில்லை."
+  },
+  "phIndexRequestFailed": {
+    "message": "நூலக அட்டவணைக் கோரிக்கை தோல்வியடைந்தது ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "கவனிக்கப்பட்ட நூலகக் கோரிக்கை இனி செல்லுபடியாகாது."
+  },
+  "phNoFilesSelected": {
+    "message": "கோப்புகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "நூலக அணுகல் தயாராக இல்லை. நூலகப் பக்கத்தை மீண்டும் ஏற்றி மீண்டும் முயற்சிக்கவும்."
+  },
+  "phCancelled": {
+    "message": "ரத்து செய்யப்பட்டது"
+  },
+  "phRetryLimitReached": {
+    "message": "மீண்டும் முயற்சி வரம்பை எட்டியது."
+  },
+  "phLibraryAccessExpired": {
+    "message": "நூலக அணுகல் காலாவதியானது. பக்கத்தை மீண்டும் ஏற்றி மீண்டும் முயற்சிக்கவும்."
+  },
+  "phDeleteFailedStatus": {
+    "message": "நீக்கம் தோல்வியடைந்தது ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "நீக்க உறுதிப்படுத்தல் ஸ்ட்ரீம் முன்கூட்டியே முடிந்தது."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” க்கு புதுப்பிக்கப்பட்ட அட்டவணை தேவை.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$” இல் கோப்பு மெட்டாடேட்டா இல்லை. அட்டவணையைப் புதுப்பிக்கவும்.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$” இல் கோப்புறை மெட்டாடேட்டா இல்லை. அட்டவணையைப் புதுப்பிக்கவும்.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "தேர்ந்தெடுக்கப்பட்ட கோப்புக்கு கோப்புப் பெயர் இல்லை."
+  },
+  "previewLoading": {
+    "message": "முன்னோட்டம் ஏற்றப்படுகிறது…"
+  },
+  "previewUnavailable": {
+    "message": "முன்னோட்டம் கிடைக்கவில்லை"
+  },
+  "previewUnavailableDescription": {
+    "message": "இந்த கோப்பு வகையை இங்கே முன்னோட்டமிட முடியாது. இருப்பினும் அதை பதிவிறக்கலாம்."
+  },
+  "downloadButton": {
+    "message": "பதிவிறக்கு"
+  },
+  "phFileRequestFailed": {
+    "message": "கோப்பு கோரிக்கை தோல்வியடைந்தது ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "ஆதரவு"
+  },
+  "supportTitle": {
+    "message": "GPT Space Manager வளர்ச்சியை ஆதரிக்கவும்"
+  },
+  "supportDescription": {
+    "message": "GPT Space Manager உங்கள் நேரத்தை சேமித்தால், தொடர்ச்சியான வளர்ச்சி மற்றும் எதிர்கால மேம்பாடுகளை விருப்பத்தேர்வாக ஆதரிக்கலாம்."
+  },
+  "monthlySupport": {
+    "message": "மாதாந்திர ஆதரவு"
+  },
+  "monthlySupportDescription": {
+    "message": "அட்டை ஆதரவு புதிய தாவலில் Stripe மூலம் செயலாக்கப்படுகிறது."
+  },
+  "subscribeMonthly": {
+    "message": "சந்தா · $P1$/மாதம்",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "தனிப்பயன்"
+  },
+  "chooseCustomAmount": {
+    "message": "தனிப்பயன் தொகையைத் தேர்ந்தெடுக்கவும்"
+  },
+  "orDivider": {
+    "message": "அல்லது"
+  },
+  "cryptoSupport": {
+    "message": "ஒருமுறை கிரிப்டோ ஆதரவு"
+  },
+  "cryptoSupportDescription": {
+    "message": "நெட்வொர்க்கைத் தேர்ந்தெடுத்து முகவரியை நகலெடுக்கவும்."
+  },
+  "networkLabel": {
+    "message": "நெட்வொர்க்"
+  },
+  "copyAddress": {
+    "message": "முகவரியை நகலெடுக்கவும்"
+  },
+  "copied": {
+    "message": "நகலெடுக்கப்பட்டது"
+  },
+  "couldNotCopy": {
+    "message": "நகலெடுக்க முடியவில்லை"
+  },
+  "dontShowSupportPrompt": {
+    "message": "இதை மீண்டும் தானாகக் காட்ட வேண்டாம்"
+  },
+  "supportOptionalNote": {
+    "message": "ஆதரவு விருப்பமானது; இது அம்சங்களைத் திறக்காது."
+  },
+  "supportCheckoutFailed": {
+    "message": "ஆதரவு பக்கத்தைத் திறக்க முடியவில்லை."
+  },
+  "projectFilesTitle": {
+    "message": "திட்டக் கோப்புகள்"
+  },
+  "projectFilesSubtitle": {
+    "message": "இந்த திட்டத்தின் கோப்புகளைத் தேடவும், வடிகட்டவும், முன்னோட்டமிடவும், தேர்ந்தெடுக்கவும், நீக்கவும்."
+  },
+  "searchProjectFiles": {
+    "message": "திட்டக் கோப்புகளைத் தேடவும்"
+  },
+  "projectFilesLoading": {
+    "message": "திட்டக் கோப்புகள் ஏற்றப்படுகின்றன…"
+  },
+  "projectFilesNoCache": {
+    "message": "முன்னோட்டம் பார்க்க அல்லது நீக்க கோப்புகளைத் தேர்ந்தெடுக்கவும்."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ திட்டக் கோப்புகள் ஏற்றப்பட்டன",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ கோப்பு ID-கள் இன்னும் ஏற்றப்படுகின்றன · இந்த கோப்புகளை நீக்கும் முன் புதுப்பிக்கவும்",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "புதுப்பிக்கவும்"
+  },
+  "projectNoFiles": {
+    "message": "திட்டக் கோப்புகள் இல்லை"
+  },
+  "projectAccessLoading": {
+    "message": "திட்ட அணுகல் இன்னும் ஏற்றப்படுகிறது. சிறிது நேரத்தில் மீண்டும் முயற்சிக்கவும்; தொடர்ந்து கிடைக்கவில்லை என்றால் திட்டப் பக்கத்தை மீண்டும் ஏற்றவும்."
+  },
+  "projectFileIdsLoading": {
+    "message": "சில திட்டக் கோப்பு ID-கள் இன்னும் ஏற்றப்படுகின்றன. புதுப்பித்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "projectUploadControlNotFound": {
+    "message": "திட்ட பதிவேற்ற கட்டுப்பாடு கிடைக்கவில்லை. திட்டப் பக்கத்தை மீண்டும் ஏற்றவும்."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ தேர்ந்தெடுக்கப்பட்டன. நீக்கப்பட்ட கோப்புகள் இந்த திட்டத்திலிருந்து அகற்றப்படும்.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "திட்ட அணுகல் இன்னும் தயாராகவில்லை. திட்டப் பக்கத்தை மீண்டும் ஏற்றி முயற்சிக்கவும்."
+  },
+  "phProjectIdMissing": {
+    "message": "இந்த ChatGPT திட்டத்தை அடையாளம் காண முடியவில்லை."
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” இன் திட்டக் கோப்பு ID இல்லை. திட்டக் கோப்புகளைப் புதுப்பிக்கவும்.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "ஸ்பேஸ் பிரிவுகள்"
+  },
+  "tabSuggested": {
+    "message": "பரிந்துரைக்கப்பட்டவை"
+  },
+  "tabFavorites": {
+    "message": "பிடித்தவை"
+  },
+  "tabFolders": {
+    "message": "கோப்புறைகள்"
+  },
+  "tabImages": {
+    "message": "படங்கள்"
+  },
+  "tabAll": {
+    "message": "அனைத்தும்"
+  },
+  "newFolder": {
+    "message": "புதிய கோப்புறை"
+  },
+  "uploadFiles": {
+    "message": "கோப்புகளைப் பதிவேற்று"
+  },
+  "viewOptions": {
+    "message": "காட்சி விருப்பங்கள்"
+  },
+  "listView": {
+    "message": "பட்டியல் காட்சி"
+  },
+  "gridView": {
+    "message": "கட்டக் காட்சி"
+  },
+  "sortBy": {
+    "message": "இதன்படி வரிசைப்படுத்து"
+  },
+  "sortDirection": {
+    "message": "வரிசையைத் திருப்பு"
+  },
+  "parentFolder": {
+    "message": "மூலக் கோப்புறை"
+  },
+  "fileActions": {
+    "message": "கோப்பு செயல்கள்"
+  },
+  "nativeControlsUnavailable": {
+    "message": "தற்போதைய காட்சியில் இந்தச் செயல் கிடைக்கவில்லை."
+  },
+  "folderFilterLabel": {
+    "message": "கோப்புறை"
+  },
+  "folderAllOption": {
+    "message": "அனைத்து கோப்புறைகள்"
+  },
+  "folderRootOption": {
+    "message": "கோப்புறைக்கு வெளியே"
+  },
+  "folderUnknownOption": {
+    "message": "தெரியாத கோப்புறை"
+  },
+  "nativeOnlyDelete": {
+    "message": "நீக்குவதற்கான முழுமையான தகவல் உள்ள கோப்புகளைத் தேர்ந்தெடுக்கவும்."
+  },
+  "unstarButton": {
+    "message": "பிடித்தவற்றிலிருந்து நீக்கு"
+  },
+  "openButton": {
+    "message": "திற"
+  },
+  "folderBusy": {
+    "message": "செயலாக்குகிறது…"
+  },
+  "nativeMoreOptions": {
+    "message": "மேலும் ChatGPT செயல்கள்"
+  },
+  "folderCreated": {
+    "message": "கோப்புறை உருவாக்கப்பட்டது"
+  },
+  "moveOnlyFiles": {
+    "message": "செல்லுபடியாகும் நூலக ஐடி உள்ள கோப்புகளைத் தேர்ந்தெடுக்கவும். இந்தச் செயலால் கோப்புறைகளை நகர்த்த முடியாது."
+  },
+  "moveNoFolders": {
+    "message": "முதலில் ஒரு கோப்புறையை உருவாக்கவும் அல்லது நூலகத்தைப் புதுப்பிக்கவும்."
+  },
+  "folderName": {
+    "message": "கோப்புறை பெயர்"
+  },
+  "moveLimit": {
+    "message": "ஒரே நேரத்தில் அதிகபட்சம் 250 கோப்புகளை நகர்த்தவும்."
+  },
+  "starButton": {
+    "message": "பிடித்தவற்றில் சேர்"
+  },
+  "folderLocation": {
+    "message": "இடம்"
+  },
+  "moveToFolder": {
+    "message": "கோப்புறைக்கு நகர்த்து"
+  },
+  "renameFolder": {
+    "message": "கோப்புறையின் பெயரை மாற்று"
+  },
+  "folderUpdated": {
+    "message": "கோப்புறை புதுப்பிக்கப்பட்டது"
+  },
+  "folderInvalidName": {
+    "message": "சாய்வுக்கோடுகள் இல்லாத செல்லுபடியாகும் பெயரைத் தேர்ந்தெடுக்கவும்."
+  },
+  "folderInvalidDestination": {
+    "message": "இந்தக் கோப்புறைக்கு வெளியே உள்ள வேறு கோப்புறையைத் தேர்ந்தெடுக்கவும்."
+  },
+  "spaceTitle": {
+    "message": "ஸ்பேஸ்கள்"
+  },
+  "spaceSubtitle": {
+    "message": "உங்கள் கோப்புகளும் ஆக்கங்களும் ஒரே இடத்தில்"
+  },
+  "spaceSearch": {
+    "message": "கோப்புகளையும் ஆக்கங்களையும் தேடுக"
+  },
+  "spaceSections": {
+    "message": "ஸ்பேஸ் பிரிவுகள்"
+  },
+  "spaceCreateArtifact": {
+    "message": "ஆக்கத்தை உருவாக்கு"
+  },
+  "spaceNativeUnavailable": {
+    "message": "தற்போதைய காட்சியில் இந்தச் செயல் கிடைக்கவில்லை."
+  },
+  "spaceMoreActions": {
+    "message": "மேலும் ChatGPT செயல்கள்"
+  },
+  "spaceScopeNote": {
+    "message": "கோப்புகள் உள்ளூர் தற்காலிக நினைவகத்தில் சேமிக்கப்படும். ஆக்கங்களை நிர்வகிக்க அவற்றைத் திறக்கவும்."
+  },
+  "spaceSectionAll": {
+    "message": "அனைத்தும்"
+  },
+  "spaceSectionSuggested": {
+    "message": "பரிந்துரைக்கப்பட்டவை"
+  },
+  "spaceSectionPages": {
+    "message": "பக்கங்கள்"
+  },
+  "spaceSectionSlides": {
+    "message": "ஸ்லைடுகள்"
+  },
+  "spaceSectionSheets": {
+    "message": "விரிதாள்கள்"
+  },
+  "spaceSectionImages": {
+    "message": "படங்கள்"
+  },
+  "spaceSectionSites": {
+    "message": "தளங்கள்"
+  },
+  "spaceSectionFavorites": {
+    "message": "பிடித்தவை"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "வெள்ளைப் பலகைகள்"
+  },
+  "spaceSectionFiles": {
+    "message": "கோப்புகள்"
+  },
+  "spaceSectionFolders": {
+    "message": "கோப்புறைகள்"
+  },
+  "spaceSectionArtifacts": {
+    "message": "ஆக்கங்கள்"
+  },
+  "spaceNoItems": {
+    "message": "பொருந்தும் உருப்படிகள் இல்லை"
+  },
+  "sourceLabel": {
+    "message": "மூலம்"
+  },
+  "sourceUploaded": {
+    "message": "பதிவேற்றியவை"
+  },
+  "sourceGenerated": {
+    "message": "உருவாக்கியவை"
+  },
+  "hideFolders": {
+    "message": "கோப்புறைகளை மறை"
+  },
+  "showFolders": {
+    "message": "கோப்புறைகளைக் காட்டு"
+  },
+  "folderChecking": {
+    "message": "கோப்புறைகளைச் சரிபார்க்கிறது…"
+  },
+  "supportPaymentFrequency": {
+    "message": "கட்டணம் செலுத்தும் இடைவெளி"
+  },
+  "oneTimeSupport": {
+    "message": "ஒருமுறை ஆதரவு"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Stripe மூலம் அட்டை அல்லது கிடைக்கும் வேறு முறையில் ஒருமுறை செலுத்தவும். சந்தா உருவாக்கப்படாது."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Stripe ஒருமுறை கட்டணம் அமைக்கப்படவில்லை. எந்தக் கட்டணமும் தொடங்கப்படவில்லை."
+  },
+  "clearIndexHint": {
+    "message": "சேமித்த பட்டியலை மட்டும் அழிக்கவும். உங்கள் ChatGPT கோப்புகள் மாறாது."
+  },
+  "expandFolder": {
+    "message": "விரிவாக்கு"
+  },
+  "collapseFolder": {
+    "message": "சுருக்கு"
+  },
+  "expandRecursive": {
+    "message": "அனைத்து துணைக் கோப்புறைகளையும் விரிவாக்கு"
+  },
+  "collapseRecursive": {
+    "message": "அனைத்து துணைக் கோப்புறைகளையும் சுருக்கு"
+  },
+  "deleteFolder": {
+    "message": "கோப்புறையை நீக்கு"
+  },
+  "deleteFolderWarning": {
+    "message": "இது உங்கள் ChatGPT நூலகத்திலிருந்து கோப்புறையை அகற்றும். கோப்புகள் மற்றும் துணைக் கோப்புறைகளும் பாதிக்கப்படலாம். இந்தச் செயலை மீட்டெடுக்க முடியாது."
+  },
+  "emptyFolder": {
+    "message": "காலியான கோப்புறை"
+  },
+  "folderOperationFailed": {
+    "message": "கோப்புறைச் செயல் தோல்வியடைந்தது."
+  },
+  "sourceVerifiedNote": {
+    "message": "ChatGPT மூல வடிகட்டி சரிபார்த்த கோப்புகள் மட்டுமே காட்டப்படும். பிற தற்காலிக சேமிப்புக் கோப்புகள் வகைப்படுத்தப்படாமல் இருக்கலாம்."
+  },
+  "reconnectExtension": {
+    "message": "நீட்டிப்பு புதுப்பிக்கப்பட்டது. மீண்டும் இணைக்க இந்த ChatGPT தாவலைப் புதுப்பிக்கவும்."
+  },
+  "folderNotChecked": {
+    "message": "இன்னும் சரிபார்க்கப்படவில்லை"
+  },
+  "folderContents": {
+    "message": "உள்ளே உள்ள உருப்படிகள்: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "நகர்த்தப்பட்டவை: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "தவிர்க்கப்பட்டவை: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "பிடித்ததைப் புதுப்பிக்க முடியவில்லை."
+  },
+  "untitledArtifact": {
+    "message": "தலைப்பில்லாதது"
+  },
+  "folderAllReady": {
+    "message": "அனைத்து கோப்புறைகளும் புதுப்பிக்கப்பட்டுள்ளன"
+  },
+  "supportOneTimePay": {
+    "message": "ஒருமுறை செலுத்து · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "பிழை கண்டறிதல்"
+  },
+  "diagnosticsDescription": {
+    "message": "சிக்கலைப் பதிவு செய்து, முக்கியத் தகவல்கள் நீக்கப்பட்ட அறிக்கையைச் சரிபார்த்து அனுப்பவும். உறுதிப்படுத்தும் முன் பதிவேற்றம் இல்லை."
+  },
+  "diagnosticsRecording": {
+    "message": "பதிவு நடைபெறுகிறது"
+  },
+  "diagnosticsReady": {
+    "message": "பதிவு தயார்"
+  },
+  "diagnosticsIdle": {
+    "message": "பதிவு நடைபெறவில்லை"
+  },
+  "diagnosticsRecord": {
+    "message": "பதிவு செய்"
+  },
+  "diagnosticsReport": {
+    "message": "சிக்கலைப் புகாரளி"
+  }
+}

@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "영구 인덱싱, 검색, 필터, 일괄 선택 및 동시 삭제로 ChatGPT 라이브러리를 더 빠르게 관리하세요."
+  },
+  "actionTitle": {
+    "message": "GPT Space Manager 전환"
+  },
+  "libraryTitle": {
+    "message": "라이브러리"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "인덱싱된 ChatGPT 라이브러리"
+  },
+  "searchIndexedFiles": {
+    "message": "인덱싱된 파일 검색"
+  },
+  "clearSearch": {
+    "message": "검색 지우기"
+  },
+  "newButton": {
+    "message": "새로 만들기"
+  },
+  "settingsTitle": {
+    "message": "설정"
+  },
+  "viewButton": {
+    "message": "보기"
+  },
+  "detailsButton": {
+    "message": "세부정보"
+  },
+  "noIndexYet": {
+    "message": "아직 인덱스가 없습니다"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "한 번 인덱싱하면 모든 파일을 로컬에서 찾아볼 수 있습니다."
+  },
+  "clearIndexButton": {
+    "message": "인덱스 지우기"
+  },
+  "fullSyncButton": {
+    "message": "전체 동기화"
+  },
+  "indexLibraryButton": {
+    "message": "라이브러리 인덱싱"
+  },
+  "fileTypeFilters": {
+    "message": "파일 형식 필터"
+  },
+  "selectVisibleFiles": {
+    "message": "표시된 파일 선택"
+  },
+  "columnName": {
+    "message": "이름"
+  },
+  "columnType": {
+    "message": "유형"
+  },
+  "columnModified": {
+    "message": "수정됨"
+  },
+  "columnSize": {
+    "message": "크기"
+  },
+  "clearSelectionButton": {
+    "message": "지우기"
+  },
+  "deleteButton": {
+    "message": "삭제"
+  },
+  "libraryAccessLoading": {
+    "message": "라이브러리 액세스를 아직 불러오는 중입니다. 잠시 후 다시 시도하세요. 계속 사용할 수 없으면 페이지를 새로고침하세요."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "인덱스 배치를 저장할 수 없습니다."
+  },
+  "addedNewFile": {
+    "message": "새 파일 $P1$개를 추가했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "새 파일 $P1$개를 추가했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "새 파일을 찾지 못했습니다."
+  },
+  "fullSyncComplete": {
+    "message": "전체 동기화 완료 · 파일 $P1$개 캐시됨.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "동기화를 중지했습니다."
+  },
+  "syncCouldNotContinue": {
+    "message": "동기화를 계속할 수 없습니다."
+  },
+  "localIndexCleared": {
+    "message": "로컬 인덱스를 지웠습니다."
+  },
+  "deleteFailed": {
+    "message": "삭제에 실패했습니다."
+  },
+  "fileRemoved": {
+    "message": "파일 $P1$개를 제거했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "파일 $P1$개를 제거했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "파일 $P1$개를 삭제할까요?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "파일 $P1$개를 삭제할까요?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$개 선택됨. 삭제한 파일은 이 라이브러리에서 제거됩니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "외 $P1$개",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "취소"
+  },
+  "deleteCount": {
+    "message": "$P1$개 삭제",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "완료 · $P1$개 실패",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "파일 $P1$개 삭제 중",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "파일 $P1$개 삭제 중",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "총 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P2$개 중 $P1$개 완료 · $P3$개 진행 중",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "완료"
+  },
+  "statusDeleted": {
+    "message": "삭제됨"
+  },
+  "statusAlreadyGone": {
+    "message": "이미 없음"
+  },
+  "statusFailed": {
+    "message": "실패"
+  },
+  "doneButton": {
+    "message": "완료"
+  },
+  "hideButton": {
+    "message": "숨기기"
+  },
+  "closeButton": {
+    "message": "닫기"
+  },
+  "preparingRequests": {
+    "message": "요청 준비 중…"
+  },
+  "attemptNumber": {
+    "message": "시도 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "동시 삭제"
+  },
+  "parallelDeletesDescription": {
+    "message": "한 번에 실행할 수 있는 파일 삭제 요청 수입니다."
+  },
+  "retries": {
+    "message": "재시도"
+  },
+  "retriesDescription": {
+    "message": "일시적인 네트워크, 속도 제한 및 서버 오류를 재시도합니다."
+  },
+  "rowsPerPage": {
+    "message": "페이지당 행 수"
+  },
+  "rowsPerPageDescription": {
+    "message": "로컬 테이블 렌더링만 제어하며 전체 인덱스는 캐시된 상태로 유지됩니다."
+  },
+  "syncAutomatically": {
+    "message": "자동 동기화"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "저장된 인덱스를 즉시 표시한 다음 라이브러리를 열 때 최신 페이지에서 새 파일을 확인합니다."
+  },
+  "saveButton": {
+    "message": "저장"
+  },
+  "couldNotSaveSettings": {
+    "message": "설정을 저장할 수 없습니다."
+  },
+  "settingsSaved": {
+    "message": "설정을 저장했습니다."
+  },
+  "checkingForNewFiles": {
+    "message": "새 파일 확인 중"
+  },
+  "syncingFullLibrary": {
+    "message": "전체 라이브러리 동기화 중"
+  },
+  "serverStatus": {
+    "message": "서버 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "네트워크 중단"
+  },
+  "indexRetryMeta": {
+    "message": "페이지 $P1$ · $P2$ · 재시도 $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "페이지 $P1$ · 새 파일 $P2$ · 캐시 $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "페이지 $P1$ · 캐시 $P2$ · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "중지"
+  },
+  "filesCached": {
+    "message": "파일 $P1$개 캐시됨",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "동기화 중단됨"
+  },
+  "quickSync": {
+    "message": "빠른 동기화"
+  },
+  "fullSync": {
+    "message": "전체 동기화"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$이(가) 자동 재시도 후 중지되었습니다. 저장된 인덱스는 계속 사용할 수 있습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "자동 재시도 후에도 라이브러리를 인덱싱할 수 없습니다. 다시 시도하세요."
+  },
+  "retrySyncButton": {
+    "message": "동기화 재시도"
+  },
+  "continueFullSyncButton": {
+    "message": "전체 동기화 계속"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · 동기화 $P2$ · 전체 동기화 $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · 동기화 $P2$ · 전체 동기화 미완료",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "지금 동기화"
+  },
+  "completeIndexButton": {
+    "message": "인덱스 완료"
+  },
+  "noIndexDescription": {
+    "message": "한 번 인덱싱하면 이후에는 저장된 목록이 즉시 표시되고 빠른 동기화는 새 파일만 확인합니다."
+  },
+  "filterAll": {
+    "message": "전체"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "이미지"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "문서"
+  },
+  "filterSpreadsheets": {
+    "message": "스프레드시트"
+  },
+  "filterPresentations": {
+    "message": "프레젠테이션"
+  },
+  "filterArchives": {
+    "message": "압축 파일"
+  },
+  "filterCode": {
+    "message": "코드"
+  },
+  "filterAudio": {
+    "message": "오디오"
+  },
+  "filterVideo": {
+    "message": "동영상"
+  },
+  "filterOther": {
+    "message": "기타"
+  },
+  "noMatchingFiles": {
+    "message": "일치하는 파일 없음"
+  },
+  "indexYourLibrary": {
+    "message": "라이브러리 인덱싱"
+  },
+  "tryAnotherSearch": {
+    "message": "다른 검색어나 파일 형식을 사용해 보세요."
+  },
+  "indexExplanation": {
+    "message": "인덱스는 커서 API를 통해 전체 라이브러리를 읽고 빠른 필터링을 위해 메타데이터를 로컬에 보관합니다."
+  },
+  "pagerRange": {
+    "message": "$P3$개 중 $P1$–$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "이전"
+  },
+  "pagerPage": {
+    "message": "$P2$페이지 중 $P1$페이지",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "다음"
+  },
+  "fileSelected": {
+    "message": "파일 $P1$개 선택됨",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "파일 $P1$개 선택됨",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "삭제 완료 · $P1$개 실패",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$개 완료 · $P2$개 진행 중",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "이미지"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "문서"
+  },
+  "typeSheet": {
+    "message": "시트"
+  },
+  "typeSlides": {
+    "message": "슬라이드"
+  },
+  "typeArchive": {
+    "message": "압축 파일"
+  },
+  "typeCode": {
+    "message": "코드"
+  },
+  "typeAudio": {
+    "message": "오디오"
+  },
+  "typeVideo": {
+    "message": "동영상"
+  },
+  "fileGeneric": {
+    "message": "파일"
+  },
+  "uploadControlNotFound": {
+    "message": "업로드 컨트롤을 찾지 못했습니다. 라이브러리 페이지를 새로고침하세요."
+  },
+  "justNow": {
+    "message": "방금"
+  },
+  "deleteStateStarting": {
+    "message": "시작 중"
+  },
+  "deleteStateDeleting": {
+    "message": "삭제 중"
+  },
+  "deleteStateMoving": {
+    "message": "휴지통으로 이동 중"
+  },
+  "deleteStateFinalizing": {
+    "message": "마무리 중"
+  },
+  "deleteStateRetrying": {
+    "message": "재시도 중"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "라이브러리 액세스가 아직 준비되지 않았습니다. 라이브러리 페이지를 한 번 새로고침한 다음 다시 시도하세요."
+  },
+  "phLibraryResponseChanged": {
+    "message": "라이브러리 응답 형식이 변경되어 읽을 수 없습니다."
+  },
+  "phIndexRequestFailed": {
+    "message": "라이브러리 인덱스 요청에 실패했습니다($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "감지된 라이브러리 요청이 더 이상 유효하지 않습니다."
+  },
+  "phNoFilesSelected": {
+    "message": "선택된 파일이 없습니다."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "라이브러리 액세스가 준비되지 않았습니다. 라이브러리 페이지를 새로고침하고 다시 시도하세요."
+  },
+  "phCancelled": {
+    "message": "취소됨"
+  },
+  "phRetryLimitReached": {
+    "message": "재시도 한도에 도달했습니다."
+  },
+  "phLibraryAccessExpired": {
+    "message": "라이브러리 액세스가 만료되었습니다. 페이지를 새로고침하고 다시 시도하세요."
+  },
+  "phDeleteFailedStatus": {
+    "message": "삭제에 실패했습니다($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "삭제 확인 스트림이 일찍 종료되었습니다."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$”은(는) 인덱스를 새로고침해야 합니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$”에 파일 메타데이터가 없습니다. 인덱스를 새로고침하세요.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$”에 폴더 메타데이터가 없습니다. 인덱스를 새로고침하세요.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "선택한 파일에 파일 이름이 없습니다."
+  },
+  "previewLoading": {
+    "message": "미리보기 불러오는 중…"
+  },
+  "previewUnavailable": {
+    "message": "미리보기를 사용할 수 없음"
+  },
+  "previewUnavailableDescription": {
+    "message": "이 파일 형식은 여기에서 미리 볼 수 없습니다. 그래도 다운로드할 수 있습니다."
+  },
+  "downloadButton": {
+    "message": "다운로드"
+  },
+  "phFileRequestFailed": {
+    "message": "파일 요청에 실패했습니다 ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "후원"
+  },
+  "supportTitle": {
+    "message": "GPT Space Manager 개발 지원"
+  },
+  "supportDescription": {
+    "message": "GPT Space Manager가 시간을 절약해 준다면 지속적인 개발과 향후 개선을 선택적으로 지원할 수 있습니다."
+  },
+  "monthlySupport": {
+    "message": "월간 후원"
+  },
+  "monthlySupportDescription": {
+    "message": "카드 후원은 새 탭에서 Stripe를 통해 처리됩니다."
+  },
+  "subscribeMonthly": {
+    "message": "구독 · $P1$/월",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "직접 설정"
+  },
+  "chooseCustomAmount": {
+    "message": "직접 금액 선택"
+  },
+  "orDivider": {
+    "message": "또는"
+  },
+  "cryptoSupport": {
+    "message": "일회성 암호화폐 후원"
+  },
+  "cryptoSupportDescription": {
+    "message": "네트워크를 선택한 다음 주소를 복사하세요."
+  },
+  "networkLabel": {
+    "message": "네트워크"
+  },
+  "copyAddress": {
+    "message": "주소 복사"
+  },
+  "copied": {
+    "message": "복사됨"
+  },
+  "couldNotCopy": {
+    "message": "복사할 수 없음"
+  },
+  "dontShowSupportPrompt": {
+    "message": "앞으로 자동으로 표시하지 않기"
+  },
+  "supportOptionalNote": {
+    "message": "후원은 선택 사항이며 기능을 잠금 해제하지 않습니다."
+  },
+  "supportCheckoutFailed": {
+    "message": "후원 페이지를 열 수 없습니다."
+  },
+  "projectFilesTitle": {
+    "message": "프로젝트 파일"
+  },
+  "projectFilesSubtitle": {
+    "message": "이 프로젝트의 파일을 검색, 필터링, 미리보기, 선택 및 삭제합니다."
+  },
+  "searchProjectFiles": {
+    "message": "프로젝트 파일 검색"
+  },
+  "projectFilesLoading": {
+    "message": "프로젝트 파일 불러오는 중…"
+  },
+  "projectFilesNoCache": {
+    "message": "미리보거나 삭제할 파일을 선택하세요."
+  },
+  "projectFilesLoaded": {
+    "message": "프로젝트 파일 $P1$개 불러옴",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "파일 ID $P1$개를 아직 불러오는 중입니다 · 해당 파일을 삭제하기 전에 새로고침하세요",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "새로고침"
+  },
+  "projectNoFiles": {
+    "message": "프로젝트 파일 없음"
+  },
+  "projectAccessLoading": {
+    "message": "프로젝트 접근 정보를 아직 불러오는 중입니다. 잠시 후 다시 시도하세요. 계속 사용할 수 없으면 프로젝트 페이지를 새로고침하세요."
+  },
+  "projectFileIdsLoading": {
+    "message": "일부 프로젝트 파일 ID를 아직 불러오는 중입니다. 새로고침한 후 다시 시도하세요."
+  },
+  "projectUploadControlNotFound": {
+    "message": "프로젝트 업로드 컨트롤을 찾을 수 없습니다. 프로젝트 페이지를 새로고침하세요."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$개 선택됨. 삭제된 파일은 이 프로젝트에서 제거됩니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "프로젝트 접근이 준비되지 않았습니다. 프로젝트 페이지를 새로고침하고 다시 시도하세요."
+  },
+  "phProjectIdMissing": {
+    "message": "이 ChatGPT 프로젝트를 식별할 수 없습니다."
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$”의 프로젝트 파일 ID가 없습니다. 프로젝트 파일을 새로고침하세요.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "스페이스 섹션"
+  },
+  "tabSuggested": {
+    "message": "추천"
+  },
+  "tabFavorites": {
+    "message": "즐겨찾기"
+  },
+  "tabFolders": {
+    "message": "폴더"
+  },
+  "tabImages": {
+    "message": "이미지"
+  },
+  "tabAll": {
+    "message": "전체"
+  },
+  "newFolder": {
+    "message": "새 폴더"
+  },
+  "uploadFiles": {
+    "message": "파일 업로드"
+  },
+  "viewOptions": {
+    "message": "보기 옵션"
+  },
+  "listView": {
+    "message": "목록 보기"
+  },
+  "gridView": {
+    "message": "격자 보기"
+  },
+  "sortBy": {
+    "message": "정렬 기준"
+  },
+  "sortDirection": {
+    "message": "정렬 순서 반전"
+  },
+  "parentFolder": {
+    "message": "상위 폴더"
+  },
+  "fileActions": {
+    "message": "파일 작업"
+  },
+  "nativeControlsUnavailable": {
+    "message": "현재 보기에서는 이 작업을 사용할 수 없습니다."
+  },
+  "folderFilterLabel": {
+    "message": "폴더"
+  },
+  "folderAllOption": {
+    "message": "모든 폴더"
+  },
+  "folderRootOption": {
+    "message": "폴더 밖"
+  },
+  "folderUnknownOption": {
+    "message": "알 수 없는 폴더"
+  },
+  "nativeOnlyDelete": {
+    "message": "삭제에 필요한 정보가 모두 있는 파일을 선택하세요."
+  },
+  "unstarButton": {
+    "message": "즐겨찾기에서 제거"
+  },
+  "openButton": {
+    "message": "열기"
+  },
+  "folderBusy": {
+    "message": "처리 중…"
+  },
+  "nativeMoreOptions": {
+    "message": "ChatGPT 추가 작업"
+  },
+  "folderCreated": {
+    "message": "폴더 생성됨"
+  },
+  "moveOnlyFiles": {
+    "message": "유효한 라이브러리 ID가 있는 파일을 선택하세요. 이 작업으로는 폴더를 이동할 수 없습니다."
+  },
+  "moveNoFolders": {
+    "message": "먼저 폴더를 만들거나 라이브러리를 새로고침하세요."
+  },
+  "folderName": {
+    "message": "폴더 이름"
+  },
+  "moveLimit": {
+    "message": "한 번에 최대 250개의 파일을 이동하세요."
+  },
+  "starButton": {
+    "message": "즐겨찾기에 추가"
+  },
+  "folderLocation": {
+    "message": "위치"
+  },
+  "moveToFolder": {
+    "message": "폴더로 이동"
+  },
+  "renameFolder": {
+    "message": "폴더 이름 변경"
+  },
+  "folderUpdated": {
+    "message": "폴더 업데이트됨"
+  },
+  "folderInvalidName": {
+    "message": "슬래시가 없는 유효한 이름을 선택하세요."
+  },
+  "folderInvalidDestination": {
+    "message": "이 폴더 외부의 다른 폴더를 선택하세요."
+  },
+  "spaceTitle": {
+    "message": "스페이스"
+  },
+  "spaceSubtitle": {
+    "message": "파일과 결과물을 한곳에서 관리"
+  },
+  "spaceSearch": {
+    "message": "파일 및 결과물 검색"
+  },
+  "spaceSections": {
+    "message": "스페이스 섹션"
+  },
+  "spaceCreateArtifact": {
+    "message": "결과물 만들기"
+  },
+  "spaceNativeUnavailable": {
+    "message": "현재 보기에서는 이 작업을 사용할 수 없습니다."
+  },
+  "spaceMoreActions": {
+    "message": "ChatGPT 추가 작업"
+  },
+  "spaceScopeNote": {
+    "message": "파일은 로컬에 캐시됩니다. 결과물을 열어 관리하세요."
+  },
+  "spaceSectionAll": {
+    "message": "전체"
+  },
+  "spaceSectionSuggested": {
+    "message": "추천"
+  },
+  "spaceSectionPages": {
+    "message": "페이지"
+  },
+  "spaceSectionSlides": {
+    "message": "슬라이드"
+  },
+  "spaceSectionSheets": {
+    "message": "스프레드시트"
+  },
+  "spaceSectionImages": {
+    "message": "이미지"
+  },
+  "spaceSectionSites": {
+    "message": "사이트"
+  },
+  "spaceSectionFavorites": {
+    "message": "즐겨찾기"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "화이트보드"
+  },
+  "spaceSectionFiles": {
+    "message": "파일"
+  },
+  "spaceSectionFolders": {
+    "message": "폴더"
+  },
+  "spaceSectionArtifacts": {
+    "message": "결과물"
+  },
+  "spaceNoItems": {
+    "message": "일치하는 항목이 없습니다"
+  },
+  "sourceLabel": {
+    "message": "출처"
+  },
+  "sourceUploaded": {
+    "message": "업로드됨"
+  },
+  "sourceGenerated": {
+    "message": "생성됨"
+  },
+  "hideFolders": {
+    "message": "폴더 숨기기"
+  },
+  "showFolders": {
+    "message": "폴더 표시"
+  },
+  "folderChecking": {
+    "message": "폴더 확인 중…"
+  },
+  "supportPaymentFrequency": {
+    "message": "결제 주기"
+  },
+  "oneTimeSupport": {
+    "message": "일회성 후원"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Stripe를 통해 카드 또는 다른 이용 가능한 수단으로 한 번 결제합니다. 구독이 생성되지 않습니다."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Stripe 일회성 결제가 설정되지 않았습니다. 결제가 시작되지 않았습니다."
+  },
+  "clearIndexHint": {
+    "message": "저장된 목록만 지웁니다. ChatGPT 파일은 변경되지 않습니다."
+  },
+  "expandFolder": {
+    "message": "펼치기"
+  },
+  "collapseFolder": {
+    "message": "접기"
+  },
+  "expandRecursive": {
+    "message": "모든 하위 폴더 펼치기"
+  },
+  "collapseRecursive": {
+    "message": "모든 하위 폴더 접기"
+  },
+  "deleteFolder": {
+    "message": "폴더 삭제"
+  },
+  "deleteFolderWarning": {
+    "message": "ChatGPT 라이브러리에서 폴더를 제거합니다. 파일과 하위 폴더도 영향을 받을 수 있습니다. 이 작업은 취소할 수 없습니다."
+  },
+  "emptyFolder": {
+    "message": "빈 폴더"
+  },
+  "folderOperationFailed": {
+    "message": "폴더 작업에 실패했습니다."
+  },
+  "sourceVerifiedNote": {
+    "message": "ChatGPT의 출처 필터에서 확인된 파일만 표시합니다. 다른 캐시 파일은 분류되지 않은 상태일 수 있습니다."
+  },
+  "reconnectExtension": {
+    "message": "확장 프로그램이 업데이트되었습니다. 다시 연결하려면 이 ChatGPT 탭을 새로고침하세요."
+  },
+  "folderNotChecked": {
+    "message": "아직 확인하지 않음"
+  },
+  "folderContents": {
+    "message": "폴더 내 항목: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "이동됨: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "건너뜀: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "즐겨찾기를 업데이트할 수 없습니다."
+  },
+  "untitledArtifact": {
+    "message": "제목 없음"
+  },
+  "folderAllReady": {
+    "message": "모든 폴더가 최신 상태입니다"
+  },
+  "supportOneTimePay": {
+    "message": "한 번 결제 · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "진단"
+  },
+  "diagnosticsDescription": {
+    "message": "문제를 기록한 후 민감한 정보를 제거한 보고서를 검토하고 제출하세요. 확인 전에는 업로드되지 않습니다."
+  },
+  "diagnosticsRecording": {
+    "message": "기록 중"
+  },
+  "diagnosticsReady": {
+    "message": "기록 준비 완료"
+  },
+  "diagnosticsIdle": {
+    "message": "기록하지 않음"
+  },
+  "diagnosticsRecord": {
+    "message": "기록"
+  },
+  "diagnosticsReport": {
+    "message": "문제 신고"
+  }
+}

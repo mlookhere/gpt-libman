@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "സ്ഥിരമായ ഇൻഡക്സിംഗ്, തിരച്ചിൽ, ഫിൽട്ടറുകൾ, ബൾക്ക് സെലക്ഷൻ, സമാന്തര ഡിലീറ്റ് എന്നിവ ഉപയോഗിച്ച് ChatGPT ലൈബ്രറി വേഗത്തിൽ കൈകാര്യം ചെയ്യുക."
+  },
+  "actionTitle": {
+    "message": "GPT Space Manager ടോഗിൾ ചെയ്യുക"
+  },
+  "libraryTitle": {
+    "message": "ലൈബ്രറി"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "ഇൻഡക്സ് ചെയ്ത ChatGPT ലൈബ്രറി"
+  },
+  "searchIndexedFiles": {
+    "message": "ഇൻഡക്സ് ചെയ്ത ഫയലുകൾ തിരയുക"
+  },
+  "clearSearch": {
+    "message": "തിരച്ചിൽ മായ്ക്കുക"
+  },
+  "newButton": {
+    "message": "പുതിയത്"
+  },
+  "settingsTitle": {
+    "message": "ക്രമീകരണങ്ങൾ"
+  },
+  "viewButton": {
+    "message": "കാണുക"
+  },
+  "detailsButton": {
+    "message": "വിശദാംശങ്ങൾ"
+  },
+  "noIndexYet": {
+    "message": "ഇതുവരെ ഇൻഡക്സ് ഇല്ല"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "എല്ലാ ഫയലുകളും ലോക്കലായി ബ്രൗസ് ചെയ്യാൻ ഒരിക്കൽ ഇൻഡക്സ് ചെയ്യുക."
+  },
+  "clearIndexButton": {
+    "message": "ഇൻഡക്സ് മായ്ക്കുക"
+  },
+  "fullSyncButton": {
+    "message": "പൂർണ്ണ സിങ്ക്"
+  },
+  "indexLibraryButton": {
+    "message": "ലൈബ്രറി ഇൻഡക്സ് ചെയ്യുക"
+  },
+  "fileTypeFilters": {
+    "message": "ഫയൽ തരം ഫിൽട്ടറുകൾ"
+  },
+  "selectVisibleFiles": {
+    "message": "കാണുന്ന ഫയലുകൾ തിരഞ്ഞെടുക്കുക"
+  },
+  "columnName": {
+    "message": "പേര്"
+  },
+  "columnType": {
+    "message": "തരം"
+  },
+  "columnModified": {
+    "message": "മാറ്റിയ സമയം"
+  },
+  "columnSize": {
+    "message": "വലുപ്പം"
+  },
+  "clearSelectionButton": {
+    "message": "മായ്ക്കുക"
+  },
+  "deleteButton": {
+    "message": "ഡിലീറ്റ് ചെയ്യുക"
+  },
+  "libraryAccessLoading": {
+    "message": "ലൈബ്രറി ആക്സസ് ഇപ്പോഴും ലോഡ് ചെയ്യുന്നു. കുറച്ച് കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക; ലഭ്യമാകാതെ തുടരുകയാണെങ്കിൽ പേജ് റീലോഡ് ചെയ്യുക."
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "ഇൻഡക്സ് ബാച്ച് സേവ് ചെയ്യാനായില്ല."
+  },
+  "addedNewFile": {
+    "message": "$P1$ പുതിയ ഫയൽ ചേർത്തു.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "$P1$ പുതിയ ഫയലുകൾ ചേർത്തു.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "പുതിയ ഫയലുകളൊന്നും കണ്ടെത്തിയില്ല."
+  },
+  "fullSyncComplete": {
+    "message": "പൂർണ്ണ സിങ്ക് പൂർത്തിയായി · $P1$ ഫയലുകൾ കാഷ് ചെയ്തു.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "സിങ്ക് നിർത്തി."
+  },
+  "syncCouldNotContinue": {
+    "message": "സിങ്ക് തുടരാനായില്ല."
+  },
+  "localIndexCleared": {
+    "message": "ലോക്കൽ ഇൻഡക്സ് മായ്ച്ചു."
+  },
+  "deleteFailed": {
+    "message": "ഡിലീറ്റ് പരാജയപ്പെട്ടു."
+  },
+  "fileRemoved": {
+    "message": "$P1$ ഫയൽ നീക്കം ചെയ്തു.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ ഫയലുകൾ നീക്കം ചെയ്തു.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "$P1$ ഫയൽ ഡിലീറ്റ് ചെയ്യണോ?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "$P1$ ഫയലുകൾ ഡിലീറ്റ് ചെയ്യണോ?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ തിരഞ്ഞെടുത്തു. ഡിലീറ്റ് ചെയ്ത ഫയലുകൾ ഈ ലൈബ്രറിയിൽ നിന്ന് നീക്കം ചെയ്യും.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+$P1$ കൂടി",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "deleteCount": {
+    "message": "$P1$ ഡിലീറ്റ് ചെയ്യുക",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "പൂർത്തിയായി · $P1$ പരാജയം",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "$P1$ ഫയൽ ഡിലീറ്റ് ചെയ്യുന്നു",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "$P1$ ഫയലുകൾ ഡിലീറ്റ് ചെയ്യുന്നു",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "ആകെ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P2$ൽ $P1$ പൂർത്തിയായി · $P3$ സജീവം",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "പൂർത്തിയായി"
+  },
+  "statusDeleted": {
+    "message": "ഡിലീറ്റ് ചെയ്തു"
+  },
+  "statusAlreadyGone": {
+    "message": "ഇതിനകം ഇല്ല"
+  },
+  "statusFailed": {
+    "message": "പരാജയം"
+  },
+  "doneButton": {
+    "message": "പൂർത്തിയായി"
+  },
+  "hideButton": {
+    "message": "മറയ്ക്കുക"
+  },
+  "closeButton": {
+    "message": "അടയ്ക്കുക"
+  },
+  "preparingRequests": {
+    "message": "അഭ്യർത്ഥനകൾ തയ്യാറാക്കുന്നു…"
+  },
+  "attemptNumber": {
+    "message": "ശ്രമം $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "സമാന്തര ഡിലീറ്റുകൾ"
+  },
+  "parallelDeletesDescription": {
+    "message": "ഒരേസമയം പ്രവർത്തിക്കാവുന്ന ഫയൽ ഡിലീറ്റ് അഭ്യർത്ഥനകളുടെ എണ്ണം."
+  },
+  "retries": {
+    "message": "വീണ്ടും ശ്രമങ്ങൾ"
+  },
+  "retriesDescription": {
+    "message": "താൽക്കാലിക നെറ്റ്‌വർക്ക്, റേറ്റ്-ലിമിറ്റ്, സർവർ പിശകുകളിൽ വീണ്ടും ശ്രമിക്കുക."
+  },
+  "rowsPerPage": {
+    "message": "ഓരോ പേജിലുമുള്ള വരികൾ"
+  },
+  "rowsPerPageDescription": {
+    "message": "ലോക്കൽ ടേബിൾ റെൻഡറിംഗ് മാത്രം നിയന്ത്രിക്കുന്നു; പൂർണ്ണ ഇൻഡക്സ് കാഷിൽ തുടരും."
+  },
+  "syncAutomatically": {
+    "message": "സ്വയമേവ സിങ്ക് ചെയ്യുക"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "സേവ് ചെയ്ത ഇൻഡക്സ് ഉടൻ കാണിച്ച്, ലൈബ്രറി തുറക്കുമ്പോൾ പുതിയ ഫയലുകൾക്കായി ഏറ്റവും പുതിയ പേജുകൾ പരിശോധിക്കുക."
+  },
+  "saveButton": {
+    "message": "സേവ് ചെയ്യുക"
+  },
+  "couldNotSaveSettings": {
+    "message": "ക്രമീകരണങ്ങൾ സേവ് ചെയ്യാനായില്ല."
+  },
+  "settingsSaved": {
+    "message": "ക്രമീകരണങ്ങൾ സേവ് ചെയ്തു."
+  },
+  "checkingForNewFiles": {
+    "message": "പുതിയ ഫയലുകൾ പരിശോധിക്കുന്നു"
+  },
+  "syncingFullLibrary": {
+    "message": "പൂർണ്ണ ലൈബ്രറി സിങ്ക് ചെയ്യുന്നു"
+  },
+  "serverStatus": {
+    "message": "സർവർ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "നെറ്റ്‌വർക്ക് തടസ്സം"
+  },
+  "indexRetryMeta": {
+    "message": "പേജ് $P1$ · $P2$ · വീണ്ടും ശ്രമം $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "പേജ് $P1$ · $P2$ പുതിയത് · $P3$ കാഷ് ചെയ്തു",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "പേജ് $P1$ · $P2$ കാഷ് ചെയ്തു · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "നിർത്തുക"
+  },
+  "filesCached": {
+    "message": "$P1$ ഫയലുകൾ കാഷ് ചെയ്തു",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "സിങ്ക് തടസ്സപ്പെട്ടു"
+  },
+  "quickSync": {
+    "message": "ദ്രുത സിങ്ക്"
+  },
+  "fullSync": {
+    "message": "പൂർണ്ണ സിങ്ക്"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "സ്വയമേവയുള്ള വീണ്ടും ശ്രമങ്ങൾക്കുശേഷം $P1$ നിർത്തി. സേവ് ചെയ്ത ഇൻഡക്സ് ഇപ്പോഴും ലഭ്യമാണ്.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "സ്വയമേവയുള്ള വീണ്ടും ശ്രമങ്ങൾക്കുശേഷം ലൈബ്രറി ഇൻഡക്സ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക."
+  },
+  "retrySyncButton": {
+    "message": "സിങ്ക് വീണ്ടും ശ്രമിക്കുക"
+  },
+  "continueFullSyncButton": {
+    "message": "പൂർണ്ണ സിങ്ക് തുടരുക"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · സിങ്ക് $P2$ · പൂർണ്ണ സിങ്ക് $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · സിങ്ക് $P2$ · പൂർണ്ണ സിങ്ക് പൂർത്തിയായിട്ടില്ല",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "ഇപ്പോൾ സിങ്ക് ചെയ്യുക"
+  },
+  "completeIndexButton": {
+    "message": "ഇൻഡക്സ് പൂർത്തിയാക്കുക"
+  },
+  "noIndexDescription": {
+    "message": "ഒരിക്കൽ ഇൻഡക്സ് ചെയ്യുക. തുടർന്ന് സേവ് ചെയ്ത പട്ടിക ഉടൻ കാണും, ദ്രുത സിങ്ക് പുതിയ ഫയലുകൾ മാത്രം പരിശോധിക്കും."
+  },
+  "filterAll": {
+    "message": "എല്ലാം"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "ചിത്രങ്ങൾ"
+  },
+  "filterPdfs": {
+    "message": "PDFകൾ"
+  },
+  "filterDocuments": {
+    "message": "ഡോക്യുമെന്റുകൾ"
+  },
+  "filterSpreadsheets": {
+    "message": "സ്പ്രെഡ്‌ഷീറ്റുകൾ"
+  },
+  "filterPresentations": {
+    "message": "പ്രസന്റേഷനുകൾ"
+  },
+  "filterArchives": {
+    "message": "ആർക്കൈവുകൾ"
+  },
+  "filterCode": {
+    "message": "കോഡ്"
+  },
+  "filterAudio": {
+    "message": "ഓഡിയോ"
+  },
+  "filterVideo": {
+    "message": "വീഡിയോ"
+  },
+  "filterOther": {
+    "message": "മറ്റുള്ളവ"
+  },
+  "noMatchingFiles": {
+    "message": "പൊരുത്തപ്പെടുന്ന ഫയലുകളില്ല"
+  },
+  "indexYourLibrary": {
+    "message": "നിങ്ങളുടെ ലൈബ്രറി ഇൻഡക്സ് ചെയ്യുക"
+  },
+  "tryAnotherSearch": {
+    "message": "മറ്റൊരു തിരച്ചിലോ ഫയൽ തരമോ പരീക്ഷിക്കുക."
+  },
+  "indexExplanation": {
+    "message": "കഴ്‌സർ API വഴി ഇൻഡക്സ് മുഴുവൻ ലൈബ്രറിയും വായിക്കുകയും വേഗത്തിലുള്ള ഫിൽട്ടറിംഗിനായി മെറ്റാഡാറ്റ ലോക്കലായി സൂക്ഷിക്കുകയും ചെയ്യുന്നു."
+  },
+  "pagerRange": {
+    "message": "$P3$ൽ $P1$–$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "മുമ്പത്തെ"
+  },
+  "pagerPage": {
+    "message": "$P2$ൽ പേജ് $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "അടുത്തത്"
+  },
+  "fileSelected": {
+    "message": "$P1$ ഫയൽ തിരഞ്ഞെടുത്തു",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ ഫയലുകൾ തിരഞ്ഞെടുത്തു",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "ഡിലീറ്റ് പൂർത്തിയായി · $P1$ പരാജയം",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ പൂർത്തിയായി · $P2$ സജീവം",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "ചിത്രം"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "ഡോക്യുമെന്റ്"
+  },
+  "typeSheet": {
+    "message": "ഷീറ്റ്"
+  },
+  "typeSlides": {
+    "message": "സ്ലൈഡുകൾ"
+  },
+  "typeArchive": {
+    "message": "ആർക്കൈവ്"
+  },
+  "typeCode": {
+    "message": "കോഡ്"
+  },
+  "typeAudio": {
+    "message": "ഓഡിയോ"
+  },
+  "typeVideo": {
+    "message": "വീഡിയോ"
+  },
+  "fileGeneric": {
+    "message": "ഫയൽ"
+  },
+  "uploadControlNotFound": {
+    "message": "അപ്‌ലോഡ് നിയന്ത്രണം കണ്ടെത്തിയില്ല. ലൈബ്രറി പേജ് റീലോഡ് ചെയ്യുക."
+  },
+  "justNow": {
+    "message": "ഇപ്പോൾ തന്നെ"
+  },
+  "deleteStateStarting": {
+    "message": "ആരംഭിക്കുന്നു"
+  },
+  "deleteStateDeleting": {
+    "message": "ഡിലീറ്റ് ചെയ്യുന്നു"
+  },
+  "deleteStateMoving": {
+    "message": "ട്രാഷിലേക്കു മാറ്റുന്നു"
+  },
+  "deleteStateFinalizing": {
+    "message": "അന്തിമമാക്കുന്നു"
+  },
+  "deleteStateRetrying": {
+    "message": "വീണ്ടും ശ്രമിക്കുന്നു"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "ലൈബ്രറി ആക്സസ് ഇതുവരെ തയ്യാറായിട്ടില്ല. ലൈബ്രറി പേജ് ഒരിക്കൽ റീലോഡ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "phLibraryResponseChanged": {
+    "message": "ലൈബ്രറി പ്രതികരണ ഫോർമാറ്റ് മാറി, വായിക്കാനായില്ല."
+  },
+  "phIndexRequestFailed": {
+    "message": "ലൈബ്രറി ഇൻഡക്സ് അഭ്യർത്ഥന പരാജയപ്പെട്ടു ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "നിരീക്ഷിച്ച ലൈബ്രറി അഭ്യർത്ഥന ഇനി സാധുവല്ല."
+  },
+  "phNoFilesSelected": {
+    "message": "ഫയലുകളൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല."
+  },
+  "phLibraryAccessNotReady": {
+    "message": "ലൈബ്രറി ആക്സസ് തയ്യാറായിട്ടില്ല. ലൈബ്രറി പേജ് റീലോഡ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "phCancelled": {
+    "message": "റദ്ദാക്കി"
+  },
+  "phRetryLimitReached": {
+    "message": "വീണ്ടും ശ്രമിക്കാനുള്ള പരിധിയിലെത്തി."
+  },
+  "phLibraryAccessExpired": {
+    "message": "ലൈബ്രറി ആക്സസ് കാലഹരണപ്പെട്ടു. പേജ് റീലോഡ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "phDeleteFailedStatus": {
+    "message": "ഡിലീറ്റ് പരാജയപ്പെട്ടു ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "ഡിലീറ്റ് സ്ഥിരീകരണ സ്ട്രീം നേരത്തെ അവസാനിച്ചു."
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” ന് പുതുക്കിയ ഇൻഡക്സ് ആവശ്യമാണ്.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$”ൽ ഫയൽ മെറ്റാഡാറ്റ ഇല്ല. ഇൻഡക്സ് റിഫ്രഷ് ചെയ്യുക.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$”ൽ ഫോൾഡർ മെറ്റാഡാറ്റ ഇല്ല. ഇൻഡക്സ് റിഫ്രഷ് ചെയ്യുക.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "തിരഞ്ഞെടുത്ത ഫയലിന് ഫയൽനെയിം ഇല്ല."
+  },
+  "previewLoading": {
+    "message": "പ്രിവ്യൂ ലോഡ് ചെയ്യുന്നു…"
+  },
+  "previewUnavailable": {
+    "message": "പ്രിവ്യൂ ലഭ്യമല്ല"
+  },
+  "previewUnavailableDescription": {
+    "message": "ഈ ഫയൽ തരം ഇവിടെ പ്രിവ്യൂ ചെയ്യാനാകില്ല. എങ്കിലും നിങ്ങൾക്ക് ഇത് ഡൗൺലോഡ് ചെയ്യാം."
+  },
+  "downloadButton": {
+    "message": "ഡൗൺലോഡ്"
+  },
+  "phFileRequestFailed": {
+    "message": "ഫയൽ അഭ്യർത്ഥന പരാജയപ്പെട്ടു ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "പിന്തുണ"
+  },
+  "supportTitle": {
+    "message": "GPT Space Manager വികസനത്തെ പിന്തുണയ്ക്കുക"
+  },
+  "supportDescription": {
+    "message": "GPT Space Manager നിങ്ങളുടെ സമയം ലാഭിക്കുന്നുവെങ്കിൽ, തുടർ വികസനത്തെയും ഭാവിയിലെ മെച്ചപ്പെടുത്തലുകളെയും ഐച്ഛികമായി പിന്തുണയ്ക്കാം."
+  },
+  "monthlySupport": {
+    "message": "പ്രതിമാസ പിന്തുണ"
+  },
+  "monthlySupportDescription": {
+    "message": "കാർഡ് പിന്തുണ പുതിയ ടാബിൽ Stripe കൈകാര്യം ചെയ്യുന്നു."
+  },
+  "subscribeMonthly": {
+    "message": "സബ്‌സ്‌ക്രൈബ് · $P1$/മാസം",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "ഇഷ്ടാനുസൃതം"
+  },
+  "chooseCustomAmount": {
+    "message": "ഇഷ്ടാനുസൃത തുക തിരഞ്ഞെടുക്കുക"
+  },
+  "orDivider": {
+    "message": "അല്ലെങ്കിൽ"
+  },
+  "cryptoSupport": {
+    "message": "ഒറ്റത്തവണ ക്രിപ്റ്റോ പിന്തുണ"
+  },
+  "cryptoSupportDescription": {
+    "message": "നെറ്റ്‌വർക്ക് തിരഞ്ഞെടുത്ത ശേഷം വിലാസം പകർത്തുക."
+  },
+  "networkLabel": {
+    "message": "നെറ്റ്‌വർക്ക്"
+  },
+  "copyAddress": {
+    "message": "വിലാസം പകർത്തുക"
+  },
+  "copied": {
+    "message": "പകർത്തി"
+  },
+  "couldNotCopy": {
+    "message": "പകർത്താനായില്ല"
+  },
+  "dontShowSupportPrompt": {
+    "message": "ഇത് വീണ്ടും സ്വയമേവ കാണിക്കരുത്"
+  },
+  "supportOptionalNote": {
+    "message": "പിന്തുണ ഐച്ഛികമാണ്; ഇത് ഫീച്ചറുകൾ അൺലോക്ക് ചെയ്യില്ല."
+  },
+  "supportCheckoutFailed": {
+    "message": "പിന്തുണ പേജ് തുറക്കാനായില്ല."
+  },
+  "projectFilesTitle": {
+    "message": "പ്രോജക്റ്റ് ഫയലുകൾ"
+  },
+  "projectFilesSubtitle": {
+    "message": "ഈ പ്രോജക്റ്റിലെ ഫയലുകൾ തിരയുക, ഫിൽട്ടർ ചെയ്യുക, പ്രിവ്യൂ ചെയ്യുക, തിരഞ്ഞെടുക്കുക, ഇല്ലാതാക്കുക."
+  },
+  "searchProjectFiles": {
+    "message": "പ്രോജക്റ്റ് ഫയലുകൾ തിരയുക"
+  },
+  "projectFilesLoading": {
+    "message": "പ്രോജക്റ്റ് ഫയലുകൾ ലോഡ് ചെയ്യുന്നു…"
+  },
+  "projectFilesNoCache": {
+    "message": "പ്രിവ്യൂ ചെയ്യാനോ ഇല്ലാതാക്കാനോ ഫയലുകൾ തിരഞ്ഞെടുക്കുക."
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ പ്രോജക്റ്റ് ഫയലുകൾ ലോഡ് ചെയ്തു",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ ഫയൽ IDകൾ ഇപ്പോഴും ലോഡ് ചെയ്യുന്നു · ഈ ഫയലുകൾ ഇല്ലാതാക്കുന്നതിന് മുമ്പ് റിഫ്രഷ് ചെയ്യുക",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "റിഫ്രഷ്"
+  },
+  "projectNoFiles": {
+    "message": "പ്രോജക്റ്റ് ഫയലുകളില്ല"
+  },
+  "projectAccessLoading": {
+    "message": "പ്രോജക്റ്റ് ആക്സസ് ഇപ്പോഴും ലോഡ് ചെയ്യുന്നു. കുറച്ച് കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക; ലഭ്യമല്ലെങ്കിൽ പ്രോജക്റ്റ് പേജ് വീണ്ടും ലോഡ് ചെയ്യുക."
+  },
+  "projectFileIdsLoading": {
+    "message": "ചില പ്രോജക്റ്റ് ഫയൽ IDകൾ ഇപ്പോഴും ലോഡ് ചെയ്യുന്നു. റിഫ്രഷ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "projectUploadControlNotFound": {
+    "message": "പ്രോജക്റ്റ് അപ്‌ലോഡ് നിയന്ത്രണം കണ്ടെത്താനായില്ല. പ്രോജക്റ്റ് പേജ് വീണ്ടും ലോഡ് ചെയ്യുക."
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ തിരഞ്ഞെടുത്തു. ഇല്ലാതാക്കിയ ഫയലുകൾ ഈ പ്രോജക്റ്റിൽ നിന്ന് നീക്കം ചെയ്യും.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "പ്രോജക്റ്റ് ആക്സസ് തയ്യാറായിട്ടില്ല. പ്രോജക്റ്റ് പേജ് വീണ്ടും ലോഡ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "phProjectIdMissing": {
+    "message": "ഈ ChatGPT പ്രോജക്റ്റ് തിരിച്ചറിയാനായില്ല."
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” ന് പ്രോജക്റ്റ് ഫയൽ ID ഇല്ല. പ്രോജക്റ്റ് ഫയലുകൾ റിഫ്രഷ് ചെയ്യുക.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "സ്പേസിന്റെ വിഭാഗങ്ങൾ"
+  },
+  "tabSuggested": {
+    "message": "നിർദേശിച്ചവ"
+  },
+  "tabFavorites": {
+    "message": "പ്രിയപ്പെട്ടവ"
+  },
+  "tabFolders": {
+    "message": "ഫോൾഡറുകൾ"
+  },
+  "tabImages": {
+    "message": "ചിത്രങ്ങൾ"
+  },
+  "tabAll": {
+    "message": "എല്ലാം"
+  },
+  "newFolder": {
+    "message": "പുതിയ ഫോൾഡർ"
+  },
+  "uploadFiles": {
+    "message": "ഫയലുകൾ അപ്‌ലോഡ് ചെയ്യുക"
+  },
+  "viewOptions": {
+    "message": "കാഴ്ച ഓപ്ഷനുകൾ"
+  },
+  "listView": {
+    "message": "ലിസ്റ്റ് കാഴ്ച"
+  },
+  "gridView": {
+    "message": "ഗ്രിഡ് കാഴ്ച"
+  },
+  "sortBy": {
+    "message": "അടുക്കാനുള്ള മാനദണ്ഡം"
+  },
+  "sortDirection": {
+    "message": "ക്രമം വിപരീതമാക്കുക"
+  },
+  "parentFolder": {
+    "message": "മാതൃ ഫോൾഡർ"
+  },
+  "fileActions": {
+    "message": "ഫയൽ പ്രവർത്തനങ്ങൾ"
+  },
+  "nativeControlsUnavailable": {
+    "message": "നിലവിലെ കാഴ്ചയിൽ ഈ പ്രവർത്തനം ലഭ്യമല്ല."
+  },
+  "folderFilterLabel": {
+    "message": "ഫോൾഡർ"
+  },
+  "folderAllOption": {
+    "message": "എല്ലാ ഫോൾഡറുകളും"
+  },
+  "folderRootOption": {
+    "message": "ഫോൾഡറിന് പുറത്ത്"
+  },
+  "folderUnknownOption": {
+    "message": "അജ്ഞാത ഫോൾഡർ"
+  },
+  "nativeOnlyDelete": {
+    "message": "ഇല്ലാതാക്കാൻ ആവശ്യമായ പൂർണ്ണ വിവരമുള്ള ഫയലുകൾ തിരഞ്ഞെടുക്കുക."
+  },
+  "unstarButton": {
+    "message": "പ്രിയപ്പെട്ടവയിൽ നിന്ന് നീക്കുക"
+  },
+  "openButton": {
+    "message": "തുറക്കുക"
+  },
+  "folderBusy": {
+    "message": "പ്രോസസ്സ് ചെയ്യുന്നു…"
+  },
+  "nativeMoreOptions": {
+    "message": "കൂടുതൽ ChatGPT പ്രവർത്തനങ്ങൾ"
+  },
+  "folderCreated": {
+    "message": "ഫോൾഡർ സൃഷ്ടിച്ചു"
+  },
+  "moveOnlyFiles": {
+    "message": "സാധുവായ ലൈബ്രറി ഐഡി ഉള്ള ഫയലുകൾ തിരഞ്ഞെടുക്കുക. ഈ പ്രവർത്തനത്തിലൂടെ ഫോൾഡറുകൾ നീക്കാൻ കഴിയില്ല."
+  },
+  "moveNoFolders": {
+    "message": "ആദ്യം ഒരു ഫോൾഡർ സൃഷ്ടിക്കുക അല്ലെങ്കിൽ ലൈബ്രറി പുതുക്കുക."
+  },
+  "folderName": {
+    "message": "ഫോൾഡറിന്റെ പേര്"
+  },
+  "moveLimit": {
+    "message": "ഒരേസമയം പരമാവധി 250 ഫയലുകൾ നീക്കുക."
+  },
+  "starButton": {
+    "message": "പ്രിയപ്പെട്ടവയിൽ ചേർക്കുക"
+  },
+  "folderLocation": {
+    "message": "സ്ഥാനം"
+  },
+  "moveToFolder": {
+    "message": "ഫോൾഡറിലേക്ക് മാറ്റുക"
+  },
+  "renameFolder": {
+    "message": "ഫോൾഡറിന്റെ പേര് മാറ്റുക"
+  },
+  "folderUpdated": {
+    "message": "ഫോൾഡർ പുതുക്കി"
+  },
+  "folderInvalidName": {
+    "message": "സ്ലാഷുകൾ ഇല്ലാത്ത സാധുവായ പേര് തിരഞ്ഞെടുക്കുക."
+  },
+  "folderInvalidDestination": {
+    "message": "ഈ ഫോൾഡറിന് പുറത്തുള്ള മറ്റൊരു ഫോൾഡർ തിരഞ്ഞെടുക്കുക."
+  },
+  "spaceTitle": {
+    "message": "സ്പേസുകൾ"
+  },
+  "spaceSubtitle": {
+    "message": "നിങ്ങളുടെ ഫയലുകളും ആർട്ടിഫാക്റ്റുകളും ഒരിടത്ത്"
+  },
+  "spaceSearch": {
+    "message": "ഫയലുകളും ആർട്ടിഫാക്റ്റുകളും തിരയുക"
+  },
+  "spaceSections": {
+    "message": "സ്പേസിന്റെ വിഭാഗങ്ങൾ"
+  },
+  "spaceCreateArtifact": {
+    "message": "ആർട്ടിഫാക്റ്റ് സൃഷ്ടിക്കുക"
+  },
+  "spaceNativeUnavailable": {
+    "message": "നിലവിലെ കാഴ്ചയിൽ ഈ പ്രവർത്തനം ലഭ്യമല്ല."
+  },
+  "spaceMoreActions": {
+    "message": "കൂടുതൽ ChatGPT പ്രവർത്തനങ്ങൾ"
+  },
+  "spaceScopeNote": {
+    "message": "ഫയലുകൾ ലോക്കൽ കാഷിൽ സൂക്ഷിക്കുന്നു. നിയന്ത്രിക്കാൻ ആർട്ടിഫാക്റ്റുകൾ തുറക്കുക."
+  },
+  "spaceSectionAll": {
+    "message": "എല്ലാം"
+  },
+  "spaceSectionSuggested": {
+    "message": "നിർദേശിച്ചവ"
+  },
+  "spaceSectionPages": {
+    "message": "പേജുകൾ"
+  },
+  "spaceSectionSlides": {
+    "message": "സ്ലൈഡുകൾ"
+  },
+  "spaceSectionSheets": {
+    "message": "സ്പ്രെഡ്‌ഷീറ്റുകൾ"
+  },
+  "spaceSectionImages": {
+    "message": "ചിത്രങ്ങൾ"
+  },
+  "spaceSectionSites": {
+    "message": "സൈറ്റുകൾ"
+  },
+  "spaceSectionFavorites": {
+    "message": "പ്രിയപ്പെട്ടവ"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "വൈറ്റ്ബോർഡുകൾ"
+  },
+  "spaceSectionFiles": {
+    "message": "ഫയലുകൾ"
+  },
+  "spaceSectionFolders": {
+    "message": "ഫോൾഡറുകൾ"
+  },
+  "spaceSectionArtifacts": {
+    "message": "ആർട്ടിഫാക്റ്റുകൾ"
+  },
+  "spaceNoItems": {
+    "message": "പൊരുത്തപ്പെടുന്ന ഇനങ്ങളില്ല"
+  },
+  "sourceLabel": {
+    "message": "ഉറവിടം"
+  },
+  "sourceUploaded": {
+    "message": "അപ്‌ലോഡ് ചെയ്തവ"
+  },
+  "sourceGenerated": {
+    "message": "സൃഷ്ടിച്ചവ"
+  },
+  "hideFolders": {
+    "message": "ഫോൾഡറുകൾ മറയ്ക്കുക"
+  },
+  "showFolders": {
+    "message": "ഫോൾഡറുകൾ കാണിക്കുക"
+  },
+  "folderChecking": {
+    "message": "ഫോൾഡറുകൾ പരിശോധിക്കുന്നു…"
+  },
+  "supportPaymentFrequency": {
+    "message": "പണമടയ്ക്കൽ ആവൃത്തി"
+  },
+  "oneTimeSupport": {
+    "message": "ഒറ്റത്തവണ പിന്തുണ"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Stripe വഴി കാർഡോ ലഭ്യമായ മറ്റൊരു രീതിയോ ഉപയോഗിച്ച് ഒരുതവണ പണമടയ്ക്കുക. സബ്‌സ്‌ക്രിപ്‌ഷൻ ഉണ്ടാകില്ല."
+  },
+  "supportOneTimeNotReady": {
+    "message": "Stripe ഒറ്റത്തവണ പണമടയ്ക്കൽ ക്രമീകരിച്ചിട്ടില്ല. പണമടയ്ക്കൽ ആരംഭിച്ചിട്ടില്ല."
+  },
+  "clearIndexHint": {
+    "message": "സംരക്ഷിച്ച പട്ടിക മാത്രം മായ്ക്കുക. നിങ്ങളുടെ ChatGPT ഫയലുകൾ മാറില്ല."
+  },
+  "expandFolder": {
+    "message": "വികസിപ്പിക്കുക"
+  },
+  "collapseFolder": {
+    "message": "ചുരുക്കുക"
+  },
+  "expandRecursive": {
+    "message": "എല്ലാ ഉപഫോൾഡറുകളും വികസിപ്പിക്കുക"
+  },
+  "collapseRecursive": {
+    "message": "എല്ലാ ഉപഫോൾഡറുകളും ചുരുക്കുക"
+  },
+  "deleteFolder": {
+    "message": "ഫോൾഡർ ഇല്ലാതാക്കുക"
+  },
+  "deleteFolderWarning": {
+    "message": "ഇത് നിങ്ങളുടെ ChatGPT ലൈബ്രറിയിൽ നിന്ന് ഫോൾഡർ നീക്കം ചെയ്യും. ഫയലുകളും ഉപഫോൾഡറുകളും ബാധിക്കപ്പെട്ടേക്കാം. ഈ പ്രവർത്തനം പഴയപടിയാക്കാനാകില്ല."
+  },
+  "emptyFolder": {
+    "message": "ശൂന്യമായ ഫോൾഡർ"
+  },
+  "folderOperationFailed": {
+    "message": "ഫോൾഡർ പ്രവർത്തനം പരാജയപ്പെട്ടു."
+  },
+  "sourceVerifiedNote": {
+    "message": "ChatGPT ഉറവിട ഫിൽട്ടർ സ്ഥിരീകരിച്ച ഫയലുകൾ മാത്രമേ കാണിക്കൂ. മറ്റു കാഷെ ചെയ്ത ഫയലുകൾ തരംതിരിക്കപ്പെടാതെ ഇരിക്കാം."
+  },
+  "reconnectExtension": {
+    "message": "എക്സ്റ്റൻഷൻ അപ്ഡേറ്റ് ചെയ്തു. വീണ്ടും ബന്ധിപ്പിക്കാൻ ഈ ChatGPT ടാബ് പുതുക്കുക."
+  },
+  "folderNotChecked": {
+    "message": "ഇനിയും പരിശോധിച്ചിട്ടില്ല"
+  },
+  "folderContents": {
+    "message": "ഉള്ളിലെ ഇനങ്ങൾ: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "നീക്കിയത്: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "ഒഴിവാക്കിയത്: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "പ്രിയപ്പെട്ട ഇനം പുതുക്കാനായില്ല."
+  },
+  "untitledArtifact": {
+    "message": "ശീർഷകമില്ലാത്തത്"
+  },
+  "folderAllReady": {
+    "message": "എല്ലാ ഫോൾഡറുകളും പുതുക്കിയിട്ടുണ്ട്"
+  },
+  "supportOneTimePay": {
+    "message": "ഒരുതവണ പണമടയ്ക്കുക · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "രോഗനിർണയം"
+  },
+  "diagnosticsDescription": {
+    "message": "പ്രശ്നം റെക്കോർഡ് ചെയ്ത് സ്വകാര്യ വിവരങ്ങൾ നീക്കിയ റിപ്പോർട്ട് പരിശോധിച്ച് സമർപ്പിക്കുക. സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അപ്‌ലോഡ് ചെയ്യില്ല."
+  },
+  "diagnosticsRecording": {
+    "message": "റെക്കോർഡ് ചെയ്യുന്നു"
+  },
+  "diagnosticsReady": {
+    "message": "റെക്കോർഡിംഗ് തയ്യാറാണ്"
+  },
+  "diagnosticsIdle": {
+    "message": "റെക്കോർഡ് ചെയ്യുന്നില്ല"
+  },
+  "diagnosticsRecord": {
+    "message": "റെക്കോർഡ് ചെയ്യുക"
+  },
+  "diagnosticsReport": {
+    "message": "പ്രശ്നം റിപ്പോർട്ട് ചെയ്യുക"
+  }
+}

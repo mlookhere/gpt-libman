@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "จัดการคลัง ChatGPT ได้เร็วขึ้นด้วยการทำดัชนีแบบถาวร การค้นหา ตัวกรอง การเลือกหลายรายการ และการลบพร้อมกัน"
+  },
+  "actionTitle": {
+    "message": "สลับ GPT Space Manager"
+  },
+  "libraryTitle": {
+    "message": "คลัง"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "คลัง ChatGPT ที่ทำดัชนีแล้ว"
+  },
+  "searchIndexedFiles": {
+    "message": "ค้นหาไฟล์ที่ทำดัชนีแล้ว"
+  },
+  "clearSearch": {
+    "message": "ล้างการค้นหา"
+  },
+  "newButton": {
+    "message": "ใหม่"
+  },
+  "settingsTitle": {
+    "message": "การตั้งค่า"
+  },
+  "viewButton": {
+    "message": "ดู"
+  },
+  "detailsButton": {
+    "message": "รายละเอียด"
+  },
+  "noIndexYet": {
+    "message": "ยังไม่มีดัชนี"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "ทำดัชนีเพียงครั้งเดียวเพื่อเรียกดูไฟล์ทั้งหมดจากเครื่องได้"
+  },
+  "clearIndexButton": {
+    "message": "ล้างดัชนี"
+  },
+  "fullSyncButton": {
+    "message": "ซิงค์ทั้งหมด"
+  },
+  "indexLibraryButton": {
+    "message": "ทำดัชนีคลัง"
+  },
+  "fileTypeFilters": {
+    "message": "ตัวกรองประเภทไฟล์"
+  },
+  "selectVisibleFiles": {
+    "message": "เลือกไฟล์ที่มองเห็น"
+  },
+  "columnName": {
+    "message": "ชื่อ"
+  },
+  "columnType": {
+    "message": "ประเภท"
+  },
+  "columnModified": {
+    "message": "แก้ไขเมื่อ"
+  },
+  "columnSize": {
+    "message": "ขนาด"
+  },
+  "clearSelectionButton": {
+    "message": "ล้าง"
+  },
+  "deleteButton": {
+    "message": "ลบ"
+  },
+  "libraryAccessLoading": {
+    "message": "การเข้าถึงคลังยังโหลดอยู่ โปรดลองอีกครั้งในอีกสักครู่ หากยังใช้งานไม่ได้ให้โหลดหน้าใหม่"
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "ไม่สามารถบันทึกชุดดัชนีได้"
+  },
+  "addedNewFile": {
+    "message": "เพิ่มไฟล์ใหม่ $P1$ ไฟล์แล้ว",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "เพิ่มไฟล์ใหม่ $P1$ ไฟล์แล้ว",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "ไม่พบไฟล์ใหม่"
+  },
+  "fullSyncComplete": {
+    "message": "ซิงค์ทั้งหมดเสร็จแล้ว · แคชไฟล์ $P1$ ไฟล์",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "หยุดการซิงค์แล้ว"
+  },
+  "syncCouldNotContinue": {
+    "message": "ไม่สามารถซิงค์ต่อได้"
+  },
+  "localIndexCleared": {
+    "message": "ล้างดัชนีในเครื่องแล้ว"
+  },
+  "deleteFailed": {
+    "message": "ลบไม่สำเร็จ"
+  },
+  "fileRemoved": {
+    "message": "นำไฟล์ออก $P1$ ไฟล์แล้ว",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "นำไฟล์ออก $P1$ ไฟล์แล้ว",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "ลบไฟล์ $P1$ ไฟล์หรือไม่?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "ลบไฟล์ $P1$ ไฟล์หรือไม่?",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "เลือกแล้ว $P1$ รายการ ไฟล์ที่ลบจะถูกนำออกจากคลังนี้",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "+อีก $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "ยกเลิก"
+  },
+  "deleteCount": {
+    "message": "ลบ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "เสร็จแล้ว · ล้มเหลว $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "กำลังลบไฟล์ $P1$ ไฟล์",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "กำลังลบไฟล์ $P1$ ไฟล์",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "รวม $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "เสร็จแล้ว $P1$ จาก $P2$ · กำลังทำงาน $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "เสร็จแล้ว"
+  },
+  "statusDeleted": {
+    "message": "ลบแล้ว"
+  },
+  "statusAlreadyGone": {
+    "message": "ไม่มีอยู่แล้ว"
+  },
+  "statusFailed": {
+    "message": "ล้มเหลว"
+  },
+  "doneButton": {
+    "message": "เสร็จสิ้น"
+  },
+  "hideButton": {
+    "message": "ซ่อน"
+  },
+  "closeButton": {
+    "message": "ปิด"
+  },
+  "preparingRequests": {
+    "message": "กำลังเตรียมคำขอ…"
+  },
+  "attemptNumber": {
+    "message": "ครั้งที่ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "ลบแบบขนาน"
+  },
+  "parallelDeletesDescription": {
+    "message": "จำนวนคำขอลบไฟล์ที่สามารถทำงานพร้อมกันได้"
+  },
+  "retries": {
+    "message": "ลองใหม่"
+  },
+  "retriesDescription": {
+    "message": "ลองใหม่เมื่อเกิดข้อผิดพลาดชั่วคราวของเครือข่าย การจำกัดอัตรา และเซิร์ฟเวอร์"
+  },
+  "rowsPerPage": {
+    "message": "แถวต่อหน้า"
+  },
+  "rowsPerPageDescription": {
+    "message": "ควบคุมเฉพาะการแสดงตารางในเครื่อง ดัชนีทั้งหมดจะยังคงอยู่ในแคช"
+  },
+  "syncAutomatically": {
+    "message": "ซิงค์อัตโนมัติ"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "แสดงดัชนีที่บันทึกไว้ทันที จากนั้นตรวจสอบหน้าล่าสุดของคลังเพื่อหาไฟล์ใหม่เมื่อเปิดคลัง"
+  },
+  "saveButton": {
+    "message": "บันทึก"
+  },
+  "couldNotSaveSettings": {
+    "message": "ไม่สามารถบันทึกการตั้งค่าได้"
+  },
+  "settingsSaved": {
+    "message": "บันทึกการตั้งค่าแล้ว"
+  },
+  "checkingForNewFiles": {
+    "message": "กำลังตรวจหาไฟล์ใหม่"
+  },
+  "syncingFullLibrary": {
+    "message": "กำลังซิงค์คลังทั้งหมด"
+  },
+  "serverStatus": {
+    "message": "เซิร์ฟเวอร์ $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "เครือข่ายขัดข้อง"
+  },
+  "indexRetryMeta": {
+    "message": "หน้า $P1$ · $P2$ · ลองใหม่ $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "หน้า $P1$ · ใหม่ $P2$ · แคชแล้ว $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "หน้า $P1$ · แคชแล้ว $P2$ · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "หยุด"
+  },
+  "filesCached": {
+    "message": "แคชไฟล์ $P1$ ไฟล์",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "การซิงค์ขัดข้อง"
+  },
+  "quickSync": {
+    "message": "ซิงค์ด่วน"
+  },
+  "fullSync": {
+    "message": "ซิงค์ทั้งหมด"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ หยุดหลังจากลองใหม่อัตโนมัติ ดัชนีที่บันทึกไว้ยังใช้งานได้",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "ไม่สามารถทำดัชนีคลังได้หลังจากลองใหม่อัตโนมัติ โปรดลองอีกครั้ง"
+  },
+  "retrySyncButton": {
+    "message": "ลองซิงค์ใหม่"
+  },
+  "continueFullSyncButton": {
+    "message": "ซิงค์ทั้งหมดต่อ"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · ซิงค์ $P2$ · ซิงค์ทั้งหมด $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · ซิงค์ $P2$ · ซิงค์ทั้งหมดยังไม่เสร็จ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "ซิงค์ตอนนี้"
+  },
+  "completeIndexButton": {
+    "message": "ทำดัชนีให้เสร็จ"
+  },
+  "noIndexDescription": {
+    "message": "ทำดัชนีครั้งเดียว หลังจากนั้นรายการที่บันทึกไว้จะแสดงทันที และซิงค์ด่วนจะตรวจเฉพาะไฟล์ใหม่"
+  },
+  "filterAll": {
+    "message": "ทั้งหมด"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "รูปภาพ"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "เอกสาร"
+  },
+  "filterSpreadsheets": {
+    "message": "สเปรดชีต"
+  },
+  "filterPresentations": {
+    "message": "งานนำเสนอ"
+  },
+  "filterArchives": {
+    "message": "ไฟล์บีบอัด"
+  },
+  "filterCode": {
+    "message": "โค้ด"
+  },
+  "filterAudio": {
+    "message": "เสียง"
+  },
+  "filterVideo": {
+    "message": "วิดีโอ"
+  },
+  "filterOther": {
+    "message": "อื่นๆ"
+  },
+  "noMatchingFiles": {
+    "message": "ไม่มีไฟล์ที่ตรงกัน"
+  },
+  "indexYourLibrary": {
+    "message": "ทำดัชนีคลังของคุณ"
+  },
+  "tryAnotherSearch": {
+    "message": "ลองค้นหาหรือเลือกประเภทไฟล์อื่น"
+  },
+  "indexExplanation": {
+    "message": "ดัชนีจะอ่านคลังทั้งหมดผ่าน cursor API และเก็บเมตาดาต้าไว้ในเครื่องเพื่อการกรองที่รวดเร็ว"
+  },
+  "pagerRange": {
+    "message": "$P1$–$P2$ จาก $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "ก่อนหน้า"
+  },
+  "pagerPage": {
+    "message": "หน้า $P1$ จาก $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "ถัดไป"
+  },
+  "fileSelected": {
+    "message": "เลือกไฟล์ $P1$ ไฟล์",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "เลือกไฟล์ $P1$ ไฟล์",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "ลบเสร็จแล้ว · ล้มเหลว $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "เสร็จแล้ว $P1$ · กำลังทำงาน $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "รูปภาพ"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "เอกสาร"
+  },
+  "typeSheet": {
+    "message": "ชีต"
+  },
+  "typeSlides": {
+    "message": "สไลด์"
+  },
+  "typeArchive": {
+    "message": "ไฟล์บีบอัด"
+  },
+  "typeCode": {
+    "message": "โค้ด"
+  },
+  "typeAudio": {
+    "message": "เสียง"
+  },
+  "typeVideo": {
+    "message": "วิดีโอ"
+  },
+  "fileGeneric": {
+    "message": "ไฟล์"
+  },
+  "uploadControlNotFound": {
+    "message": "ไม่พบตัวควบคุมการอัปโหลด โปรดโหลดหน้าคลังใหม่"
+  },
+  "justNow": {
+    "message": "เมื่อสักครู่"
+  },
+  "deleteStateStarting": {
+    "message": "กำลังเริ่ม"
+  },
+  "deleteStateDeleting": {
+    "message": "กำลังลบ"
+  },
+  "deleteStateMoving": {
+    "message": "กำลังย้ายไปถังขยะ"
+  },
+  "deleteStateFinalizing": {
+    "message": "กำลังเสร็จสิ้น"
+  },
+  "deleteStateRetrying": {
+    "message": "กำลังลองใหม่"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "การเข้าถึงคลังยังไม่พร้อม โปรดโหลดหน้าคลังใหม่หนึ่งครั้งแล้วลองอีกครั้ง"
+  },
+  "phLibraryResponseChanged": {
+    "message": "รูปแบบการตอบกลับของคลังเปลี่ยนไปและไม่สามารถอ่านได้"
+  },
+  "phIndexRequestFailed": {
+    "message": "คำขอดัชนีคลังล้มเหลว ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "คำขอคลังที่ตรวจพบไม่ถูกต้องอีกต่อไป"
+  },
+  "phNoFilesSelected": {
+    "message": "ไม่ได้เลือกไฟล์"
+  },
+  "phLibraryAccessNotReady": {
+    "message": "การเข้าถึงคลังยังไม่พร้อม โปรดโหลดหน้าคลังใหม่แล้วลองอีกครั้ง"
+  },
+  "phCancelled": {
+    "message": "ยกเลิกแล้ว"
+  },
+  "phRetryLimitReached": {
+    "message": "ถึงขีดจำกัดการลองใหม่แล้ว"
+  },
+  "phLibraryAccessExpired": {
+    "message": "การเข้าถึงคลังหมดอายุ โปรดโหลดหน้าใหม่แล้วลองอีกครั้ง"
+  },
+  "phDeleteFailedStatus": {
+    "message": "ลบไม่สำเร็จ ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "สตรีมยืนยันการลบสิ้นสุดเร็วเกินไป"
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "“$P1$” ต้องรีเฟรชดัชนี",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "“$P1$” ไม่มีเมตาดาต้าไฟล์ โปรดรีเฟรชดัชนี",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "“$P1$” ไม่มีเมตาดาต้าโฟลเดอร์ โปรดรีเฟรชดัชนี",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "ไฟล์ที่เลือกไม่มีชื่อไฟล์"
+  },
+  "previewLoading": {
+    "message": "กำลังโหลดตัวอย่าง…"
+  },
+  "previewUnavailable": {
+    "message": "ไม่มีตัวอย่างให้ดู"
+  },
+  "previewUnavailableDescription": {
+    "message": "ไม่สามารถดูตัวอย่างไฟล์ประเภทนี้ได้ที่นี่ แต่คุณยังดาวน์โหลดไฟล์ได้"
+  },
+  "downloadButton": {
+    "message": "ดาวน์โหลด"
+  },
+  "phFileRequestFailed": {
+    "message": "คำขอไฟล์ล้มเหลว ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "สนับสนุน"
+  },
+  "supportTitle": {
+    "message": "สนับสนุนการพัฒนา GPT Space Manager"
+  },
+  "supportDescription": {
+    "message": "หาก GPT Space Manager ช่วยประหยัดเวลาของคุณ คุณสามารถสนับสนุนการพัฒนาต่อเนื่องและการปรับปรุงในอนาคตได้ตามความสมัครใจ"
+  },
+  "monthlySupport": {
+    "message": "สนับสนุนรายเดือน"
+  },
+  "monthlySupportDescription": {
+    "message": "การสนับสนุนด้วยบัตรดำเนินการโดย Stripe ในแท็บใหม่"
+  },
+  "subscribeMonthly": {
+    "message": "สมัคร · $P1$/เดือน",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "กำหนดเอง"
+  },
+  "chooseCustomAmount": {
+    "message": "เลือกจำนวนเงินเอง"
+  },
+  "orDivider": {
+    "message": "หรือ"
+  },
+  "cryptoSupport": {
+    "message": "สนับสนุนด้วยคริปโตครั้งเดียว"
+  },
+  "cryptoSupportDescription": {
+    "message": "เลือกเครือข่าย แล้วคัดลอกที่อยู่"
+  },
+  "networkLabel": {
+    "message": "เครือข่าย"
+  },
+  "copyAddress": {
+    "message": "คัดลอกที่อยู่"
+  },
+  "copied": {
+    "message": "คัดลอกแล้ว"
+  },
+  "couldNotCopy": {
+    "message": "คัดลอกไม่ได้"
+  },
+  "dontShowSupportPrompt": {
+    "message": "อย่าแสดงสิ่งนี้โดยอัตโนมัติอีก"
+  },
+  "supportOptionalNote": {
+    "message": "การสนับสนุนเป็นทางเลือกและไม่ได้ปลดล็อกฟีเจอร์ใด ๆ"
+  },
+  "supportCheckoutFailed": {
+    "message": "ไม่สามารถเปิดหน้าสนับสนุนได้"
+  },
+  "projectFilesTitle": {
+    "message": "ไฟล์โปรเจกต์"
+  },
+  "projectFilesSubtitle": {
+    "message": "ค้นหา กรอง แสดงตัวอย่าง เลือก และลบไฟล์จากโปรเจกต์นี้"
+  },
+  "searchProjectFiles": {
+    "message": "ค้นหาไฟล์โปรเจกต์"
+  },
+  "projectFilesLoading": {
+    "message": "กำลังโหลดไฟล์โปรเจกต์…"
+  },
+  "projectFilesNoCache": {
+    "message": "เลือกไฟล์เพื่อดูตัวอย่างหรือลบ"
+  },
+  "projectFilesLoaded": {
+    "message": "โหลดไฟล์โปรเจกต์แล้ว $P1$ ไฟล์",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "ยังโหลด ID ไฟล์อยู่ $P1$ รายการ · รีเฟรชก่อนลบไฟล์เหล่านี้",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "รีเฟรช"
+  },
+  "projectNoFiles": {
+    "message": "ไม่มีไฟล์โปรเจกต์"
+  },
+  "projectAccessLoading": {
+    "message": "ยังโหลดการเข้าถึงโปรเจกต์อยู่ โปรดลองอีกครั้งในอีกสักครู่ หากยังใช้งานไม่ได้ให้โหลดหน้าโปรเจกต์ใหม่"
+  },
+  "projectFileIdsLoading": {
+    "message": "ยังโหลด ID ของไฟล์โปรเจกต์บางรายการอยู่ รีเฟรชแล้วลองอีกครั้ง"
+  },
+  "projectUploadControlNotFound": {
+    "message": "ไม่พบตัวควบคุมการอัปโหลดของโปรเจกต์ โหลดหน้าโปรเจกต์ใหม่"
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "เลือกแล้ว $P1$ รายการ ไฟล์ที่ลบจะถูกนำออกจากโปรเจกต์นี้",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "การเข้าถึงโปรเจกต์ยังไม่พร้อม โหลดหน้าโปรเจกต์ใหม่แล้วลองอีกครั้ง"
+  },
+  "phProjectIdMissing": {
+    "message": "ไม่สามารถระบุโปรเจกต์ ChatGPT นี้ได้"
+  },
+  "phProjectFileMetadata": {
+    "message": "“$P1$” ไม่มี ID ไฟล์โปรเจกต์ รีเฟรชไฟล์โปรเจกต์",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "ส่วนต่าง ๆ ของพื้นที่"
+  },
+  "tabSuggested": {
+    "message": "แนะนำ"
+  },
+  "tabFavorites": {
+    "message": "รายการโปรด"
+  },
+  "tabFolders": {
+    "message": "โฟลเดอร์"
+  },
+  "tabImages": {
+    "message": "รูปภาพ"
+  },
+  "tabAll": {
+    "message": "ทั้งหมด"
+  },
+  "newFolder": {
+    "message": "โฟลเดอร์ใหม่"
+  },
+  "uploadFiles": {
+    "message": "อัปโหลดไฟล์"
+  },
+  "viewOptions": {
+    "message": "ตัวเลือกมุมมอง"
+  },
+  "listView": {
+    "message": "มุมมองรายการ"
+  },
+  "gridView": {
+    "message": "มุมมองตาราง"
+  },
+  "sortBy": {
+    "message": "จัดเรียงตาม"
+  },
+  "sortDirection": {
+    "message": "กลับลำดับ"
+  },
+  "parentFolder": {
+    "message": "โฟลเดอร์หลัก"
+  },
+  "fileActions": {
+    "message": "การดำเนินการกับไฟล์"
+  },
+  "nativeControlsUnavailable": {
+    "message": "ไม่สามารถดำเนินการนี้ในมุมมองปัจจุบันได้"
+  },
+  "folderFilterLabel": {
+    "message": "โฟลเดอร์"
+  },
+  "folderAllOption": {
+    "message": "ทุกโฟลเดอร์"
+  },
+  "folderRootOption": {
+    "message": "ไม่ได้อยู่ในโฟลเดอร์"
+  },
+  "folderUnknownOption": {
+    "message": "โฟลเดอร์ที่ไม่รู้จัก"
+  },
+  "nativeOnlyDelete": {
+    "message": "เลือกไฟล์ที่มีข้อมูลสำหรับการลบครบถ้วน"
+  },
+  "unstarButton": {
+    "message": "นำออกจากรายการโปรด"
+  },
+  "openButton": {
+    "message": "เปิด"
+  },
+  "folderBusy": {
+    "message": "กำลังดำเนินการ…"
+  },
+  "nativeMoreOptions": {
+    "message": "การดำเนินการอื่นของ ChatGPT"
+  },
+  "folderCreated": {
+    "message": "สร้างโฟลเดอร์แล้ว"
+  },
+  "moveOnlyFiles": {
+    "message": "เลือกไฟล์ที่มี ID ไลบรารีถูกต้อง ไม่สามารถย้ายโฟลเดอร์ด้วยการดำเนินการนี้"
+  },
+  "moveNoFolders": {
+    "message": "สร้างโฟลเดอร์ก่อนหรือรีเฟรชไลบรารี"
+  },
+  "folderName": {
+    "message": "ชื่อโฟลเดอร์"
+  },
+  "moveLimit": {
+    "message": "ย้ายไฟล์ได้สูงสุด 250 ไฟล์ต่อครั้ง"
+  },
+  "starButton": {
+    "message": "เพิ่มในรายการโปรด"
+  },
+  "folderLocation": {
+    "message": "ตำแหน่ง"
+  },
+  "moveToFolder": {
+    "message": "ย้ายไปยังโฟลเดอร์"
+  },
+  "renameFolder": {
+    "message": "เปลี่ยนชื่อโฟลเดอร์"
+  },
+  "folderUpdated": {
+    "message": "อัปเดตโฟลเดอร์แล้ว"
+  },
+  "folderInvalidName": {
+    "message": "เลือกชื่อที่ถูกต้องโดยไม่มีเครื่องหมายทับ"
+  },
+  "folderInvalidDestination": {
+    "message": "เลือกโฟลเดอร์อื่นที่อยู่นอกโฟลเดอร์นี้"
+  },
+  "spaceTitle": {
+    "message": "พื้นที่"
+  },
+  "spaceSubtitle": {
+    "message": "ไฟล์และชิ้นงานของคุณในที่เดียว"
+  },
+  "spaceSearch": {
+    "message": "ค้นหาไฟล์และชิ้นงาน"
+  },
+  "spaceSections": {
+    "message": "ส่วนต่าง ๆ ของพื้นที่"
+  },
+  "spaceCreateArtifact": {
+    "message": "สร้างชิ้นงาน"
+  },
+  "spaceNativeUnavailable": {
+    "message": "ไม่สามารถดำเนินการนี้ในมุมมองปัจจุบันได้"
+  },
+  "spaceMoreActions": {
+    "message": "การดำเนินการอื่นของ ChatGPT"
+  },
+  "spaceScopeNote": {
+    "message": "ไฟล์จะถูกเก็บในแคชภายในเครื่อง เปิดชิ้นงานเพื่อจัดการ"
+  },
+  "spaceSectionAll": {
+    "message": "ทั้งหมด"
+  },
+  "spaceSectionSuggested": {
+    "message": "แนะนำ"
+  },
+  "spaceSectionPages": {
+    "message": "หน้า"
+  },
+  "spaceSectionSlides": {
+    "message": "สไลด์"
+  },
+  "spaceSectionSheets": {
+    "message": "สเปรดชีต"
+  },
+  "spaceSectionImages": {
+    "message": "รูปภาพ"
+  },
+  "spaceSectionSites": {
+    "message": "เว็บไซต์"
+  },
+  "spaceSectionFavorites": {
+    "message": "รายการโปรด"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "ไวท์บอร์ด"
+  },
+  "spaceSectionFiles": {
+    "message": "ไฟล์"
+  },
+  "spaceSectionFolders": {
+    "message": "โฟลเดอร์"
+  },
+  "spaceSectionArtifacts": {
+    "message": "ชิ้นงาน"
+  },
+  "spaceNoItems": {
+    "message": "ไม่พบรายการที่ตรงกัน"
+  },
+  "sourceLabel": {
+    "message": "แหล่งที่มา"
+  },
+  "sourceUploaded": {
+    "message": "อัปโหลดแล้ว"
+  },
+  "sourceGenerated": {
+    "message": "สร้างแล้ว"
+  },
+  "hideFolders": {
+    "message": "ซ่อนโฟลเดอร์"
+  },
+  "showFolders": {
+    "message": "แสดงโฟลเดอร์"
+  },
+  "folderChecking": {
+    "message": "กำลังตรวจสอบโฟลเดอร์…"
+  },
+  "supportPaymentFrequency": {
+    "message": "ความถี่ในการชำระเงิน"
+  },
+  "oneTimeSupport": {
+    "message": "สนับสนุนครั้งเดียว"
+  },
+  "oneTimeSupportDescription": {
+    "message": "ชำระเงินครั้งเดียวผ่าน Stripe ด้วยบัตรหรือวิธีอื่นที่ใช้ได้ จะไม่มีการสร้างการสมัครสมาชิก"
+  },
+  "supportOneTimeNotReady": {
+    "message": "ยังไม่ได้ตั้งค่าการชำระเงินครั้งเดียวผ่าน Stripe ไม่มีการเริ่มชำระเงิน"
+  },
+  "clearIndexHint": {
+    "message": "ล้างเฉพาะรายการที่บันทึกไว้ ไฟล์ ChatGPT ของคุณจะไม่เปลี่ยนแปลง"
+  },
+  "expandFolder": {
+    "message": "ขยาย"
+  },
+  "collapseFolder": {
+    "message": "ยุบ"
+  },
+  "expandRecursive": {
+    "message": "ขยายโฟลเดอร์ย่อยทั้งหมด"
+  },
+  "collapseRecursive": {
+    "message": "ยุบโฟลเดอร์ย่อยทั้งหมด"
+  },
+  "deleteFolder": {
+    "message": "ลบโฟลเดอร์"
+  },
+  "deleteFolderWarning": {
+    "message": "การดำเนินการนี้จะนำโฟลเดอร์ออกจากไลบรารี ChatGPT ของคุณ ไฟล์และโฟลเดอร์ย่อยอาจได้รับผลกระทบด้วย ไม่สามารถย้อนกลับการดำเนินการนี้ได้"
+  },
+  "emptyFolder": {
+    "message": "โฟลเดอร์ว่าง"
+  },
+  "folderOperationFailed": {
+    "message": "การดำเนินการกับโฟลเดอร์ล้มเหลว"
+  },
+  "sourceVerifiedNote": {
+    "message": "แสดงเฉพาะไฟล์ที่ผ่านการตรวจสอบด้วยตัวกรองแหล่งที่มาของ ChatGPT ไฟล์อื่นในแคชอาจยังไม่ถูกจัดประเภท"
+  },
+  "reconnectExtension": {
+    "message": "อัปเดตส่วนขยายแล้ว รีเฟรชแท็บ ChatGPT นี้เพื่อเชื่อมต่อใหม่"
+  },
+  "folderNotChecked": {
+    "message": "ยังไม่ได้ตรวจสอบ"
+  },
+  "folderContents": {
+    "message": "รายการภายใน: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "ย้ายแล้ว: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "ข้าม: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "ไม่สามารถอัปเดตรายการโปรดได้"
+  },
+  "untitledArtifact": {
+    "message": "ไม่มีชื่อ"
+  },
+  "folderAllReady": {
+    "message": "โฟลเดอร์ทั้งหมดเป็นข้อมูลล่าสุด"
+  },
+  "supportOneTimePay": {
+    "message": "ชำระครั้งเดียว · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "การวินิจฉัย"
+  },
+  "diagnosticsDescription": {
+    "message": "บันทึกปัญหา ตรวจสอบรายงานที่ลบข้อมูลละเอียดอ่อนแล้วและส่ง จะไม่อัปโหลดก่อนยืนยัน"
+  },
+  "diagnosticsRecording": {
+    "message": "กำลังบันทึก"
+  },
+  "diagnosticsReady": {
+    "message": "การบันทึกพร้อมแล้ว"
+  },
+  "diagnosticsIdle": {
+    "message": "ไม่ได้บันทึก"
+  },
+  "diagnosticsRecord": {
+    "message": "บันทึก"
+  },
+  "diagnosticsReport": {
+    "message": "รายงานปัญหา"
+  }
+}

@@ -1,0 +1,1109 @@
+{
+  "extName": {
+    "message": "GPT Space Manager"
+  },
+  "extDescription": {
+    "message": "永続インデックス、検索、フィルター、一括選択、並列削除で ChatGPT ライブラリをより速く管理できます。"
+  },
+  "actionTitle": {
+    "message": "GPT Space Manager を切り替え"
+  },
+  "libraryTitle": {
+    "message": "ライブラリ"
+  },
+  "indexedLibrarySubtitle": {
+    "message": "インデックス済み ChatGPT ライブラリ"
+  },
+  "searchIndexedFiles": {
+    "message": "インデックス済みファイルを検索"
+  },
+  "clearSearch": {
+    "message": "検索をクリア"
+  },
+  "newButton": {
+    "message": "新規"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "viewButton": {
+    "message": "表示"
+  },
+  "detailsButton": {
+    "message": "詳細"
+  },
+  "noIndexYet": {
+    "message": "まだインデックスがありません"
+  },
+  "indexOnceBrowseLocally": {
+    "message": "一度インデックスを作成すると、すべてのファイルをローカルで閲覧できます。"
+  },
+  "clearIndexButton": {
+    "message": "インデックスをクリア"
+  },
+  "fullSyncButton": {
+    "message": "完全同期"
+  },
+  "indexLibraryButton": {
+    "message": "ライブラリをインデックス"
+  },
+  "fileTypeFilters": {
+    "message": "ファイル形式フィルター"
+  },
+  "selectVisibleFiles": {
+    "message": "表示中のファイルを選択"
+  },
+  "columnName": {
+    "message": "名前"
+  },
+  "columnType": {
+    "message": "種類"
+  },
+  "columnModified": {
+    "message": "更新日時"
+  },
+  "columnSize": {
+    "message": "サイズ"
+  },
+  "clearSelectionButton": {
+    "message": "クリア"
+  },
+  "deleteButton": {
+    "message": "削除"
+  },
+  "libraryAccessLoading": {
+    "message": "ライブラリへのアクセスを読み込み中です。少し待ってから再試行してください。利用できないままの場合はページを再読み込みしてください。"
+  },
+  "couldNotSaveIndexBatch": {
+    "message": "インデックスのバッチを保存できませんでした。"
+  },
+  "addedNewFile": {
+    "message": "新しいファイルを $P1$ 件追加しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "addedNewFiles": {
+    "message": "新しいファイルを $P1$ 件追加しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noNewFilesFound": {
+    "message": "新しいファイルは見つかりませんでした。"
+  },
+  "fullSyncComplete": {
+    "message": "完全同期が完了しました · $P1$ 件のファイルをキャッシュしました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncStopped": {
+    "message": "同期を停止しました。"
+  },
+  "syncCouldNotContinue": {
+    "message": "同期を続行できませんでした。"
+  },
+  "localIndexCleared": {
+    "message": "ローカルインデックスをクリアしました。"
+  },
+  "deleteFailed": {
+    "message": "削除に失敗しました。"
+  },
+  "fileRemoved": {
+    "message": "$P1$ 件のファイルを削除しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesRemoved": {
+    "message": "$P1$ 件のファイルを削除しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFileQuestion": {
+    "message": "$P1$ 件のファイルを削除しますか？",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFilesQuestion": {
+    "message": "$P1$ 件のファイルを削除しますか？",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteSelectedDescription": {
+    "message": "$P1$ 件選択されています。削除したファイルはこのライブラリから削除されます。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "moreCount": {
+    "message": "他 $P1$ 件",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "cancelButton": {
+    "message": "キャンセル"
+  },
+  "deleteCount": {
+    "message": "$P1$ 件を削除",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finishedWithFailed": {
+    "message": "完了 · $P1$ 件失敗",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFile": {
+    "message": "$P1$ 件のファイルを削除中",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deletingFiles": {
+    "message": "$P1$ 件のファイルを削除中",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationTotal": {
+    "message": "合計 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteProgressMeta": {
+    "message": "$P2$ 件中 $P1$ 件完了 · $P3$ 件処理中",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "statusFinished": {
+    "message": "完了"
+  },
+  "statusDeleted": {
+    "message": "削除済み"
+  },
+  "statusAlreadyGone": {
+    "message": "すでにありません"
+  },
+  "statusFailed": {
+    "message": "失敗"
+  },
+  "doneButton": {
+    "message": "完了"
+  },
+  "hideButton": {
+    "message": "非表示"
+  },
+  "closeButton": {
+    "message": "閉じる"
+  },
+  "preparingRequests": {
+    "message": "リクエストを準備中…"
+  },
+  "attemptNumber": {
+    "message": "試行 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "parallelDeletes": {
+    "message": "並列削除"
+  },
+  "parallelDeletesDescription": {
+    "message": "同時に実行できるファイル削除リクエストの数です。"
+  },
+  "retries": {
+    "message": "再試行"
+  },
+  "retriesDescription": {
+    "message": "一時的なネットワーク、レート制限、サーバーエラーを再試行します。"
+  },
+  "rowsPerPage": {
+    "message": "1 ページあたりの行数"
+  },
+  "rowsPerPageDescription": {
+    "message": "ローカルのテーブル表示のみを制御します。完全なインデックスはキャッシュされたままです。"
+  },
+  "syncAutomatically": {
+    "message": "自動同期"
+  },
+  "syncAutomaticallyDescription": {
+    "message": "保存済みインデックスをすぐに表示し、ライブラリを開いたときに最新ページで新しいファイルを確認します。"
+  },
+  "saveButton": {
+    "message": "保存"
+  },
+  "couldNotSaveSettings": {
+    "message": "設定を保存できませんでした。"
+  },
+  "settingsSaved": {
+    "message": "設定を保存しました。"
+  },
+  "checkingForNewFiles": {
+    "message": "新しいファイルを確認中"
+  },
+  "syncingFullLibrary": {
+    "message": "ライブラリ全体を同期中"
+  },
+  "serverStatus": {
+    "message": "サーバー $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "networkInterruption": {
+    "message": "ネットワーク中断"
+  },
+  "indexRetryMeta": {
+    "message": "ページ $P1$ · $P2$ · 再試行 $P3$/$P4$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "indexQuickMeta": {
+    "message": "ページ $P1$ · 新規 $P2$ · キャッシュ $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexFullMeta": {
+    "message": "ページ $P1$ · キャッシュ $P2$ · $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "stopButton": {
+    "message": "停止"
+  },
+  "filesCached": {
+    "message": "$P1$ 件のファイルをキャッシュ",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncInterrupted": {
+    "message": "同期が中断されました"
+  },
+  "quickSync": {
+    "message": "クイック同期"
+  },
+  "fullSync": {
+    "message": "完全同期"
+  },
+  "syncStoppedAfterRetries": {
+    "message": "$P1$ は自動再試行後に停止しました。保存済みインデックスは引き続き利用できます。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "libraryIndexFailedAfterRetries": {
+    "message": "自動再試行後もライブラリをインデックスできませんでした。もう一度お試しください。"
+  },
+  "retrySyncButton": {
+    "message": "同期を再試行"
+  },
+  "continueFullSyncButton": {
+    "message": "完全同期を続行"
+  },
+  "indexCachedMetaWithFull": {
+    "message": "$P1$ · 同期 $P2$ · 完全同期 $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "indexCachedMetaNoFull": {
+    "message": "$P1$ · 同期 $P2$ · 完全同期は未完了",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "syncNowButton": {
+    "message": "今すぐ同期"
+  },
+  "completeIndexButton": {
+    "message": "インデックスを完了"
+  },
+  "noIndexDescription": {
+    "message": "一度インデックスを作成すれば、次回から保存済み一覧がすぐに表示され、クイック同期では新しいファイルだけを確認します。"
+  },
+  "filterAll": {
+    "message": "すべて"
+  },
+  "filterZip": {
+    "message": "ZIP"
+  },
+  "filterImages": {
+    "message": "画像"
+  },
+  "filterPdfs": {
+    "message": "PDF"
+  },
+  "filterDocuments": {
+    "message": "ドキュメント"
+  },
+  "filterSpreadsheets": {
+    "message": "スプレッドシート"
+  },
+  "filterPresentations": {
+    "message": "プレゼンテーション"
+  },
+  "filterArchives": {
+    "message": "アーカイブ"
+  },
+  "filterCode": {
+    "message": "コード"
+  },
+  "filterAudio": {
+    "message": "音声"
+  },
+  "filterVideo": {
+    "message": "動画"
+  },
+  "filterOther": {
+    "message": "その他"
+  },
+  "noMatchingFiles": {
+    "message": "一致するファイルがありません"
+  },
+  "indexYourLibrary": {
+    "message": "ライブラリをインデックス"
+  },
+  "tryAnotherSearch": {
+    "message": "別の検索語またはファイル形式をお試しください。"
+  },
+  "indexExplanation": {
+    "message": "インデックスはカーソル API を通じてライブラリ全体を読み取り、高速なフィルターのためメタデータをローカルに保持します。"
+  },
+  "pagerRange": {
+    "message": "$P3$ 件中 $P1$～$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "previousButton": {
+    "message": "前へ"
+  },
+  "pagerPage": {
+    "message": "$P2$ ページ中 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "nextButton": {
+    "message": "次へ"
+  },
+  "fileSelected": {
+    "message": "$P1$ 件のファイルを選択",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSelected": {
+    "message": "$P1$ 件のファイルを選択",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFinishedFailed": {
+    "message": "削除完了 · $P1$ 件失敗",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "operationActiveMeta": {
+    "message": "$P1$ 件完了 · $P2$ 件処理中",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "typeZip": {
+    "message": "ZIP"
+  },
+  "typeImage": {
+    "message": "画像"
+  },
+  "typePdf": {
+    "message": "PDF"
+  },
+  "typeDocument": {
+    "message": "ドキュメント"
+  },
+  "typeSheet": {
+    "message": "シート"
+  },
+  "typeSlides": {
+    "message": "スライド"
+  },
+  "typeArchive": {
+    "message": "アーカイブ"
+  },
+  "typeCode": {
+    "message": "コード"
+  },
+  "typeAudio": {
+    "message": "音声"
+  },
+  "typeVideo": {
+    "message": "動画"
+  },
+  "fileGeneric": {
+    "message": "ファイル"
+  },
+  "uploadControlNotFound": {
+    "message": "アップロードコントロールが見つかりませんでした。ライブラリページを再読み込みしてください。"
+  },
+  "justNow": {
+    "message": "たった今"
+  },
+  "deleteStateStarting": {
+    "message": "開始中"
+  },
+  "deleteStateDeleting": {
+    "message": "削除中"
+  },
+  "deleteStateMoving": {
+    "message": "ゴミ箱へ移動中"
+  },
+  "deleteStateFinalizing": {
+    "message": "最終処理中"
+  },
+  "deleteStateRetrying": {
+    "message": "再試行中"
+  },
+  "phLibraryAccessNotReadyYet": {
+    "message": "ライブラリへのアクセス準備がまだできていません。ライブラリページを一度再読み込みしてから再試行してください。"
+  },
+  "phLibraryResponseChanged": {
+    "message": "ライブラリの応答形式が変更され、読み取れませんでした。"
+  },
+  "phIndexRequestFailed": {
+    "message": "ライブラリのインデックスリクエストに失敗しました（$P1$）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phObservedRequestInvalid": {
+    "message": "監視していたライブラリリクエストは無効になりました。"
+  },
+  "phNoFilesSelected": {
+    "message": "ファイルが選択されていません。"
+  },
+  "phLibraryAccessNotReady": {
+    "message": "ライブラリへのアクセス準備ができていません。ライブラリページを再読み込みして再試行してください。"
+  },
+  "phCancelled": {
+    "message": "キャンセルされました"
+  },
+  "phRetryLimitReached": {
+    "message": "再試行回数の上限に達しました。"
+  },
+  "phLibraryAccessExpired": {
+    "message": "ライブラリへのアクセスの有効期限が切れました。ページを再読み込みして再試行してください。"
+  },
+  "phDeleteFailedStatus": {
+    "message": "削除に失敗しました（$P1$）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phDeleteStreamEndedEarly": {
+    "message": "削除確認ストリームが途中で終了しました。"
+  },
+  "phNeedsRefreshedIndex": {
+    "message": "「$P1$」はインデックスの更新が必要です。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFileMetadata": {
+    "message": "「$P1$」のファイルメタデータがありません。インデックスを更新してください。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phMissingFolderMetadata": {
+    "message": "「$P1$」のフォルダーメタデータがありません。インデックスを更新してください。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phSelectedFileNoFilename": {
+    "message": "選択したファイルにファイル名がありません。"
+  },
+  "previewLoading": {
+    "message": "プレビューを読み込み中…"
+  },
+  "previewUnavailable": {
+    "message": "プレビューを利用できません"
+  },
+  "previewUnavailableDescription": {
+    "message": "この種類のファイルはここではプレビューできません。ダウンロードすることはできます。"
+  },
+  "downloadButton": {
+    "message": "ダウンロード"
+  },
+  "phFileRequestFailed": {
+    "message": "ファイルのリクエストに失敗しました（$P1$）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "supportButton": {
+    "message": "支援"
+  },
+  "supportTitle": {
+    "message": "GPT Space Manager の開発を支援"
+  },
+  "supportDescription": {
+    "message": "GPT Space Manager が時間の節約に役立っている場合は、継続的な開発と今後の改善を任意で支援できます。"
+  },
+  "monthlySupport": {
+    "message": "月額支援"
+  },
+  "monthlySupportDescription": {
+    "message": "カードによる支援は、新しいタブで Stripe が処理します。"
+  },
+  "subscribeMonthly": {
+    "message": "登録 · $P1$/月",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "customAmount": {
+    "message": "カスタム"
+  },
+  "chooseCustomAmount": {
+    "message": "カスタム金額を選択"
+  },
+  "orDivider": {
+    "message": "または"
+  },
+  "cryptoSupport": {
+    "message": "暗号資産による1回限りの支援"
+  },
+  "cryptoSupportDescription": {
+    "message": "ネットワークを選択してから、アドレスをコピーしてください。"
+  },
+  "networkLabel": {
+    "message": "ネットワーク"
+  },
+  "copyAddress": {
+    "message": "アドレスをコピー"
+  },
+  "copied": {
+    "message": "コピーしました"
+  },
+  "couldNotCopy": {
+    "message": "コピーできませんでした"
+  },
+  "dontShowSupportPrompt": {
+    "message": "今後は自動的に表示しない"
+  },
+  "supportOptionalNote": {
+    "message": "支援は任意で、機能が追加されるものではありません。"
+  },
+  "supportCheckoutFailed": {
+    "message": "支援ページを開けませんでした。"
+  },
+  "projectFilesTitle": {
+    "message": "プロジェクトファイル"
+  },
+  "projectFilesSubtitle": {
+    "message": "このプロジェクトのファイルを検索、絞り込み、プレビュー、選択、削除できます。"
+  },
+  "searchProjectFiles": {
+    "message": "プロジェクトファイルを検索"
+  },
+  "projectFilesLoading": {
+    "message": "プロジェクトファイルを読み込み中…"
+  },
+  "projectFilesNoCache": {
+    "message": "プレビューまたは削除するファイルを選択してください。"
+  },
+  "projectFilesLoaded": {
+    "message": "$P1$ 個のプロジェクトファイルを読み込みました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectFilesUnresolved": {
+    "message": "$P1$ 個のファイル ID を読み込み中です · これらのファイルを削除する前に更新してください",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refreshButton": {
+    "message": "更新"
+  },
+  "projectNoFiles": {
+    "message": "プロジェクトファイルはありません"
+  },
+  "projectAccessLoading": {
+    "message": "プロジェクトへのアクセスを読み込み中です。少し待ってからもう一度お試しください。利用できない状態が続く場合は、プロジェクトページを再読み込みしてください。"
+  },
+  "projectFileIdsLoading": {
+    "message": "一部のプロジェクトファイル ID を読み込み中です。更新してからもう一度お試しください。"
+  },
+  "projectUploadControlNotFound": {
+    "message": "プロジェクトのアップロード操作が見つかりません。プロジェクトページを再読み込みしてください。"
+  },
+  "deleteSelectedProjectDescription": {
+    "message": "$P1$ 件選択中。削除したファイルはこのプロジェクトから削除されます。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "phProjectAccessNotReady": {
+    "message": "プロジェクトへのアクセスの準備ができていません。プロジェクトページを再読み込みして、もう一度お試しください。"
+  },
+  "phProjectIdMissing": {
+    "message": "この ChatGPT プロジェクトを特定できませんでした。"
+  },
+  "phProjectFileMetadata": {
+    "message": "「$P1$」のプロジェクトファイル ID がありません。プロジェクトファイルを更新してください。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "librarySections": {
+    "message": "スペースのセクション"
+  },
+  "tabSuggested": {
+    "message": "おすすめ"
+  },
+  "tabFavorites": {
+    "message": "お気に入り"
+  },
+  "tabFolders": {
+    "message": "フォルダー"
+  },
+  "tabImages": {
+    "message": "画像"
+  },
+  "tabAll": {
+    "message": "すべて"
+  },
+  "newFolder": {
+    "message": "新しいフォルダー"
+  },
+  "uploadFiles": {
+    "message": "ファイルをアップロード"
+  },
+  "viewOptions": {
+    "message": "表示オプション"
+  },
+  "listView": {
+    "message": "リスト表示"
+  },
+  "gridView": {
+    "message": "グリッド表示"
+  },
+  "sortBy": {
+    "message": "並べ替え"
+  },
+  "sortDirection": {
+    "message": "並べ替え順を反転"
+  },
+  "parentFolder": {
+    "message": "親フォルダー"
+  },
+  "fileActions": {
+    "message": "ファイル操作"
+  },
+  "nativeControlsUnavailable": {
+    "message": "現在の表示ではこの操作を利用できません。"
+  },
+  "folderFilterLabel": {
+    "message": "フォルダー"
+  },
+  "folderAllOption": {
+    "message": "すべてのフォルダー"
+  },
+  "folderRootOption": {
+    "message": "フォルダー外"
+  },
+  "folderUnknownOption": {
+    "message": "不明なフォルダー"
+  },
+  "nativeOnlyDelete": {
+    "message": "削除に必要な情報がそろっているファイルを選択してください。"
+  },
+  "unstarButton": {
+    "message": "お気に入りから削除"
+  },
+  "openButton": {
+    "message": "開く"
+  },
+  "folderBusy": {
+    "message": "処理中…"
+  },
+  "nativeMoreOptions": {
+    "message": "ChatGPT のその他の操作"
+  },
+  "folderCreated": {
+    "message": "フォルダーを作成しました"
+  },
+  "moveOnlyFiles": {
+    "message": "有効なライブラリIDを持つファイルを選択してください。この操作ではフォルダーを移動できません。"
+  },
+  "moveNoFolders": {
+    "message": "先にフォルダーを作成するか、ライブラリを更新してください。"
+  },
+  "folderName": {
+    "message": "フォルダー名"
+  },
+  "moveLimit": {
+    "message": "一度に移動できるファイルは250件までです。"
+  },
+  "starButton": {
+    "message": "お気に入りに追加"
+  },
+  "folderLocation": {
+    "message": "場所"
+  },
+  "moveToFolder": {
+    "message": "フォルダーに移動"
+  },
+  "renameFolder": {
+    "message": "フォルダー名を変更"
+  },
+  "folderUpdated": {
+    "message": "フォルダーを更新しました"
+  },
+  "folderInvalidName": {
+    "message": "スラッシュを含まない有効な名前を選択してください。"
+  },
+  "folderInvalidDestination": {
+    "message": "このフォルダーの外にある別のフォルダーを選択してください。"
+  },
+  "spaceTitle": {
+    "message": "スペース"
+  },
+  "spaceSubtitle": {
+    "message": "ファイルと成果物を一か所で管理"
+  },
+  "spaceSearch": {
+    "message": "ファイルと成果物を検索"
+  },
+  "spaceSections": {
+    "message": "スペースのセクション"
+  },
+  "spaceCreateArtifact": {
+    "message": "成果物を作成"
+  },
+  "spaceNativeUnavailable": {
+    "message": "現在の表示ではこの操作を利用できません。"
+  },
+  "spaceMoreActions": {
+    "message": "ChatGPT のその他の操作"
+  },
+  "spaceScopeNote": {
+    "message": "ファイルはローカルにキャッシュされます。成果物を開いて管理してください。"
+  },
+  "spaceSectionAll": {
+    "message": "すべて"
+  },
+  "spaceSectionSuggested": {
+    "message": "おすすめ"
+  },
+  "spaceSectionPages": {
+    "message": "ページ"
+  },
+  "spaceSectionSlides": {
+    "message": "スライド"
+  },
+  "spaceSectionSheets": {
+    "message": "スプレッドシート"
+  },
+  "spaceSectionImages": {
+    "message": "画像"
+  },
+  "spaceSectionSites": {
+    "message": "サイト"
+  },
+  "spaceSectionFavorites": {
+    "message": "お気に入り"
+  },
+  "spaceSectionWhiteboards": {
+    "message": "ホワイトボード"
+  },
+  "spaceSectionFiles": {
+    "message": "ファイル"
+  },
+  "spaceSectionFolders": {
+    "message": "フォルダー"
+  },
+  "spaceSectionArtifacts": {
+    "message": "成果物"
+  },
+  "spaceNoItems": {
+    "message": "一致する項目がありません"
+  },
+  "sourceLabel": {
+    "message": "ソース"
+  },
+  "sourceUploaded": {
+    "message": "アップロード済み"
+  },
+  "sourceGenerated": {
+    "message": "生成済み"
+  },
+  "hideFolders": {
+    "message": "フォルダーを非表示"
+  },
+  "showFolders": {
+    "message": "フォルダーを表示"
+  },
+  "folderChecking": {
+    "message": "フォルダーを確認中…"
+  },
+  "supportPaymentFrequency": {
+    "message": "支払い頻度"
+  },
+  "oneTimeSupport": {
+    "message": "単発の支援"
+  },
+  "oneTimeSupportDescription": {
+    "message": "Stripeを通じてカードまたは利用可能な別の方法で1回だけ支払います。定期購読は作成されません。"
+  },
+  "supportOneTimeNotReady": {
+    "message": "Stripeの単発決済が設定されていません。支払いは開始されていません。"
+  },
+  "clearIndexHint": {
+    "message": "保存済み一覧のみを消去します。ChatGPTのファイルは変更されません。"
+  },
+  "expandFolder": {
+    "message": "展開"
+  },
+  "collapseFolder": {
+    "message": "折りたたむ"
+  },
+  "expandRecursive": {
+    "message": "すべてのサブフォルダーを展開"
+  },
+  "collapseRecursive": {
+    "message": "すべてのサブフォルダーを折りたたむ"
+  },
+  "deleteFolder": {
+    "message": "フォルダーを削除"
+  },
+  "deleteFolderWarning": {
+    "message": "ChatGPTライブラリからフォルダーを削除します。ファイルやサブフォルダーにも影響する場合があります。この操作は元に戻せません。"
+  },
+  "emptyFolder": {
+    "message": "空のフォルダー"
+  },
+  "folderOperationFailed": {
+    "message": "フォルダー操作に失敗しました。"
+  },
+  "sourceVerifiedNote": {
+    "message": "ChatGPTのソースフィルターで確認されたファイルのみ表示します。他のキャッシュ済みファイルは未分類の場合があります。"
+  },
+  "reconnectExtension": {
+    "message": "拡張機能が更新されました。再接続するにはこのChatGPTタブを再読み込みしてください。"
+  },
+  "folderNotChecked": {
+    "message": "未確認"
+  },
+  "folderContents": {
+    "message": "フォルダー内の項目数：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesMoved": {
+    "message": "移動済み：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSkipped": {
+    "message": "スキップ：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteUpdateFailed": {
+    "message": "お気に入りを更新できませんでした。"
+  },
+  "untitledArtifact": {
+    "message": "無題"
+  },
+  "folderAllReady": {
+    "message": "すべてのフォルダーが最新です"
+  },
+  "supportOneTimePay": {
+    "message": "1回だけ支払う · $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosticsTitle": {
+    "message": "診断"
+  },
+  "diagnosticsDescription": {
+    "message": "問題を記録し、機密情報を除いたレポートを確認して送信してください。確認前にアップロードされません。"
+  },
+  "diagnosticsRecording": {
+    "message": "記録中"
+  },
+  "diagnosticsReady": {
+    "message": "記録の準備完了"
+  },
+  "diagnosticsIdle": {
+    "message": "記録していません"
+  },
+  "diagnosticsRecord": {
+    "message": "記録する"
+  },
+  "diagnosticsReport": {
+    "message": "問題を報告"
+  }
+}
