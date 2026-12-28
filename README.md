@@ -33,8 +33,6 @@ The unpacked extension is generated in `dist/`. Open `chrome://extensions`, enab
 
 The core manager uses ChatGPT's existing session and native services, with a local browser index. The separate Vercel relay is used for optional support payments and explicitly submitted diagnostics. Diagnostic reports are opt-in, redacted and reviewed before submission; GitHub issues are public. Diagnostic reporting can also fall back to GitHub's issue form. The optional hosted report review uses Cloudflare Turnstile. Review the code and the [diagnostics setup](DIAGNOSTICS_DEPLOYMENT.md) for the precise behavior and limits. Do not include private information in bug reports.
 
-This snapshot excludes private development captures, user feedback, environment files, credentials and generated extension bundles. The full build inputs and tests are retained. No live deployment configuration or secrets are included.
-
 ## Releases and feedback
 
 - [3.2.12 release notes](RELEASE_NOTES_3.2.12.md)
